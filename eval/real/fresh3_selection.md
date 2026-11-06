@@ -47,3 +47,43 @@ content with JavaScript. Only the visible listing text was read.
 listings would be a second protocol deviation; it needs the owner's approval first. One option: the issuers' tender
 pages found through their home-page navigation, or the CPPP archive of each issuer. No family with scanned pages has
 been evaluated on v0.6.1.
+
+## Amendment v2 (approved by the owner on 2026-11-06, written before any further listing was read)
+
+The owner approved continuing under the revised instructions proposed above. This is a disclosed protocol deviation.
+
+- **Same issuers, same order, same conditions (a), (b) and (c), same limit of five families per issuer.**
+- **Listing page.** For each issuer, the listing is the page linked as "Tender" or "Tenders" from its home page or main
+  menu. An archived or old website linked from the home page counts too, and so does a tenders page that site links.
+  The home pages are https://www.nielit.gov.in, https://stpi.in, https://ernet.in and https://uidai.gov.in.
+- **Fallback.** If none of those pages can be read without login or captcha, the issuer's entries in the CPPP archive
+  (https://eprocure.gov.in) are used. This applies only if they can be read without login or captcha.
+- **Everything else in the rule stands.** The family is accepted whatever it contains. Condition (c) is decided only
+  by the text-layer check after download. Skipped families are recorded and their downloads deleted.
+
+## Applying amendment v2 (2026-11-06 local)
+
+Listings were rendered in headless Edge. Candidate families were downloaded with `scripts.real_docs acquire` into
+their own folder, and checked for condition (c) only with `scripts.real_docs inspect` (pages without a text layer).
+No document content was read. Downloads of every skipped family were deleted. Hash prefixes are kept below as the
+record.
+
+| Issuer | Listing used | Family (page order) | Result |
+|---|---|---|---|
+| NIELIT | Home page https://www.nielit.gov.in has no Tender link, only "Old Website" (https://www.nielit.in/), which has no Tender link either. CPPP fallback: the organisation-wise list needs a captcha before it shows any tender. | — | **Not readable** |
+| STPI | https://stpi.in/en/main-tenders, from the main menu ("निविदाएं" / Tenders): "no active records". Its "Archive Tenders" tab: https://stpi.in/en/archive-tenders | 1. Empanelment of Software Development Agencies (2026_DIT_920778_1): RFP 24 pp, Corrigendum 1 29 pp, NIT 1 p (sha256 25f72c1d…, c21e787f…, 775df8b5…) | fails (c): every page has a text layer |
+| | | 2. Wi-fi access points (GEM/2026/B/7430061): RFP only | fails (a) |
+| | | 3. Network devices (GEM/2026/B/7562151): RFP 8 pp, Corrigendum 7 pp (64cecd57…, c56ed670…) | fails (c) |
+| | | 4. EoI Professional Services (cancelled): RFP 56 pp, Corrigendum-1 1 p, NIT 3 pp (5ffa7ee4…, b787d51c…, fcf741bd…) | fails (c) |
+| | | 5. Event management, AI Impact Expo (GeM 8553907): RFP 6 pp, Responses to Queries 8 pp, RFP 75 pp (4e6160f8…, 0d70f718…, 0b58e785…) | fails (c); five-family limit reached |
+| ERNET India | https://ernet.in/tender, from the main menu ("निविदाएं"). Its archive page lists the same three entries. | 1. Cyber security solutions (GeM 10127383): bid document only | fails (a) |
+| | | 2. CAMC of IT equipment (GeM 9783565): bid document only | fails (a) |
+| | | 3. ICT in KGBVs (GeM 9545022): bid 9 pp, corrigendum 2 pp, extension notice 1 p (94b1fa91…, 8d69a98e…, 5438dbe7…) | fails (c) |
+| UIDAI | Home page https://uidai.gov.in: the name did not resolve (ERR_NAME_NOT_RESOLVED); the tenders URL earlier returned a firewall block. CPPP fallback needs a captcha. | — | **Not readable** |
+
+**Amendment v2 selected no family either.** Every family that could be checked had a text layer on every page. No
+scanned-page family has been evaluated on the frozen v0.6.1 build. Going further needs another owner decision, for
+example:
+- more issuers;
+- relaxing condition (c);
+- a CPPP route through the browser where the owner enters the captcha.
