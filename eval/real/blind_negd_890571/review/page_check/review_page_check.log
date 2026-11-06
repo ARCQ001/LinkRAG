@@ -1,0 +1,13 @@
+PASS 12 cases rendered in step 1
+PASS B01-B12 each exactly once, in order
+PASS step 1 shows no system output and no draft
+PASS step 2 shows 36 anonymous outputs (3 per case)
+PASS all 36 citation judgments can be recorded
+PASS after reload: still in step 2
+PASS after reload: B01 judgments restored
+PASS after reload: locked step 1 answer shown
+PASS after reload: counts restored
+PASS step 3 reveals 12 drafts
+PASS after reload: step 3 and B01 comparison restored
+PASS no horizontal scroll at 400px
+PASS no JavaScript errors []

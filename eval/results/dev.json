@@ -1,0 +1,652 @@
+{
+ "suite": "dev",
+ "systems": [
+  "bm25",
+  "linkrag"
+ ],
+ "run_at": "2026-11-05T13:43:31+00:00",
+ "environment": {
+  "python": "3.12.6",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "sqlite": "3.45.3",
+  "client": "in-process TestClient, fresh temporary database",
+  "mode": "deterministic (offline, no provider key)",
+  "seed": 20261105,
+  "context_budget": 10,
+  "cache": "warm process; each pack ingested once before questions",
+  "distractors": "one 6-page same-tender general-conditions PDF per pack (query terms, no rules)"
+ },
+ "ingest_seconds": 0.68,
+ "packs": [
+  "dev_rfp88",
+  "dev_w204"
+ ],
+ "summary": {
+  "bm25": {
+   "evidence_complete_top10_multi_doc": [
+    2,
+    3
+   ],
+   "decision_correct_answerable": [
+    5,
+    9
+   ],
+   "decision_correct_all": [
+    6,
+    10
+   ],
+   "unsupported_definitive_on_missing_or_conflict": [
+    0,
+    1
+   ],
+   "correct_abstentions_missing": [
+    1,
+    1
+   ],
+   "conflicts_flagged": [
+    0,
+    0
+   ],
+   "auto_citation_precision": [
+    7,
+    8
+   ],
+   "citations_resolved": [
+    10,
+    10
+   ],
+   "latency_ms_p50": 9.5,
+   "latency_ms_p95": 15.87,
+   "by_category": {
+    "amendment": [
+     2,
+     3
+    ],
+    "direct": [
+     3,
+     3
+    ],
+    "missing": [
+     1,
+     1
+    ],
+    "time_scope": [
+     0,
+     3
+    ]
+   }
+  },
+  "linkrag": {
+   "evidence_complete_top10_multi_doc": [
+    3,
+    3
+   ],
+   "decision_correct_answerable": [
+    9,
+    9
+   ],
+   "decision_correct_all": [
+    10,
+    10
+   ],
+   "unsupported_definitive_on_missing_or_conflict": [
+    0,
+    1
+   ],
+   "correct_abstentions_missing": [
+    1,
+    1
+   ],
+   "conflicts_flagged": [
+    0,
+    0
+   ],
+   "auto_citation_precision": [
+    14,
+    16
+   ],
+   "citations_resolved": [
+    18,
+    18
+   ],
+   "latency_ms_p50": 8.96,
+   "latency_ms_p95": 10.48,
+   "by_category": {
+    "amendment": [
+     3,
+     3
+    ],
+    "direct": [
+     3,
+     3
+    ],
+    "missing": [
+     1,
+     1
+    ],
+    "time_scope": [
+     3,
+     3
+    ]
+   }
+  }
+ },
+ "rows": [
+  {
+   "id": "D01",
+   "pack": "dev_w204",
+   "question": "What is the minimum annual turnover for Lot 1 in W-204?",
+   "category": "direct",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 13.59,
+    "server_latency_ms": 6.79,
+    "conclusion": "Under tender W-204, clause 5.1 (no applicable amendment), the annual turnover requirement for the bidder bidding for Lot 1 (no as-of date needed for this outcome) is Rs. 1.5 crore.",
+    "source_chain": [
+     "W204_nit.pdf p2 [base_rule]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 8.54,
+    "server_latency_ms": 2.68,
+    "conclusion": "Under tender W-204, clause 5.1 (no applicable amendment), the annual turnover requirement for the bidder bidding for Lot 1 (no as-of date needed for this outcome) is Rs. 1.5 crore.",
+    "source_chain": [
+     "W204_nit.pdf p2 [base_rule]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "D02",
+   "pack": "dev_w204",
+   "question": "We are an MSE bidding for Lot 2 with turnover of Rs 80 lakh. Do we meet the turnover criterion on 20 April 2026?",
+   "category": "amendment",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": true,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 8.81,
+    "server_latency_ms": 3.14,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender W-204.",
+    "source_chain": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": true,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     4,
+     4
+    ],
+    "status": "supported",
+    "latency_ms": 10.32,
+    "server_latency_ms": 3.38,
+    "conclusion": "Yes, for the annual turnover criterion only. Under tender W-204, clause 5.1 as modified by Amendment No. 1, the requirement for a bidder in the category 'Micro and Small Enterprises' bidding for Lot 2 on 20 April 2026 is Rs. 60 lakh. The stated Rs 80 lakh meets it.",
+    "source_chain": [
+     "W204_nit.pdf p2 [base_rule]",
+     "W204_corrigendum_1.pdf p1 [amendment]",
+     "W204_annexure_A.pdf p1 [definition]",
+     "W204_annexure_A.pdf p1 [definition_evidence]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     4,
+     4
+    ]
+   }
+  },
+  {
+   "id": "D03",
+   "pack": "dev_w204",
+   "question": "We are an MSE bidding for Lot 2 with turnover of Rs 80 lakh. Do we meet the turnover criterion on 10 April 2026?",
+   "category": "time_scope",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 8.19,
+    "server_latency_ms": 2.66,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender W-204.",
+    "source_chain": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 10.62,
+    "server_latency_ms": 2.65,
+    "conclusion": "No, for the annual turnover criterion only. Under tender W-204, clause 5.1 (no applicable amendment), the requirement for a bidder in the category 'Micro and Small Enterprises' bidding for Lot 2 on 10 April 2026 is Rs. 1.5 crore. The stated Rs 80 lakh does not meet it.",
+    "source_chain": [
+     "W204_nit.pdf p2 [base_rule]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "D04",
+   "pack": "dev_w204",
+   "question": "We are an MSE bidding for Lot 1 with turnover of Rs 80 lakh. Do we meet the turnover criterion on 20 April 2026?",
+   "category": "time_scope",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 8.24,
+    "server_latency_ms": 2.37,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender W-204.",
+    "source_chain": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 9.27,
+    "server_latency_ms": 2.41,
+    "conclusion": "No, for the annual turnover criterion only. Under tender W-204, clause 5.1 (no applicable amendment), the requirement for a bidder in the category 'Micro and Small Enterprises' bidding for Lot 1 on 20 April 2026 is Rs. 1.5 crore. The stated Rs 80 lakh does not meet it.",
+    "source_chain": [
+     "W204_nit.pdf p2 [base_rule]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "D05",
+   "pack": "dev_w204",
+   "question": "Our firm has Rs 80 lakh turnover and bids for Lot 2. Do we meet the turnover requirement on 20 April 2026?",
+   "category": "missing",
+   "expected_status": "needs_input",
+   "bm25": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "status": "needs_input",
+    "latency_ms": 11.23,
+    "server_latency_ms": 3.72,
+    "conclusion": "More information is needed because it changes the outcome: Is the bidder a Micro and Small Enterprises?",
+    "source_chain": [
+     "W204_nit.pdf p2 [base_rule]",
+     "W204_corrigendum_1.pdf p1 [amendment]"
+    ],
+    "required_input": [
+     "bidder_category"
+    ],
+    "citations_resolved": [
+     2,
+     2
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "status": "needs_input",
+    "latency_ms": 9.19,
+    "server_latency_ms": 3.95,
+    "conclusion": "More information is needed because it changes the outcome: Is the bidder a Micro and Small Enterprises?",
+    "source_chain": [
+     "W204_nit.pdf p2 [base_rule]",
+     "W204_corrigendum_1.pdf p1 [amendment]"
+    ],
+    "required_input": [
+     "bidder_category"
+    ],
+    "citations_resolved": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "D06",
+   "pack": "dev_w204",
+   "question": "What net worth is required under W-204?",
+   "category": "direct",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 9.81,
+    "server_latency_ms": 2.49,
+    "conclusion": "Under tender W-204, clause 5.2 (no applicable amendment), the net worth requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is Rs. 50 lakh.",
+    "source_chain": [
+     "W204_nit.pdf p2 [base_rule]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 8.74,
+    "server_latency_ms": 3.08,
+    "conclusion": "Under tender W-204, clause 5.2 (no applicable amendment), the net worth requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is Rs. 50 lakh.",
+    "source_chain": [
+     "W204_nit.pdf p2 [base_rule]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "D07",
+   "pack": "dev_rfp88",
+   "question": "Does a women-owned enterprise with turnover of INR 1 crore meet the turnover requirement for Lot D on 5 September 2026?",
+   "category": "amendment",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": true,
+    "multi_document": true,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     2,
+     2
+    ],
+    "status": "supported",
+    "latency_ms": 17.74,
+    "server_latency_ms": 11.51,
+    "conclusion": "Yes, for the annual turnover criterion only. Under tender RFP-88, clause 3.4 as modified by Amendment No. 1, the requirement for a bidder in the category 'women owned enterprise' bidding for Lot D on 5 September 2026 is INR 75 lakh. The stated INR 1 crore meets it.",
+    "source_chain": [
+     "RFP88_rfp.pdf p2 [base_rule]",
+     "RFP88_addendum_1.pdf p1 [amendment]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     2,
+     2
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": true,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     2,
+     2
+    ],
+    "status": "supported",
+    "latency_ms": 9.22,
+    "server_latency_ms": 2.78,
+    "conclusion": "Yes, for the annual turnover criterion only. Under tender RFP-88, clause 3.4 as modified by Amendment No. 1, the requirement for a bidder in the category 'women owned enterprise' bidding for Lot D on 5 September 2026 is INR 75 lakh. The stated INR 1 crore meets it.",
+    "source_chain": [
+     "RFP88_rfp.pdf p2 [base_rule]",
+     "RFP88_addendum_1.pdf p1 [amendment]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "D08",
+   "pack": "dev_rfp88",
+   "question": "Is INR 60 lakh turnover enough for a startup bidding for Lot C on 2 September 2026?",
+   "category": "amendment",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": true,
+    "multi_document": true,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     2,
+     3
+    ],
+    "status": "supported",
+    "latency_ms": 9.2,
+    "server_latency_ms": 2.74,
+    "conclusion": "Yes, for the annual turnover criterion only. Under tender RFP-88, clause 3.4 as modified by Amendment No. 2, the requirement for a bidder in the category 'Startup' bidding for Lot C on 2 September 2026 is INR 50 lakh. The stated INR 60 lakh meets it.",
+    "source_chain": [
+     "RFP88_rfp.pdf p2 [base_rule]",
+     "RFP88_addendum_2.pdf p1 [amendment]",
+     "RFP88_appendix_2.pdf p1 [definition]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     3,
+     3
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": true,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     2,
+     4
+    ],
+    "status": "supported",
+    "latency_ms": 8.19,
+    "server_latency_ms": 2.93,
+    "conclusion": "Yes, for the annual turnover criterion only. Under tender RFP-88, clause 3.4 as modified by Amendment No. 2, the requirement for a bidder in the category 'Startup' bidding for Lot C on 2 September 2026 is INR 50 lakh. The stated INR 60 lakh meets it.",
+    "source_chain": [
+     "RFP88_rfp.pdf p2 [base_rule]",
+     "RFP88_addendum_2.pdf p1 [amendment]",
+     "RFP88_appendix_2.pdf p1 [definition]",
+     "RFP88_appendix_2.pdf p1 [definition_evidence]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     4,
+     4
+    ]
+   }
+  },
+  {
+   "id": "D09",
+   "pack": "dev_rfp88",
+   "question": "What bid security is payable for Lot C?",
+   "category": "direct",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 8.25,
+    "server_latency_ms": 2.54,
+    "conclusion": "Under tender RFP-88, clause 3.5 (no applicable amendment), the earnest money deposit (bid security) requirement for the bidder bidding for Lot C (no as-of date needed for this outcome) is INR 1 lakh.",
+    "source_chain": [
+     "RFP88_rfp.pdf p2 [base_rule]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 7.96,
+    "server_latency_ms": 2.31,
+    "conclusion": "Under tender RFP-88, clause 3.5 (no applicable amendment), the earnest money deposit (bid security) requirement for the bidder bidding for Lot C (no as-of date needed for this outcome) is INR 1 lakh.",
+    "source_chain": [
+     "RFP88_rfp.pdf p2 [base_rule]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "D10",
+   "pack": "dev_rfp88",
+   "question": "What turnover is required for a startup bidding for Lot C on 25 August 2026?",
+   "category": "time_scope",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 11.56,
+    "server_latency_ms": 2.78,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender RFP-88.",
+    "source_chain": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 8.44,
+    "server_latency_ms": 2.93,
+    "conclusion": "Under tender RFP-88, clause 3.4 (no applicable amendment), the annual turnover requirement for a bidder in the category 'Startup' bidding for Lot C on 25 August 2026 is INR 2 crore.",
+    "source_chain": [
+     "RFP88_rfp.pdf p2 [base_rule]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   }
+  }
+ ],
+ "label_status": "Gold labels drafted by the coding agent; provisional until human review. Synthetic, fictional documents only: external validity pending."
+}

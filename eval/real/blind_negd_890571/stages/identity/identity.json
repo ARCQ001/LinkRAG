@@ -1,0 +1,458 @@
+{
+ "manifest": "eval/real/blind_negd_890571/manifest.json",
+ "code": "current working tree",
+ "backend": "C:\\Users\\Dell\\OneDrive\\Desktop\\real\\backend\\api.py",
+ "documents": [
+  {
+   "file": "Document.pdf",
+   "state": "ready",
+   "role": "base",
+   "tender_id": "N-21/180/2025-DIC",
+   "amendment_no": null,
+   "issue_date": null,
+   "tender_id_source": null,
+   "association": {
+    "status": "stated",
+    "tender_id": "N-21/180/2025-DIC",
+    "method": "stated in the document",
+    "conflicts": [],
+    "depends_on_review": false,
+    "candidates": [
+     {
+      "tender_id": "N-21/180/2025-DIC",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "stated_id",
+        "tender": "N-21/180/2025-DIC",
+        "source": "text",
+        "page": 1,
+        "quote": "N-21/180/2025-DIC",
+        "strength": "strong"
+       }
+      ]
+     }
+    ],
+    "ruled_out": [],
+    "unconfirmed_own_id": [],
+    "evidence": [
+     {
+      "type": "stated_id",
+      "tender": "N-21/180/2025-DIC",
+      "source": "text",
+      "page": 1,
+      "quote": "N-21/180/2025-DIC",
+      "strength": "strong"
+     }
+    ]
+   }
+  },
+  {
+   "file": "Corrigendum.pdf",
+   "state": "ready",
+   "role": "amendment",
+   "tender_id": "N-21/180/2025-DIC",
+   "amendment_no": 1,
+   "issue_date": null,
+   "tender_id_source": {
+    "method": "quotes document (Document.pdf)",
+    "display_name": "Document.pdf",
+    "evidence": {
+     "type": "quotes_document",
+     "tender": "N-21/180/2025-DIC",
+     "via": "Document.pdf",
+     "cells": 23,
+     "strength": "strong"
+    }
+   },
+   "association": {
+    "status": "inferred",
+    "tender_id": "N-21/180/2025-DIC",
+    "method": "quotes document (Document.pdf)",
+    "conflicts": [],
+    "depends_on_review": false,
+    "candidates": [
+     {
+      "tender_id": "N-21/180/2025-DIC",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "quotes_document",
+        "tender": "N-21/180/2025-DIC",
+        "via": "Document.pdf",
+        "cells": 23,
+        "strength": "strong"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "N-21/180/2025-DIC",
+        "via": "Document.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 4: 'Call Centre Agencies for Setup, Operation and Maintenance of Call Centre Services', 2025_DIT_890571_1, empanelled 2026-02-12, valid to 2029-02-11, 10 agencies; fetched 2026-11-05)",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     }
+    ],
+    "ruled_out": [],
+    "unconfirmed_own_id": [],
+    "evidence": [
+     {
+      "type": "quotes_document",
+      "tender": "N-21/180/2025-DIC",
+      "via": "Document.pdf",
+      "cells": 23,
+      "strength": "strong"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "N-21/180/2025-DIC",
+      "via": "Document.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 4: 'Call Centre Agencies for Setup, Operation and Maintenance of Call Centre Services', 2025_DIT_890571_1, empanelled 2026-02-12, valid to 2029-02-11, 10 agencies; fetched 2026-11-05)",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     }
+    ]
+   }
+  },
+  {
+   "file": "Letter-of-Empanelment.pdf",
+   "state": "partial",
+   "role": "other",
+   "tender_id": null,
+   "amendment_no": null,
+   "issue_date": "2026-03-17",
+   "tender_id_source": null,
+   "association": {
+    "status": "unresolved",
+    "tender_id": null,
+    "method": null,
+    "conflicts": [
+     "N-21/180/2025-DIC"
+    ],
+    "depends_on_review": false,
+    "candidates": [
+     {
+      "tender_id": "N-21/180/2025-DIC",
+      "sufficient": false,
+      "evidence": [
+       {
+        "type": "issuer_archive",
+        "tender": "N-21/180/2025-DIC",
+        "via": "Document.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 4: 'Call Centre Agencies for Setup, Operation and Maintenance of Call Centre Services', 2025_DIT_890571_1, empanelled 2026-02-12, valid to 2029-02-11, 10 agencies; fetched 2026-11-05)",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     }
+    ],
+    "ruled_out": [],
+    "unconfirmed_own_id": [],
+    "evidence": [
+     {
+      "type": "issuer_archive",
+      "tender": "N-21/180/2025-DIC",
+      "via": "Document.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 4: 'Call Centre Agencies for Setup, Operation and Maintenance of Call Centre Services', 2025_DIT_890571_1, empanelled 2026-02-12, valid to 2029-02-11, 10 agencies; fetched 2026-11-05)",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     }
+    ]
+   }
+  }
+ ],
+ "criterion_rules": [
+  {
+   "id": 62,
+   "kind": "requirement",
+   "criterion": "net_worth",
+   "file": "Document.pdf",
+   "page": 12,
+   "tender_id": "N-21/180/2025-DIC",
+   "value": "positive net worth",
+   "value_inr": null,
+   "quote": "The Bidder must have a positive net worth in the last three (3) financial years, i.e., FY 2022-2023, 2023-2024 and FY 2024-25, as per audited financial statements."
+  },
+  {
+   "id": 63,
+   "kind": "requirement",
+   "criterion": "turnover",
+   "file": "Document.pdf",
+   "page": 12,
+   "tender_id": "N-21/180/2025-DIC",
+   "value": "₹ 40 crores",
+   "value_inr": 400000000.0,
+   "quote": "The Bidder must have an Average Annual Turnover (AAT) of at least ₹ 40 crores in India in any three (3) financial years during the last seven (7) financial years (FY 2018-2019 to FY 2024-25)."
+  },
+  {
+   "id": 71,
+   "kind": "requirement",
+   "criterion": "emd",
+   "file": "Document.pdf",
+   "page": 17,
+   "tender_id": "N-21/180/2025-DIC",
+   "value": "Rs 5,00,000",
+   "value_inr": 500000.0,
+   "quote": "7.18.3 Earnest Money Deposit (EMD)/Bid security – At the time of bid submission the agencies/bidders have to submit the Earnest Money Deposit (EMD)/Bid security of Rs 5,00,000 /- (Five Lakhs) only."
+  },
+  {
+   "id": 75,
+   "kind": "requirement",
+   "criterion": "net_worth",
+   "file": "Document.pdf",
+   "page": 41,
+   "tender_id": "N-21/180/2025-DIC",
+   "value": "positive net worth",
+   "value_inr": null,
+   "quote": "Sir,: The Bidder must have a | Statutory Auditor's Certificate specifying the net worth for the relevant financial years. positive net worth in the last three (3) financial years, i.e., FY 2022-2023, 2023-2024 and FY 2024-25, as per audited financial statements."
+  },
+  {
+   "id": 76,
+   "kind": "requirement",
+   "criterion": "turnover",
+   "file": "Document.pdf",
+   "page": 41,
+   "tender_id": "N-21/180/2025-DIC",
+   "value": "₹ 40 crores",
+   "value_inr": 400000000.0,
+   "quote": "Average Annual Turnover (AAT) of at least ₹ 40 crores in India in any three (3) financial years during the last seven (7) financial years (FY 2018-2019 to FY 2024-25)."
+  },
+  {
+   "id": 78,
+   "kind": "requirement",
+   "criterion": "turnover",
+   "file": "Document.pdf",
+   "page": 44,
+   "tender_id": "N-21/180/2025-DIC",
+   "value": "₹40 crores",
+   "value_inr": 400000000.0,
+   "quote": "Turnover: The Bidder must have an Average Annual Turnover (AAT) of at least ₹40 crores India in any three (3) financial years during the last seven (7) financial years (FY 2017-18 to FY 2023-24)."
+  },
+  {
+   "id": 81,
+   "kind": "exemption",
+   "criterion": "emd",
+   "file": "Corrigendum.pdf",
+   "page": 1,
+   "tender_id": "N-21/180/2025-DIC",
+   "value": null,
+   "value_inr": null,
+   "quote": "EMD is exempt for MSE (Micro and Small Enterprise) who are registered under MSME. Please confirm.; NeGD Response: ok"
+  },
+  {
+   "id": 82,
+   "kind": "confirmation",
+   "criterion": "turnover",
+   "file": "Corrigendum.pdf",
+   "page": 1,
+   "tender_id": "N-21/180/2025-DIC",
+   "value": null,
+   "value_inr": null,
+   "quote": "We request you to amend the Average Annual Turnover requirement of Rs. 25 Crore for wider and competitive participation.; NeGD Response: As per RFE"
+  },
+  {
+   "id": 83,
+   "kind": "confirmation",
+   "criterion": "turnover",
+   "file": "Corrigendum.pdf",
+   "page": 1,
+   "tender_id": "N-21/180/2025-DIC",
+   "value": null,
+   "value_inr": null,
+   "quote": "Also please re-fix the range of turnover for technical evaluation for wider participation: INR >32 Crore AAT: 15 Marks INR >28 Crore to INR 32 Crore: 10 Marks INR 25 Crore to INR 28 Crore: 5 Marks; NeGD Response: As per RFE"
+  },
+  {
+   "id": 84,
+   "kind": "confirmation",
+   "criterion": "emd",
+   "file": "Corrigendum.pdf",
+   "page": 1,
+   "tender_id": "N-21/180/2025-DIC",
+   "value": null,
+   "value_inr": null,
+   "quote": "We understand that the EMD is to be submitted during the release of any upcoming bids under NeGD/DIC and not along with this RFE. Please confirm; NeGD Response: As per RFE"
+  },
+  {
+   "id": 85,
+   "kind": "confirmation",
+   "criterion": "turnover",
+   "file": "Corrigendum.pdf",
+   "page": 4,
+   "tender_id": "N-21/180/2025-DIC",
+   "value": null,
+   "value_inr": null,
+   "quote": "We respectfully request NeGD to kindly consider relaxing the Average Annual Turnover (AAT) requirement from ₹40 Crores to ₹25 Crores, in order to encourage wider participation of capable and experienced agencies that meet all other technical and operational criteria.; NeGD Response: As per Sl. No.2"
+  },
+  {
+   "id": 86,
+   "kind": "confirmation",
+   "criterion": "turnover",
+   "file": "Corrigendum.pdf",
+   "page": 5,
+   "tender_id": "N-21/180/2025-DIC",
+   "value": null,
+   "value_inr": null,
+   "quote": "We respectfully request NeGD to kindly revise the minimum turnover threshold and corresponding technical evaluation slabs as below: Turnover: The Bidder must have an Average Annual Turnover (AAT) of at least ₹25 crores in India in any three (3) financial years during the last seven (7) financial yea"
+  }
+ ],
+ "associations": {
+  "documents": [
+   {
+    "document_id": "56eca384-0669-459e-92ad-dae304341522",
+    "display_name": "Document.pdf",
+    "role": "base",
+    "tender_id": "N-21/180/2025-DIC",
+    "status": "stated",
+    "method": "stated in the document",
+    "evidence": [
+     {
+      "type": "stated_id",
+      "tender": "N-21/180/2025-DIC",
+      "source": "text",
+      "page": 1,
+      "quote": "N-21/180/2025-DIC",
+      "strength": "strong"
+     }
+    ],
+    "conflicts": [],
+    "candidates": [
+     {
+      "tender_id": "N-21/180/2025-DIC",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "stated_id",
+        "tender": "N-21/180/2025-DIC",
+        "source": "text",
+        "page": 1,
+        "quote": "N-21/180/2025-DIC",
+        "strength": "strong"
+       }
+      ]
+     }
+    ],
+    "unresolved_readings": [],
+    "source": {
+     "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/03/Document.pdf",
+     "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+     "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 4: 'Call Centre Agencies for Setup, Operation and Maintenance of Call Centre Services', 2025_DIT_890571_1, empanelled 2026-02-12, valid to 2029-02-11, 10 agencies; fetched 2026-11-05)"
+    },
+    "decisions": []
+   },
+   {
+    "document_id": "328e2482-ac19-4216-abf2-33b81a9ca590",
+    "display_name": "Corrigendum.pdf",
+    "role": "amendment",
+    "tender_id": "N-21/180/2025-DIC",
+    "status": "inferred",
+    "method": "quotes document (Document.pdf)",
+    "evidence": [
+     {
+      "type": "quotes_document",
+      "tender": "N-21/180/2025-DIC",
+      "via": "Document.pdf",
+      "cells": 23,
+      "strength": "strong"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "N-21/180/2025-DIC",
+      "via": "Document.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 4: 'Call Centre Agencies for Setup, Operation and Maintenance of Call Centre Services', 2025_DIT_890571_1, empanelled 2026-02-12, valid to 2029-02-11, 10 agencies; fetched 2026-11-05)",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     }
+    ],
+    "conflicts": [],
+    "candidates": [
+     {
+      "tender_id": "N-21/180/2025-DIC",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "quotes_document",
+        "tender": "N-21/180/2025-DIC",
+        "via": "Document.pdf",
+        "cells": 23,
+        "strength": "strong"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "N-21/180/2025-DIC",
+        "via": "Document.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 4: 'Call Centre Agencies for Setup, Operation and Maintenance of Call Centre Services', 2025_DIT_890571_1, empanelled 2026-02-12, valid to 2029-02-11, 10 agencies; fetched 2026-11-05)",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     }
+    ],
+    "unresolved_readings": [],
+    "source": {
+     "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/03/Corrigendum.pdf",
+     "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+     "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 4: 'Call Centre Agencies for Setup, Operation and Maintenance of Call Centre Services', 2025_DIT_890571_1, empanelled 2026-02-12, valid to 2029-02-11, 10 agencies; fetched 2026-11-05)"
+    },
+    "decisions": []
+   },
+   {
+    "document_id": "f3cbcb06-7adf-4fa7-a7d6-d7e5cd246da9",
+    "display_name": "Letter-of-Empanelment.pdf",
+    "role": "other",
+    "tender_id": null,
+    "status": "unresolved",
+    "method": null,
+    "evidence": [
+     {
+      "type": "issuer_archive",
+      "tender": "N-21/180/2025-DIC",
+      "via": "Document.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 4: 'Call Centre Agencies for Setup, Operation and Maintenance of Call Centre Services', 2025_DIT_890571_1, empanelled 2026-02-12, valid to 2029-02-11, 10 agencies; fetched 2026-11-05)",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     }
+    ],
+    "conflicts": [
+     "N-21/180/2025-DIC"
+    ],
+    "candidates": [
+     {
+      "tender_id": "N-21/180/2025-DIC",
+      "sufficient": false,
+      "evidence": [
+       {
+        "type": "issuer_archive",
+        "tender": "N-21/180/2025-DIC",
+        "via": "Document.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 4: 'Call Centre Agencies for Setup, Operation and Maintenance of Call Centre Services', 2025_DIT_890571_1, empanelled 2026-02-12, valid to 2029-02-11, 10 agencies; fetched 2026-11-05)",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     }
+    ],
+    "unresolved_readings": [
+     {
+      "page": 1,
+      "kind": "file_no",
+      "value": "N-21/180/2025-DLC",
+      "raw": "F. No. N-21/180/2025-DlC",
+      "line": "F. No. N-21/180/2025-DlC",
+      "why": "the higher-resolution crop reads it differently"
+     }
+    ],
+    "source": {
+     "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/03/Letter-of-Empanelment.pdf",
+     "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+     "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 4: 'Call Centre Agencies for Setup, Operation and Maintenance of Call Centre Services', 2025_DIT_890571_1, empanelled 2026-02-12, valid to 2029-02-11, 10 agencies; fetched 2026-11-05)"
+    },
+    "decisions": []
+   }
+  ],
+  "needs_review": [
+   "f3cbcb06-7adf-4fa7-a7d6-d7e5cd246da9"
+  ],
+  "suffix_conflicts": []
+ }
+}

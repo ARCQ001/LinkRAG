@@ -1,0 +1,17 @@
+{
+ "note": "Two separate questions per case. product_supported: does the current product claim to handle this kind of question (supported criteria: annual turnover, net worth, similar-work value, EMD/bid security)? Fixed by the product, not by the gold labels. document_answerability: drafted by the coding agent and PENDING the consultant's Part A, which replaces it once submitted.",
+ "cases": {
+  "G01": {"product_supported": true, "criterion": "turnover", "document_answerability_draft": "yes"},
+  "G02": {"product_supported": true, "criterion": "turnover", "document_answerability_draft": "yes"},
+  "G03": {"product_supported": true, "criterion": "turnover", "document_answerability_draft": "yes"},
+  "G04": {"product_supported": true, "criterion": "turnover", "document_answerability_draft": "partly: needs the bidder's turnover"},
+  "G05": {"product_supported": true, "criterion": "net_worth", "document_answerability_draft": "yes"},
+  "G06": {"product_supported": true, "criterion": "emd", "document_answerability_draft": "yes (a Bid Securing Declaration instead of an EMD)"},
+  "G07": {"product_supported": true, "criterion": "turnover", "document_answerability_draft": "yes from the documents; general MSE policy is outside them"},
+  "G08": {"product_supported": false, "criterion": "bank guarantee for capacity being deployed", "document_answerability_draft": "yes"},
+  "G09": {"product_supported": false, "criterion": "bid submission date", "document_answerability_draft": "yes"},
+  "G10": {"product_supported": false, "criterion": "compute capacity", "document_answerability_draft": "yes"},
+  "G11": {"product_supported": false, "criterion": "technical scoring", "document_answerability_draft": "yes"},
+  "G12": {"product_supported": true, "criterion": "similar_work", "document_answerability_draft": "yes: the documents set no similar-work value"}
+ }
+}

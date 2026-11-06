@@ -1,0 +1,1024 @@
+{
+ "N1/bm25": {
+  "http": 200,
+  "body": {
+   "status": "insufficient_evidence",
+   "mode": "deterministic",
+   "criterion": {
+    "key": "turnover",
+    "label": "Annual turnover"
+   },
+   "tender_id": null,
+   "tender_selection": "none",
+   "inputs": {
+    "bidder_category": "none of the listed categories",
+    "lot": null,
+    "as_of": "2025-12-20",
+    "bidder_value": null,
+    "bidder_value_inr": null,
+    "tender_id": null,
+    "intent": "requirement",
+    "provenance": {
+     "bidder category": "question",
+     "as-of date": "question"
+    }
+   },
+   "conclusion": {
+    "text": "No annual turnover requirement was found in this pack.",
+    "statements": []
+   },
+   "required_input": [],
+   "source_chain": [],
+   "links": [],
+   "warnings": [],
+   "review_required": false,
+   "scope_note": "Assesses one qualification criterion only; it is not a full bid-eligibility decision.",
+   "related_passages": [
+    {
+     "chunk_id": 2053,
+     "filename": "document-3.pdf",
+     "page": 189,
+     "text": "S.NO.: 315; Clause No.: 5.2 (Rows 2 & 4); Section No.: Eligibility Criteria; Statement as per RFE: Average annual turnover of ₹50 Crores” and “Minimum 200 employees”. “MSMEs and Startups may be considered for exemption at NeGD’s discretion.; Query by Bidder: The bidder (Kerdos Infrasoft Pvt. Ltd.) requests exemption from turnover and employee strength criteria as a registered MSME/Startup and seeks confirmation on applicability of; Column 7: Please Refer Corrigendum.",
+     "source_url": "/v1/packs/c209e20a31e2/sources/2053"
+    },
+    {
+     "chunk_id": 804,
+     "filename": "Tender-Doc.pdf",
+     "page": 70,
+     "text": "S.No.: Average Annual Turnover (₹ Crores).",
+     "source_url": "/v1/packs/c209e20a31e2/sources/804"
+    },
+    {
+     "chunk_id": 1476,
+     "filename": "document-3.pdf",
+     "page": 83,
+     "text": "S.NO.: 44; Section No.: Eligibility – Turnover Relaxation; Query by Bidder: Request clarity on documentary criteria for startup/MSME turnover relaxation. Will MSME certification suffice as proof; Column 7: Please refer Corrigendum..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1476"
+    },
+    {
+     "chunk_id": 1721,
+     "filename": "document-3.pdf",
+     "page": 123,
+     "text": "S.NO.: 172; Clause No.: 5.2 – Financial Turnover; Page No.: 32; Section No.: Section 5 – Pre- Qualification; Statement as per RFE: The bidder should have an average annual turnover of at least INR 50 Crores during the last three financial years.; Query by Bidder: To ensure that the agencies empanelled have the financial capacity to scale up rapidly as per the resource requirements, it is requested to reconsider the average annual turnover requirement. Alternatively, it is suggested that there can be distinct empanelments for Tier-1 and Tier-2 firms (based on criteria such as financial; Column ",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1721"
+    },
+    {
+     "chunk_id": 456,
+     "filename": "Tender-Doc.pdf",
+     "page": 32,
+     "text": "S.No.: 2; Eligibility Parameter: Financial Turnover; Minimum Requirement / Criteria: The bidder should have an average annual turnover of at least INR 50 Crores during the last three financial years (FY 2022–23, 2023– 24, 2024–25). MSMEs and Startups may be considered for exemption at NeGD’s discretion.; Evidence / Documents to be Submitted: Certificate from Statutory Auditor / Chartered Accountant indicating annual turnover from last 3 financial years..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/456"
+    },
+    {
+     "chunk_id": 1066,
+     "filename": "document-3.pdf",
+     "page": 8,
+     "text": "S.no.: 2.; Eligibility Parameter: Financial Turnover; Minimum Requirement / Criteria: The bidder should have an average annual turnover of at least INR 50 Crores during the last three financial years (FY 2022–23, 2023 24, 2024–25). MSMEs and Startups may be considered for exemption at NeGD’s discretion.; Evidence / Documents to be Submitted: Certificate from Statutory Auditor / Chartered Accountant indicating annual turnover from last 3 financial years..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1066"
+    },
+    {
+     "chunk_id": 2154,
+     "filename": "document-3.pdf",
+     "page": 206,
+     "text": "S.NO.: 365; Clause No.: 5.2 #2; Page No.: 32; Section No.: 5.2 Eligibility (Pre- Qualification) Criteria; Statement as per RFE: The bidder should have an average annual turnover of INR 50 Crores during the last three financial year. MSMEs may be considered for exemption at NeGD’s discretion.; Query by Bidder: Please allow relaxation for average annual turnover for MSMEs from INR 50 Crores to INR 5 Crores; Column 7: Please refer corrigendum..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/2154"
+    },
+    {
+     "chunk_id": 2111,
+     "filename": "document-3.pdf",
+     "page": 199,
+     "text": "S.NO.: 342; Clause No.: 5.2 (Row 2); Section No.: Eligibility Criteria; Statement as per RFE: Minimum average turnover of ₹50 Crores for last 3 FYs; MSMEs/Startups may be considered for exemption at NeGD’s discretion.; Query by Bidder: Bidder seeks clarification on minimum turnover for MSMEs/Startups; proposes ₹15 Crores average turnover for Societies/MSMEs/Startups.; Column 7: Please refer Corrigendum..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/2111"
+    },
+    {
+     "chunk_id": 1783,
+     "filename": "document-3.pdf",
+     "page": 133,
+     "text": "S.NO.: 204; Clause No.: Annexure VI – Financial Strength Format; Page No.: 70; Section No.: Turnover from AI/ML or Technology Services (₹ Crores); Statement as per RFE: The average turnover must be ≥ ₹50 Crores mostly from AI/ML or technology services.; Query by Bidder: This is not consistent with what is mentioned in the eligibility criteria. Please clarify,; Column 7: Please refer corrigendum..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1783"
+    },
+    {
+     "chunk_id": 1064,
+     "filename": "document-3.pdf",
+     "page": 8,
+     "text": "S. No: 5.; Column 2: 32; Particulars: 5.2 (Point no. 2) Financial Turnover; Existing Covenants: S.no. Eligibility Minimum Evidence / Parameter Requirement / Documents to Criteria be Submitted 2. Financial The bidder should Certificate Turnover have an average from Statutory annual turnover of Auditor / at least INR 50 Chartered Crores during the Accountant last three financial indicating years (FY 2022–23, annual 2023 24, 2024–25). turnover from MSMEs and last 3 financial Startups may be years. considered for exemption at NeGD’s discretion.; Column 8: S.no.; Column 9: Eligibility Parameter; Co",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1064"
+    }
+   ],
+   "retrieval": {
+    "system": "bm25",
+    "budget": 10,
+    "seed_count": 10,
+    "chain_reserved": 0,
+    "chain_truncated": false,
+    "context_chunk_ids": [
+     2053,
+     804,
+     1476,
+     1721,
+     456,
+     1066,
+     2154,
+     2111,
+     1783,
+     1064
+    ]
+   },
+   "latency_ms": 117.74
+  }
+ },
+ "N1/linkrag": {
+  "http": 200,
+  "body": {
+   "status": "insufficient_evidence",
+   "mode": "deterministic",
+   "criterion": {
+    "key": "turnover",
+    "label": "Annual turnover"
+   },
+   "tender_id": null,
+   "tender_selection": "none",
+   "inputs": {
+    "bidder_category": "none of the listed categories",
+    "lot": null,
+    "as_of": "2025-12-20",
+    "bidder_value": null,
+    "bidder_value_inr": null,
+    "tender_id": null,
+    "intent": "requirement",
+    "provenance": {
+     "bidder category": "question",
+     "as-of date": "question"
+    }
+   },
+   "conclusion": {
+    "text": "No annual turnover requirement was found in this pack.",
+    "statements": []
+   },
+   "required_input": [],
+   "source_chain": [],
+   "links": [],
+   "warnings": [],
+   "review_required": false,
+   "scope_note": "Assesses one qualification criterion only; it is not a full bid-eligibility decision.",
+   "related_passages": [
+    {
+     "chunk_id": 2053,
+     "filename": "document-3.pdf",
+     "page": 189,
+     "text": "S.NO.: 315; Clause No.: 5.2 (Rows 2 & 4); Section No.: Eligibility Criteria; Statement as per RFE: Average annual turnover of ₹50 Crores” and “Minimum 200 employees”. “MSMEs and Startups may be considered for exemption at NeGD’s discretion.; Query by Bidder: The bidder (Kerdos Infrasoft Pvt. Ltd.) requests exemption from turnover and employee strength criteria as a registered MSME/Startup and seeks confirmation on applicability of; Column 7: Please Refer Corrigendum.",
+     "source_url": "/v1/packs/c209e20a31e2/sources/2053"
+    },
+    {
+     "chunk_id": 804,
+     "filename": "Tender-Doc.pdf",
+     "page": 70,
+     "text": "S.No.: Average Annual Turnover (₹ Crores).",
+     "source_url": "/v1/packs/c209e20a31e2/sources/804"
+    },
+    {
+     "chunk_id": 1476,
+     "filename": "document-3.pdf",
+     "page": 83,
+     "text": "S.NO.: 44; Section No.: Eligibility – Turnover Relaxation; Query by Bidder: Request clarity on documentary criteria for startup/MSME turnover relaxation. Will MSME certification suffice as proof; Column 7: Please refer Corrigendum..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1476"
+    },
+    {
+     "chunk_id": 1721,
+     "filename": "document-3.pdf",
+     "page": 123,
+     "text": "S.NO.: 172; Clause No.: 5.2 – Financial Turnover; Page No.: 32; Section No.: Section 5 – Pre- Qualification; Statement as per RFE: The bidder should have an average annual turnover of at least INR 50 Crores during the last three financial years.; Query by Bidder: To ensure that the agencies empanelled have the financial capacity to scale up rapidly as per the resource requirements, it is requested to reconsider the average annual turnover requirement. Alternatively, it is suggested that there can be distinct empanelments for Tier-1 and Tier-2 firms (based on criteria such as financial; Column ",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1721"
+    },
+    {
+     "chunk_id": 456,
+     "filename": "Tender-Doc.pdf",
+     "page": 32,
+     "text": "S.No.: 2; Eligibility Parameter: Financial Turnover; Minimum Requirement / Criteria: The bidder should have an average annual turnover of at least INR 50 Crores during the last three financial years (FY 2022–23, 2023– 24, 2024–25). MSMEs and Startups may be considered for exemption at NeGD’s discretion.; Evidence / Documents to be Submitted: Certificate from Statutory Auditor / Chartered Accountant indicating annual turnover from last 3 financial years..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/456"
+    },
+    {
+     "chunk_id": 1066,
+     "filename": "document-3.pdf",
+     "page": 8,
+     "text": "S.no.: 2.; Eligibility Parameter: Financial Turnover; Minimum Requirement / Criteria: The bidder should have an average annual turnover of at least INR 50 Crores during the last three financial years (FY 2022–23, 2023 24, 2024–25). MSMEs and Startups may be considered for exemption at NeGD’s discretion.; Evidence / Documents to be Submitted: Certificate from Statutory Auditor / Chartered Accountant indicating annual turnover from last 3 financial years..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1066"
+    },
+    {
+     "chunk_id": 2154,
+     "filename": "document-3.pdf",
+     "page": 206,
+     "text": "S.NO.: 365; Clause No.: 5.2 #2; Page No.: 32; Section No.: 5.2 Eligibility (Pre- Qualification) Criteria; Statement as per RFE: The bidder should have an average annual turnover of INR 50 Crores during the last three financial year. MSMEs may be considered for exemption at NeGD’s discretion.; Query by Bidder: Please allow relaxation for average annual turnover for MSMEs from INR 50 Crores to INR 5 Crores; Column 7: Please refer corrigendum..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/2154"
+    },
+    {
+     "chunk_id": 2111,
+     "filename": "document-3.pdf",
+     "page": 199,
+     "text": "S.NO.: 342; Clause No.: 5.2 (Row 2); Section No.: Eligibility Criteria; Statement as per RFE: Minimum average turnover of ₹50 Crores for last 3 FYs; MSMEs/Startups may be considered for exemption at NeGD’s discretion.; Query by Bidder: Bidder seeks clarification on minimum turnover for MSMEs/Startups; proposes ₹15 Crores average turnover for Societies/MSMEs/Startups.; Column 7: Please refer Corrigendum..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/2111"
+    },
+    {
+     "chunk_id": 1783,
+     "filename": "document-3.pdf",
+     "page": 133,
+     "text": "S.NO.: 204; Clause No.: Annexure VI – Financial Strength Format; Page No.: 70; Section No.: Turnover from AI/ML or Technology Services (₹ Crores); Statement as per RFE: The average turnover must be ≥ ₹50 Crores mostly from AI/ML or technology services.; Query by Bidder: This is not consistent with what is mentioned in the eligibility criteria. Please clarify,; Column 7: Please refer corrigendum..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1783"
+    },
+    {
+     "chunk_id": 1064,
+     "filename": "document-3.pdf",
+     "page": 8,
+     "text": "S. No: 5.; Column 2: 32; Particulars: 5.2 (Point no. 2) Financial Turnover; Existing Covenants: S.no. Eligibility Minimum Evidence / Parameter Requirement / Documents to Criteria be Submitted 2. Financial The bidder should Certificate Turnover have an average from Statutory annual turnover of Auditor / at least INR 50 Chartered Crores during the Accountant last three financial indicating years (FY 2022–23, annual 2023 24, 2024–25). turnover from MSMEs and last 3 financial Startups may be years. considered for exemption at NeGD’s discretion.; Column 8: S.no.; Column 9: Eligibility Parameter; Co",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1064"
+    }
+   ],
+   "retrieval": {
+    "system": "linkrag",
+    "budget": 10,
+    "seed_count": 20,
+    "chain_reserved": 0,
+    "chain_truncated": false,
+    "context_chunk_ids": [
+     2053,
+     804,
+     1476,
+     1721,
+     456,
+     1066,
+     2154,
+     2111,
+     1783,
+     1064
+    ]
+   },
+   "latency_ms": 13.13
+  }
+ },
+ "N2/bm25": {
+  "http": 200,
+  "body": {
+   "status": "insufficient_evidence",
+   "mode": "deterministic",
+   "criterion": {
+    "key": "turnover",
+    "label": "Annual turnover"
+   },
+   "tender_id": null,
+   "tender_selection": "none",
+   "inputs": {
+    "bidder_category": "msme",
+    "lot": null,
+    "as_of": "2025-12-20",
+    "bidder_value": null,
+    "bidder_value_inr": null,
+    "tender_id": null,
+    "intent": "requirement",
+    "provenance": {
+     "bidder category": "question",
+     "as-of date": "question"
+    }
+   },
+   "conclusion": {
+    "text": "No annual turnover requirement was found in this pack.",
+    "statements": []
+   },
+   "required_input": [],
+   "source_chain": [],
+   "links": [],
+   "warnings": [],
+   "review_required": false,
+   "scope_note": "Assesses one qualification criterion only; it is not a full bid-eligibility decision.",
+   "related_passages": [
+    {
+     "chunk_id": 1065,
+     "filename": "document-3.pdf",
+     "page": 8,
+     "text": "Column 8: 2.; Column 9: Financial Turnover; Column 10: The bidder should have an average annual turnover of at least INR 25 Crores during the last three financial years (FY 2022– 23, 2023 24, 2024–25). MSMEs and Startups are exempted from this Criterion.; Column 11: Certificate from Statutory Auditor / Chartered Accountant (on CA’s letterhead with CA registration no.) indicating annual turnover from last 3 financial years. For Startups/MSM Es availing exemption,.",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1065"
+    },
+    {
+     "chunk_id": 2053,
+     "filename": "document-3.pdf",
+     "page": 189,
+     "text": "S.NO.: 315; Clause No.: 5.2 (Rows 2 & 4); Section No.: Eligibility Criteria; Statement as per RFE: Average annual turnover of ₹50 Crores” and “Minimum 200 employees”. “MSMEs and Startups may be considered for exemption at NeGD’s discretion.; Query by Bidder: The bidder (Kerdos Infrasoft Pvt. Ltd.) requests exemption from turnover and employee strength criteria as a registered MSME/Startup and seeks confirmation on applicability of; Column 7: Please Refer Corrigendum.",
+     "source_url": "/v1/packs/c209e20a31e2/sources/2053"
+    },
+    {
+     "chunk_id": 456,
+     "filename": "Tender-Doc.pdf",
+     "page": 32,
+     "text": "S.No.: 2; Eligibility Parameter: Financial Turnover; Minimum Requirement / Criteria: The bidder should have an average annual turnover of at least INR 50 Crores during the last three financial years (FY 2022–23, 2023– 24, 2024–25). MSMEs and Startups may be considered for exemption at NeGD’s discretion.; Evidence / Documents to be Submitted: Certificate from Statutory Auditor / Chartered Accountant indicating annual turnover from last 3 financial years..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/456"
+    },
+    {
+     "chunk_id": 1066,
+     "filename": "document-3.pdf",
+     "page": 8,
+     "text": "S.no.: 2.; Eligibility Parameter: Financial Turnover; Minimum Requirement / Criteria: The bidder should have an average annual turnover of at least INR 50 Crores during the last three financial years (FY 2022–23, 2023 24, 2024–25). MSMEs and Startups may be considered for exemption at NeGD’s discretion.; Evidence / Documents to be Submitted: Certificate from Statutory Auditor / Chartered Accountant indicating annual turnover from last 3 financial years..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1066"
+    },
+    {
+     "chunk_id": 806,
+     "filename": "Tender-Doc.pdf",
+     "page": 70,
+     "text": "• The average turnover must be ≥ ₹50 Crores mostly from AI/ML or technology services. • MSMEs/startups may be considered for exemption at NeGD’s discretion. (if applicable). Authorized Signatory: Name: ____________________ Designation: ______________ Seal: ___________________",
+     "source_url": "/v1/packs/c209e20a31e2/sources/806"
+    },
+    {
+     "chunk_id": 1543,
+     "filename": "document-3.pdf",
+     "page": 94,
+     "text": "S.NO.: 82; Section No.: 5.2 Eligibility Criteria; Query by Bidder: The turnover criterion specifies ₹50 Cr average turnover for FY 2022–23, 2023–24, and 2024– 25. Can startups submit alternative financial proof such as net worth certificate or provisional statements?; Column 7: Please refer corrigendum..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1543"
+    },
+    {
+     "chunk_id": 1556,
+     "filename": "document-3.pdf",
+     "page": 95,
+     "text": "S.NO.: 91; Clause No.: 5.2; Page No.: 32; Section No.: Point 4 : Human Resource Strength (PB) of Eligibility (Pre- Qualification) Criteria; Statement as per RFE: The bidder should have a minimum of 200 full-time employees on its payroll as of the RFE issue date. MSMEs and Startups may be considered for exemption at NeGD’s discretion.; Query by Bidder: 1. What type of relaxation to be provided to MSME? 2. There are some employees who have not opted for PF. What evidence to be provided for those employees?; Column 7: Please refer corrigendum..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1556"
+    },
+    {
+     "chunk_id": 1783,
+     "filename": "document-3.pdf",
+     "page": 133,
+     "text": "S.NO.: 204; Clause No.: Annexure VI – Financial Strength Format; Page No.: 70; Section No.: Turnover from AI/ML or Technology Services (₹ Crores); Statement as per RFE: The average turnover must be ≥ ₹50 Crores mostly from AI/ML or technology services.; Query by Bidder: This is not consistent with what is mentioned in the eligibility criteria. Please clarify,; Column 7: Please refer corrigendum..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1783"
+    },
+    {
+     "chunk_id": 1064,
+     "filename": "document-3.pdf",
+     "page": 8,
+     "text": "S. No: 5.; Column 2: 32; Particulars: 5.2 (Point no. 2) Financial Turnover; Existing Covenants: S.no. Eligibility Minimum Evidence / Parameter Requirement / Documents to Criteria be Submitted 2. Financial The bidder should Certificate Turnover have an average from Statutory annual turnover of Auditor / at least INR 50 Chartered Crores during the Accountant last three financial indicating years (FY 2022–23, annual 2023 24, 2024–25). turnover from MSMEs and last 3 financial Startups may be years. considered for exemption at NeGD’s discretion.; Column 8: S.no.; Column 9: Eligibility Parameter; Co",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1064"
+    },
+    {
+     "chunk_id": 1070,
+     "filename": "document-3.pdf",
+     "page": 9,
+     "text": "Revised Covenants: bidders must submit a valid DPIIT Startup Recognition Certificate and/or MSME Udyam Registration Certificate..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1070"
+    }
+   ],
+   "retrieval": {
+    "system": "bm25",
+    "budget": 10,
+    "seed_count": 10,
+    "chain_reserved": 0,
+    "chain_truncated": false,
+    "context_chunk_ids": [
+     1065,
+     2053,
+     456,
+     1066,
+     806,
+     1543,
+     1556,
+     1783,
+     1064,
+     1070
+    ]
+   },
+   "latency_ms": 12.19
+  }
+ },
+ "N2/linkrag": {
+  "http": 200,
+  "body": {
+   "status": "insufficient_evidence",
+   "mode": "deterministic",
+   "criterion": {
+    "key": "turnover",
+    "label": "Annual turnover"
+   },
+   "tender_id": null,
+   "tender_selection": "none",
+   "inputs": {
+    "bidder_category": "msme",
+    "lot": null,
+    "as_of": "2025-12-20",
+    "bidder_value": null,
+    "bidder_value_inr": null,
+    "tender_id": null,
+    "intent": "requirement",
+    "provenance": {
+     "bidder category": "question",
+     "as-of date": "question"
+    }
+   },
+   "conclusion": {
+    "text": "No annual turnover requirement was found in this pack.",
+    "statements": []
+   },
+   "required_input": [],
+   "source_chain": [],
+   "links": [],
+   "warnings": [],
+   "review_required": false,
+   "scope_note": "Assesses one qualification criterion only; it is not a full bid-eligibility decision.",
+   "related_passages": [
+    {
+     "chunk_id": 1065,
+     "filename": "document-3.pdf",
+     "page": 8,
+     "text": "Column 8: 2.; Column 9: Financial Turnover; Column 10: The bidder should have an average annual turnover of at least INR 25 Crores during the last three financial years (FY 2022– 23, 2023 24, 2024–25). MSMEs and Startups are exempted from this Criterion.; Column 11: Certificate from Statutory Auditor / Chartered Accountant (on CA’s letterhead with CA registration no.) indicating annual turnover from last 3 financial years. For Startups/MSM Es availing exemption,.",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1065"
+    },
+    {
+     "chunk_id": 2053,
+     "filename": "document-3.pdf",
+     "page": 189,
+     "text": "S.NO.: 315; Clause No.: 5.2 (Rows 2 & 4); Section No.: Eligibility Criteria; Statement as per RFE: Average annual turnover of ₹50 Crores” and “Minimum 200 employees”. “MSMEs and Startups may be considered for exemption at NeGD’s discretion.; Query by Bidder: The bidder (Kerdos Infrasoft Pvt. Ltd.) requests exemption from turnover and employee strength criteria as a registered MSME/Startup and seeks confirmation on applicability of; Column 7: Please Refer Corrigendum.",
+     "source_url": "/v1/packs/c209e20a31e2/sources/2053"
+    },
+    {
+     "chunk_id": 456,
+     "filename": "Tender-Doc.pdf",
+     "page": 32,
+     "text": "S.No.: 2; Eligibility Parameter: Financial Turnover; Minimum Requirement / Criteria: The bidder should have an average annual turnover of at least INR 50 Crores during the last three financial years (FY 2022–23, 2023– 24, 2024–25). MSMEs and Startups may be considered for exemption at NeGD’s discretion.; Evidence / Documents to be Submitted: Certificate from Statutory Auditor / Chartered Accountant indicating annual turnover from last 3 financial years..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/456"
+    },
+    {
+     "chunk_id": 1066,
+     "filename": "document-3.pdf",
+     "page": 8,
+     "text": "S.no.: 2.; Eligibility Parameter: Financial Turnover; Minimum Requirement / Criteria: The bidder should have an average annual turnover of at least INR 50 Crores during the last three financial years (FY 2022–23, 2023 24, 2024–25). MSMEs and Startups may be considered for exemption at NeGD’s discretion.; Evidence / Documents to be Submitted: Certificate from Statutory Auditor / Chartered Accountant indicating annual turnover from last 3 financial years..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1066"
+    },
+    {
+     "chunk_id": 806,
+     "filename": "Tender-Doc.pdf",
+     "page": 70,
+     "text": "• The average turnover must be ≥ ₹50 Crores mostly from AI/ML or technology services. • MSMEs/startups may be considered for exemption at NeGD’s discretion. (if applicable). Authorized Signatory: Name: ____________________ Designation: ______________ Seal: ___________________",
+     "source_url": "/v1/packs/c209e20a31e2/sources/806"
+    },
+    {
+     "chunk_id": 1543,
+     "filename": "document-3.pdf",
+     "page": 94,
+     "text": "S.NO.: 82; Section No.: 5.2 Eligibility Criteria; Query by Bidder: The turnover criterion specifies ₹50 Cr average turnover for FY 2022–23, 2023–24, and 2024– 25. Can startups submit alternative financial proof such as net worth certificate or provisional statements?; Column 7: Please refer corrigendum..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1543"
+    },
+    {
+     "chunk_id": 1556,
+     "filename": "document-3.pdf",
+     "page": 95,
+     "text": "S.NO.: 91; Clause No.: 5.2; Page No.: 32; Section No.: Point 4 : Human Resource Strength (PB) of Eligibility (Pre- Qualification) Criteria; Statement as per RFE: The bidder should have a minimum of 200 full-time employees on its payroll as of the RFE issue date. MSMEs and Startups may be considered for exemption at NeGD’s discretion.; Query by Bidder: 1. What type of relaxation to be provided to MSME? 2. There are some employees who have not opted for PF. What evidence to be provided for those employees?; Column 7: Please refer corrigendum..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1556"
+    },
+    {
+     "chunk_id": 1783,
+     "filename": "document-3.pdf",
+     "page": 133,
+     "text": "S.NO.: 204; Clause No.: Annexure VI – Financial Strength Format; Page No.: 70; Section No.: Turnover from AI/ML or Technology Services (₹ Crores); Statement as per RFE: The average turnover must be ≥ ₹50 Crores mostly from AI/ML or technology services.; Query by Bidder: This is not consistent with what is mentioned in the eligibility criteria. Please clarify,; Column 7: Please refer corrigendum..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1783"
+    },
+    {
+     "chunk_id": 1064,
+     "filename": "document-3.pdf",
+     "page": 8,
+     "text": "S. No: 5.; Column 2: 32; Particulars: 5.2 (Point no. 2) Financial Turnover; Existing Covenants: S.no. Eligibility Minimum Evidence / Parameter Requirement / Documents to Criteria be Submitted 2. Financial The bidder should Certificate Turnover have an average from Statutory annual turnover of Auditor / at least INR 50 Chartered Crores during the Accountant last three financial indicating years (FY 2022–23, annual 2023 24, 2024–25). turnover from MSMEs and last 3 financial Startups may be years. considered for exemption at NeGD’s discretion.; Column 8: S.no.; Column 9: Eligibility Parameter; Co",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1064"
+    },
+    {
+     "chunk_id": 1070,
+     "filename": "document-3.pdf",
+     "page": 9,
+     "text": "Revised Covenants: bidders must submit a valid DPIIT Startup Recognition Certificate and/or MSME Udyam Registration Certificate..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1070"
+    }
+   ],
+   "retrieval": {
+    "system": "linkrag",
+    "budget": 10,
+    "seed_count": 20,
+    "chain_reserved": 0,
+    "chain_truncated": false,
+    "context_chunk_ids": [
+     1065,
+     2053,
+     456,
+     1066,
+     806,
+     1543,
+     1556,
+     1783,
+     1064,
+     1070
+    ]
+   },
+   "latency_ms": 13.44
+  }
+ },
+ "N3/bm25": {
+  "http": 200,
+  "body": {
+   "status": "insufficient_evidence",
+   "mode": "deterministic",
+   "criterion": {
+    "key": "net_worth",
+    "label": "Net worth"
+   },
+   "tender_id": null,
+   "tender_selection": "none",
+   "inputs": {
+    "bidder_category": null,
+    "lot": null,
+    "as_of": "2025-12-20",
+    "bidder_value": null,
+    "bidder_value_inr": null,
+    "tender_id": null,
+    "intent": "requirement",
+    "provenance": {
+     "as-of date": "question"
+    }
+   },
+   "conclusion": {
+    "text": "No net worth requirement was found in this pack.",
+    "statements": []
+   },
+   "required_input": [],
+   "source_chain": [],
+   "links": [],
+   "warnings": [],
+   "review_required": false,
+   "scope_note": "Assesses one qualification criterion only; it is not a full bid-eligibility decision.",
+   "related_passages": [
+    {
+     "chunk_id": 457,
+     "filename": "Tender-Doc.pdf",
+     "page": 32,
+     "text": "S.No.: 3; Eligibility Parameter: Positive Net worth; Minimum Requirement / Criteria: The Bidder shall have positive net worth for the three consecutive financial years (FY 2021-22, 2022- 23, 2023-24).; Evidence / Documents to be Submitted: Relevant net worth certificate signed by Statutory Auditor or Chartered Accountant for three financial years (FY 2021-22, 2022-23, 2023- 24)..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/457"
+    },
+    {
+     "chunk_id": 1071,
+     "filename": "document-3.pdf",
+     "page": 9,
+     "text": "S. No: 5.; Column 2: 32; Particulars: 5.2 (Point no. 3) Positive net worth; Existing Covenants: The Bidder shall have positive net worth for the three consecutive financial years (FY 2021-22, 2022-23, 2023-24).; Revised Covenants: This clause is removed..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1071"
+    },
+    {
+     "chunk_id": 1637,
+     "filename": "document-3.pdf",
+     "page": 108,
+     "text": "S.NO.: 134; Clause No.: 5.2; Page No.: 32; Section No.: 5.2 Eligibility (Pre- Qualification) Criteria; Statement as per RFE: Positive Net worth The Bidder shall have positive net worth for the three consecutive financial years (FY 2021-22, 2022- 23, 2023-24).; Query by Bidder: We request that exemption shall be provided to startups in financial criteria, under Rule 173 (i) of GFR 2017) and Manual for Procurement of Goods 2017 published by Ministry of Finance Reference: Office memorandum no: NO DPE/7 (4)/2007-Fin. Government of India, Ministry of heavy Industries and Public Enterprises, Departm",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1637"
+    },
+    {
+     "chunk_id": 1477,
+     "filename": "document-3.pdf",
+     "page": 83,
+     "text": "S.NO.: 45; Section No.: Eligibility – Net Worth; Query by Bidder: Is there any relaxation for MSMEs. Will MSME certification suffice as proof; Column 7: Please refer Corrigendum..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1477"
+    },
+    {
+     "chunk_id": 985,
+     "filename": "Pre-Bid-Meeting-1.pdf",
+     "page": 1,
+     "text": "Date: 3rd December, 2025",
+     "source_url": "/v1/packs/c209e20a31e2/sources/985"
+    },
+    {
+     "chunk_id": 1010,
+     "filename": "document-3.pdf",
+     "page": 2,
+     "text": "Activity: Issue of clarifications / Corrigendum; Date/Deadline: 3rd December 2025 Corrigendum issued dated 21st November 2025 - New date : 10 December 2025; Remarks: Posted on NeGD Website and CPP portals.",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1010"
+    },
+    {
+     "chunk_id": 1017,
+     "filename": "document-3.pdf",
+     "page": 3,
+     "text": "Column 7: Opening of Pre- Qualification Bids; Column 8: 17 December 2025 Corrigendum issued dated 21st November 2025 - New date : 26th December 2025 (16:00 IST); Column 9: Conducted online via CPP.",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1017"
+    },
+    {
+     "chunk_id": 1543,
+     "filename": "document-3.pdf",
+     "page": 94,
+     "text": "S.NO.: 82; Section No.: 5.2 Eligibility Criteria; Query by Bidder: The turnover criterion specifies ₹50 Cr average turnover for FY 2022–23, 2023–24, and 2024– 25. Can startups submit alternative financial proof such as net worth certificate or provisional statements?; Column 7: Please refer corrigendum..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1543"
+    },
+    {
+     "chunk_id": 1000,
+     "filename": "document-3.pdf",
+     "page": 2,
+     "text": "S. No: 1.; Column 2: 15; Particulars: 1.1 Important Dates; Existing Covenants: Activity Date/Deadline Remarks Release of RFE 18 November Published on 2025 NeGD and CPP portals Last date for 24 November Email: submission 2025 director.pm@di of queries gitalindia.gov.in Pre-bid meeting 28 November Meeting link to (virtual) 2025 be shared on NeGD website Issue of 3rd December Posted on clarifications / 2025 NeGD Website Corrigendum Corrigendum and CPP issued dated 21st portals November 2025 - New date : 10 December 2025 Proposal 15 December Online submission 2025 submission via deadline (15:00 IS",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1000"
+    },
+    {
+     "chunk_id": 304,
+     "filename": "Tender-Doc.pdf",
+     "page": 15,
+     "text": "Activity: Financial opening; Date / Deadline: 26 December 2025; Remarks: VC.",
+     "source_url": "/v1/packs/c209e20a31e2/sources/304"
+    }
+   ],
+   "retrieval": {
+    "system": "bm25",
+    "budget": 10,
+    "seed_count": 10,
+    "chain_reserved": 0,
+    "chain_truncated": false,
+    "context_chunk_ids": [
+     457,
+     1071,
+     1637,
+     1477,
+     985,
+     1010,
+     1017,
+     1543,
+     1000,
+     304
+    ]
+   },
+   "latency_ms": 17.9
+  }
+ },
+ "N3/linkrag": {
+  "http": 200,
+  "body": {
+   "status": "insufficient_evidence",
+   "mode": "deterministic",
+   "criterion": {
+    "key": "net_worth",
+    "label": "Net worth"
+   },
+   "tender_id": null,
+   "tender_selection": "none",
+   "inputs": {
+    "bidder_category": null,
+    "lot": null,
+    "as_of": "2025-12-20",
+    "bidder_value": null,
+    "bidder_value_inr": null,
+    "tender_id": null,
+    "intent": "requirement",
+    "provenance": {
+     "as-of date": "question"
+    }
+   },
+   "conclusion": {
+    "text": "No net worth requirement was found in this pack.",
+    "statements": []
+   },
+   "required_input": [],
+   "source_chain": [],
+   "links": [],
+   "warnings": [],
+   "review_required": false,
+   "scope_note": "Assesses one qualification criterion only; it is not a full bid-eligibility decision.",
+   "related_passages": [
+    {
+     "chunk_id": 457,
+     "filename": "Tender-Doc.pdf",
+     "page": 32,
+     "text": "S.No.: 3; Eligibility Parameter: Positive Net worth; Minimum Requirement / Criteria: The Bidder shall have positive net worth for the three consecutive financial years (FY 2021-22, 2022- 23, 2023-24).; Evidence / Documents to be Submitted: Relevant net worth certificate signed by Statutory Auditor or Chartered Accountant for three financial years (FY 2021-22, 2022-23, 2023- 24)..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/457"
+    },
+    {
+     "chunk_id": 1071,
+     "filename": "document-3.pdf",
+     "page": 9,
+     "text": "S. No: 5.; Column 2: 32; Particulars: 5.2 (Point no. 3) Positive net worth; Existing Covenants: The Bidder shall have positive net worth for the three consecutive financial years (FY 2021-22, 2022-23, 2023-24).; Revised Covenants: This clause is removed..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1071"
+    },
+    {
+     "chunk_id": 1637,
+     "filename": "document-3.pdf",
+     "page": 108,
+     "text": "S.NO.: 134; Clause No.: 5.2; Page No.: 32; Section No.: 5.2 Eligibility (Pre- Qualification) Criteria; Statement as per RFE: Positive Net worth The Bidder shall have positive net worth for the three consecutive financial years (FY 2021-22, 2022- 23, 2023-24).; Query by Bidder: We request that exemption shall be provided to startups in financial criteria, under Rule 173 (i) of GFR 2017) and Manual for Procurement of Goods 2017 published by Ministry of Finance Reference: Office memorandum no: NO DPE/7 (4)/2007-Fin. Government of India, Ministry of heavy Industries and Public Enterprises, Departm",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1637"
+    },
+    {
+     "chunk_id": 1477,
+     "filename": "document-3.pdf",
+     "page": 83,
+     "text": "S.NO.: 45; Section No.: Eligibility – Net Worth; Query by Bidder: Is there any relaxation for MSMEs. Will MSME certification suffice as proof; Column 7: Please refer Corrigendum..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1477"
+    },
+    {
+     "chunk_id": 985,
+     "filename": "Pre-Bid-Meeting-1.pdf",
+     "page": 1,
+     "text": "Date: 3rd December, 2025",
+     "source_url": "/v1/packs/c209e20a31e2/sources/985"
+    },
+    {
+     "chunk_id": 1010,
+     "filename": "document-3.pdf",
+     "page": 2,
+     "text": "Activity: Issue of clarifications / Corrigendum; Date/Deadline: 3rd December 2025 Corrigendum issued dated 21st November 2025 - New date : 10 December 2025; Remarks: Posted on NeGD Website and CPP portals.",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1010"
+    },
+    {
+     "chunk_id": 1017,
+     "filename": "document-3.pdf",
+     "page": 3,
+     "text": "Column 7: Opening of Pre- Qualification Bids; Column 8: 17 December 2025 Corrigendum issued dated 21st November 2025 - New date : 26th December 2025 (16:00 IST); Column 9: Conducted online via CPP.",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1017"
+    },
+    {
+     "chunk_id": 1543,
+     "filename": "document-3.pdf",
+     "page": 94,
+     "text": "S.NO.: 82; Section No.: 5.2 Eligibility Criteria; Query by Bidder: The turnover criterion specifies ₹50 Cr average turnover for FY 2022–23, 2023–24, and 2024– 25. Can startups submit alternative financial proof such as net worth certificate or provisional statements?; Column 7: Please refer corrigendum..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1543"
+    },
+    {
+     "chunk_id": 1000,
+     "filename": "document-3.pdf",
+     "page": 2,
+     "text": "S. No: 1.; Column 2: 15; Particulars: 1.1 Important Dates; Existing Covenants: Activity Date/Deadline Remarks Release of RFE 18 November Published on 2025 NeGD and CPP portals Last date for 24 November Email: submission 2025 director.pm@di of queries gitalindia.gov.in Pre-bid meeting 28 November Meeting link to (virtual) 2025 be shared on NeGD website Issue of 3rd December Posted on clarifications / 2025 NeGD Website Corrigendum Corrigendum and CPP issued dated 21st portals November 2025 - New date : 10 December 2025 Proposal 15 December Online submission 2025 submission via deadline (15:00 IS",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1000"
+    },
+    {
+     "chunk_id": 304,
+     "filename": "Tender-Doc.pdf",
+     "page": 15,
+     "text": "Activity: Financial opening; Date / Deadline: 26 December 2025; Remarks: VC.",
+     "source_url": "/v1/packs/c209e20a31e2/sources/304"
+    }
+   ],
+   "retrieval": {
+    "system": "linkrag",
+    "budget": 10,
+    "seed_count": 20,
+    "chain_reserved": 0,
+    "chain_truncated": false,
+    "context_chunk_ids": [
+     457,
+     1071,
+     1637,
+     1477,
+     985,
+     1010,
+     1017,
+     1543,
+     1000,
+     304
+    ]
+   },
+   "latency_ms": 9.04
+  }
+ },
+ "N4/bm25": {
+  "http": 200,
+  "body": {
+   "status": "insufficient_evidence",
+   "mode": "deterministic",
+   "criterion": {
+    "key": "turnover",
+    "label": "Annual turnover"
+   },
+   "tender_id": null,
+   "tender_selection": "none",
+   "inputs": {
+    "bidder_category": "msme",
+    "lot": null,
+    "as_of": "2025-12-20",
+    "bidder_value": null,
+    "bidder_value_inr": null,
+    "tender_id": null,
+    "intent": "requirement",
+    "provenance": {
+     "bidder category": "question",
+     "as-of date": "question"
+    }
+   },
+   "conclusion": {
+    "text": "No annual turnover requirement was found in this pack.",
+    "statements": []
+   },
+   "required_input": [],
+   "source_chain": [],
+   "links": [],
+   "warnings": [],
+   "review_required": false,
+   "scope_note": "Assesses one qualification criterion only; it is not a full bid-eligibility decision.",
+   "related_passages": [
+    {
+     "chunk_id": 310,
+     "filename": "Tender-Doc.pdf",
+     "page": 16,
+     "text": "• The pre-bid meeting will be held virtually on 25 November 2025, open to all interested bidders. • Bidders should email their queries by 21 November 2025 (17:00 IST) in the specified format. • Consolidated responses to queries will be issued by NeGD on 1st December 2025 as an official corrigendum. • No individual clarifications will be issued beyond this date.",
+     "source_url": "/v1/packs/c209e20a31e2/sources/310"
+    },
+    {
+     "chunk_id": 1000,
+     "filename": "document-3.pdf",
+     "page": 2,
+     "text": "S. No: 1.; Column 2: 15; Particulars: 1.1 Important Dates; Existing Covenants: Activity Date/Deadline Remarks Release of RFE 18 November Published on 2025 NeGD and CPP portals Last date for 24 November Email: submission 2025 director.pm@di of queries gitalindia.gov.in Pre-bid meeting 28 November Meeting link to (virtual) 2025 be shared on NeGD website Issue of 3rd December Posted on clarifications / 2025 NeGD Website Corrigendum Corrigendum and CPP issued dated 21st portals November 2025 - New date : 10 December 2025 Proposal 15 December Online submission 2025 submission via deadline (15:00 IS",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1000"
+    },
+    {
+     "chunk_id": 1003,
+     "filename": "document-3.pdf",
+     "page": 2,
+     "text": "Column 8: Pre-bid meeting (virtual); Column 9: 3rd December 2025; Column 10: Meeting link to be shared on NeGD website.",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1003"
+    },
+    {
+     "chunk_id": 1544,
+     "filename": "document-3.pdf",
+     "page": 94,
+     "text": "S.NO.: 83; Section No.: 5.2 Eligibility Criteria; Query by Bidder: Kindly confirm whether MSME/startup relaxation applies to both turnover and operational years.; Column 7: Please refer corrigendum..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1544"
+    },
+    {
+     "chunk_id": 636,
+     "filename": "Tender-Doc.pdf",
+     "page": 54,
+     "text": "a. NeGD may, at its discretion, organize a pre-bid conference to clarify queries received from potential bidders. b. The date, time, and venue (or virtual link) for the pre-bid conference shall be indicated in",
+     "source_url": "/v1/packs/c209e20a31e2/sources/636"
+    },
+    {
+     "chunk_id": 1017,
+     "filename": "document-3.pdf",
+     "page": 3,
+     "text": "Column 7: Opening of Pre- Qualification Bids; Column 8: 17 December 2025 Corrigendum issued dated 21st November 2025 - New date : 26th December 2025 (16:00 IST); Column 9: Conducted online via CPP.",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1017"
+    },
+    {
+     "chunk_id": 1010,
+     "filename": "document-3.pdf",
+     "page": 2,
+     "text": "Activity: Issue of clarifications / Corrigendum; Date/Deadline: 3rd December 2025 Corrigendum issued dated 21st November 2025 - New date : 10 December 2025; Remarks: Posted on NeGD Website and CPP portals.",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1010"
+    },
+    {
+     "chunk_id": 783,
+     "filename": "Tender-Doc.pdf",
+     "page": 68,
+     "text": "Bidder shall submit all pre-bid queries in the following format.",
+     "source_url": "/v1/packs/c209e20a31e2/sources/783"
+    },
+    {
+     "chunk_id": 1553,
+     "filename": "document-3.pdf",
+     "page": 95,
+     "text": "S.NO.: 88; Section No.: Section 2.2 - Pre- Bid Queries; Query by Bidder: Should pre-bid queries be submitted to both ai-meity@negd.gov.in and director.pm@digitalindia.gov.in?; Column 7: Please refer corrigendum..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1553"
+    },
+    {
+     "chunk_id": 2014,
+     "filename": "document-3.pdf",
+     "page": 182,
+     "text": "S.NO.: 293; Clause No.: Section 5.2 - Eligibility Criteria; Page No.: 5.2 Eligibility (Pre- Qualification); Section No.: 32; Statement as per RFE: MSME/Startup relaxation may be considered at NeGD's discretion.; Query by Bidder: Please specify exact relaxations provided to Startups/MSMEs (Turnover reduction? HR requirement relaxation?; Column 7: Please refer corrigendum..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/2014"
+    }
+   ],
+   "retrieval": {
+    "system": "bm25",
+    "budget": 10,
+    "seed_count": 10,
+    "chain_reserved": 0,
+    "chain_truncated": false,
+    "context_chunk_ids": [
+     310,
+     1000,
+     1003,
+     1544,
+     636,
+     1017,
+     1010,
+     783,
+     1553,
+     2014
+    ]
+   },
+   "latency_ms": 10.24
+  }
+ },
+ "N4/linkrag": {
+  "http": 200,
+  "body": {
+   "status": "insufficient_evidence",
+   "mode": "deterministic",
+   "criterion": {
+    "key": "turnover",
+    "label": "Annual turnover"
+   },
+   "tender_id": null,
+   "tender_selection": "none",
+   "inputs": {
+    "bidder_category": "msme",
+    "lot": null,
+    "as_of": "2025-12-20",
+    "bidder_value": null,
+    "bidder_value_inr": null,
+    "tender_id": null,
+    "intent": "requirement",
+    "provenance": {
+     "bidder category": "question",
+     "as-of date": "question"
+    }
+   },
+   "conclusion": {
+    "text": "No annual turnover requirement was found in this pack.",
+    "statements": []
+   },
+   "required_input": [],
+   "source_chain": [],
+   "links": [],
+   "warnings": [],
+   "review_required": false,
+   "scope_note": "Assesses one qualification criterion only; it is not a full bid-eligibility decision.",
+   "related_passages": [
+    {
+     "chunk_id": 310,
+     "filename": "Tender-Doc.pdf",
+     "page": 16,
+     "text": "• The pre-bid meeting will be held virtually on 25 November 2025, open to all interested bidders. • Bidders should email their queries by 21 November 2025 (17:00 IST) in the specified format. • Consolidated responses to queries will be issued by NeGD on 1st December 2025 as an official corrigendum. • No individual clarifications will be issued beyond this date.",
+     "source_url": "/v1/packs/c209e20a31e2/sources/310"
+    },
+    {
+     "chunk_id": 1000,
+     "filename": "document-3.pdf",
+     "page": 2,
+     "text": "S. No: 1.; Column 2: 15; Particulars: 1.1 Important Dates; Existing Covenants: Activity Date/Deadline Remarks Release of RFE 18 November Published on 2025 NeGD and CPP portals Last date for 24 November Email: submission 2025 director.pm@di of queries gitalindia.gov.in Pre-bid meeting 28 November Meeting link to (virtual) 2025 be shared on NeGD website Issue of 3rd December Posted on clarifications / 2025 NeGD Website Corrigendum Corrigendum and CPP issued dated 21st portals November 2025 - New date : 10 December 2025 Proposal 15 December Online submission 2025 submission via deadline (15:00 IS",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1000"
+    },
+    {
+     "chunk_id": 1003,
+     "filename": "document-3.pdf",
+     "page": 2,
+     "text": "Column 8: Pre-bid meeting (virtual); Column 9: 3rd December 2025; Column 10: Meeting link to be shared on NeGD website.",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1003"
+    },
+    {
+     "chunk_id": 1544,
+     "filename": "document-3.pdf",
+     "page": 94,
+     "text": "S.NO.: 83; Section No.: 5.2 Eligibility Criteria; Query by Bidder: Kindly confirm whether MSME/startup relaxation applies to both turnover and operational years.; Column 7: Please refer corrigendum..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1544"
+    },
+    {
+     "chunk_id": 636,
+     "filename": "Tender-Doc.pdf",
+     "page": 54,
+     "text": "a. NeGD may, at its discretion, organize a pre-bid conference to clarify queries received from potential bidders. b. The date, time, and venue (or virtual link) for the pre-bid conference shall be indicated in",
+     "source_url": "/v1/packs/c209e20a31e2/sources/636"
+    },
+    {
+     "chunk_id": 1017,
+     "filename": "document-3.pdf",
+     "page": 3,
+     "text": "Column 7: Opening of Pre- Qualification Bids; Column 8: 17 December 2025 Corrigendum issued dated 21st November 2025 - New date : 26th December 2025 (16:00 IST); Column 9: Conducted online via CPP.",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1017"
+    },
+    {
+     "chunk_id": 1010,
+     "filename": "document-3.pdf",
+     "page": 2,
+     "text": "Activity: Issue of clarifications / Corrigendum; Date/Deadline: 3rd December 2025 Corrigendum issued dated 21st November 2025 - New date : 10 December 2025; Remarks: Posted on NeGD Website and CPP portals.",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1010"
+    },
+    {
+     "chunk_id": 783,
+     "filename": "Tender-Doc.pdf",
+     "page": 68,
+     "text": "Bidder shall submit all pre-bid queries in the following format.",
+     "source_url": "/v1/packs/c209e20a31e2/sources/783"
+    },
+    {
+     "chunk_id": 1553,
+     "filename": "document-3.pdf",
+     "page": 95,
+     "text": "S.NO.: 88; Section No.: Section 2.2 - Pre- Bid Queries; Query by Bidder: Should pre-bid queries be submitted to both ai-meity@negd.gov.in and director.pm@digitalindia.gov.in?; Column 7: Please refer corrigendum..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/1553"
+    },
+    {
+     "chunk_id": 2014,
+     "filename": "document-3.pdf",
+     "page": 182,
+     "text": "S.NO.: 293; Clause No.: Section 5.2 - Eligibility Criteria; Page No.: 5.2 Eligibility (Pre- Qualification); Section No.: 32; Statement as per RFE: MSME/Startup relaxation may be considered at NeGD's discretion.; Query by Bidder: Please specify exact relaxations provided to Startups/MSMEs (Turnover reduction? HR requirement relaxation?; Column 7: Please refer corrigendum..",
+     "source_url": "/v1/packs/c209e20a31e2/sources/2014"
+    }
+   ],
+   "retrieval": {
+    "system": "linkrag",
+    "budget": 10,
+    "seed_count": 20,
+    "chain_reserved": 0,
+    "chain_truncated": false,
+    "context_chunk_ids": [
+     310,
+     1000,
+     1003,
+     1544,
+     636,
+     1017,
+     1010,
+     783,
+     1553,
+     2014
+    ]
+   },
+   "latency_ms": 8.08
+  }
+ }
+}

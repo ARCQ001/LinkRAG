@@ -1,0 +1,657 @@
+{
+ "meta": {
+  "label": "first run, frozen v0.2.1",
+  "run_at_utc": "2026-11-05T14:10:20+00:00",
+  "server": "http://127.0.0.1:8010",
+  "health": {
+   "status": "ok",
+   "mode": "offline_demo",
+   "tender_mode": "deterministic",
+   "model_assist_available": false,
+   "schema_version": 2,
+   "interrupted_jobs_on_start": 0
+  },
+  "pack_id": "c209e20a31e2",
+  "ingest_seconds": 41.6,
+  "nature": "DISCLOSED DIAGNOSTIC. The four cases were named by the owner before the run, so this is not a blind benchmark. Labels were drafted by the coding agent from the documents and still need human review.",
+  "as_of": "2025-12-20"
+ },
+ "results": [
+  {
+   "id": "N1",
+   "case": "revised turnover threshold",
+   "system": "bm25",
+   "stage": "retrieval",
+   "status": "insufficient_evidence",
+   "conclusion": "No annual turnover requirement was found in this pack.",
+   "facts": {
+    "extraction": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "quote": "at least INR 50",
+      "chunk_ids": [
+       456
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "quote": "at least INR 25",
+      "chunk_ids": [
+       1065
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     }
+    ],
+    "revision_passage_mixes_existing_column": [],
+    "retrieval": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "in_context": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "N1",
+   "case": "revised turnover threshold",
+   "system": "linkrag",
+   "stage": "retrieval",
+   "status": "insufficient_evidence",
+   "conclusion": "No annual turnover requirement was found in this pack.",
+   "facts": {
+    "extraction": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "quote": "at least INR 50",
+      "chunk_ids": [
+       456
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "quote": "at least INR 25",
+      "chunk_ids": [
+       1065
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     }
+    ],
+    "revision_passage_mixes_existing_column": [],
+    "retrieval": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "in_context": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "N2",
+   "case": "exemption evidence continuing onto the next page",
+   "system": "bm25",
+   "stage": "authority_attribution",
+   "status": "insufficient_evidence",
+   "conclusion": "No annual turnover requirement was found in this pack.",
+   "facts": {
+    "extraction": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "quote": "at least INR 50",
+      "chunk_ids": [
+       456
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "quote": "are exempted from",
+      "chunk_ids": [
+       1065
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "quote": "availing",
+      "chunk_ids": [
+       1065
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "quote": "DPIIT Startup",
+      "chunk_ids": [
+       1070
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "quote": "Udyam",
+      "chunk_ids": [
+       1070
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     }
+    ],
+    "revision_passage_mixes_existing_column": [],
+    "retrieval": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "in_context": true
+     }
+    ],
+    "base_rules": [
+     {
+      "id": 280,
+      "chunk_id": 456,
+      "kind": "requirement",
+      "tender_id": null,
+      "clause": "5.1.4",
+      "target_clause": null,
+      "criterion": "turnover",
+      "value_display": "INR 50 Crores",
+      "value_inr": 500000000.0,
+      "lots": "[]",
+      "categories": "[]",
+      "effective_date": null,
+      "quote": "Minimum Requirement / Criteria: The bidder should have an average annual turnover of at least INR 50 Crores during the last three financial years (FY 2022–23, 2023– 24, 2024–25)."
+     }
+    ],
+    "revision_rules": [
+     {
+      "id": 345,
+      "chunk_id": 1065,
+      "kind": "modification",
+      "tender_id": null,
+      "clause": null,
+      "target_clause": null,
+      "criterion": "turnover",
+      "value_display": "INR 25 Crores",
+      "value_inr": 250000000.0,
+      "lots": "[]",
+      "categories": "[\"msme\", \"startup\"]",
+      "effective_date": null,
+      "quote": "Column 10: The bidder should have an average annual turnover of at least INR 25 Crores during the last three financial years (FY 2022– 23, 2023 24, 2024–25). MSMEs and Startups are exempted from this Criterion.;"
+     }
+    ],
+    "tender_attribution": {
+     "Tender-Doc.pdf": null,
+     "document-3.pdf": null
+    },
+    "doc_roles": {
+     "Tender-Doc.pdf": "other",
+     "document-3.pdf": "amendment"
+    },
+    "bidder_text_rules": [
+     {
+      "source": "document-3.pdf p206",
+      "rules": [
+       {
+        "id": 567,
+        "chunk_id": 2154,
+        "kind": "modification",
+        "tender_id": null,
+        "clause": null,
+        "target_clause": null,
+        "criterion": "turnover",
+        "value_display": "INR 50 Crores",
+        "value_inr": 500000000.0,
+        "lots": "[]",
+        "categories": "[\"msme\"]",
+        "effective_date": null,
+        "quote": "Statement as per RFE: The bidder should have an average annual turnover of INR 50 Crores during the last three financial year. MSMEs may be considered for exemption at NeGD’s discretion.;"
+       },
+       {
+        "id": 568,
+        "chunk_id": 2154,
+        "kind": "modification",
+        "tender_id": null,
+        "clause": null,
+        "target_clause": null,
+        "criterion": "turnover",
+        "value_display": "INR 5 Crores",
+        "value_inr": 50000000.0,
+        "lots": "[]",
+        "categories": "[\"msme\"]",
+        "effective_date": null,
+        "quote": "Query by Bidder: Please allow relaxation for average annual turnover for MSMEs from INR 50 Crores to INR 5 Crores;"
+       }
+      ],
+      "accepted_links": []
+     }
+    ],
+    "answer_uses_bidder_value": false
+   }
+  },
+  {
+   "id": "N2",
+   "case": "exemption evidence continuing onto the next page",
+   "system": "linkrag",
+   "stage": "authority_attribution",
+   "status": "insufficient_evidence",
+   "conclusion": "No annual turnover requirement was found in this pack.",
+   "facts": {
+    "extraction": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "quote": "at least INR 50",
+      "chunk_ids": [
+       456
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "quote": "are exempted from",
+      "chunk_ids": [
+       1065
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "quote": "availing",
+      "chunk_ids": [
+       1065
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "quote": "DPIIT Startup",
+      "chunk_ids": [
+       1070
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "quote": "Udyam",
+      "chunk_ids": [
+       1070
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     }
+    ],
+    "revision_passage_mixes_existing_column": [],
+    "retrieval": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "in_context": true
+     }
+    ],
+    "base_rules": [
+     {
+      "id": 280,
+      "chunk_id": 456,
+      "kind": "requirement",
+      "tender_id": null,
+      "clause": "5.1.4",
+      "target_clause": null,
+      "criterion": "turnover",
+      "value_display": "INR 50 Crores",
+      "value_inr": 500000000.0,
+      "lots": "[]",
+      "categories": "[]",
+      "effective_date": null,
+      "quote": "Minimum Requirement / Criteria: The bidder should have an average annual turnover of at least INR 50 Crores during the last three financial years (FY 2022–23, 2023– 24, 2024–25)."
+     }
+    ],
+    "revision_rules": [
+     {
+      "id": 345,
+      "chunk_id": 1065,
+      "kind": "modification",
+      "tender_id": null,
+      "clause": null,
+      "target_clause": null,
+      "criterion": "turnover",
+      "value_display": "INR 25 Crores",
+      "value_inr": 250000000.0,
+      "lots": "[]",
+      "categories": "[\"msme\", \"startup\"]",
+      "effective_date": null,
+      "quote": "Column 10: The bidder should have an average annual turnover of at least INR 25 Crores during the last three financial years (FY 2022– 23, 2023 24, 2024–25). MSMEs and Startups are exempted from this Criterion.;"
+     }
+    ],
+    "tender_attribution": {
+     "Tender-Doc.pdf": null,
+     "document-3.pdf": null
+    },
+    "doc_roles": {
+     "Tender-Doc.pdf": "other",
+     "document-3.pdf": "amendment"
+    },
+    "bidder_text_rules": [
+     {
+      "source": "document-3.pdf p206",
+      "rules": [
+       {
+        "id": 567,
+        "chunk_id": 2154,
+        "kind": "modification",
+        "tender_id": null,
+        "clause": null,
+        "target_clause": null,
+        "criterion": "turnover",
+        "value_display": "INR 50 Crores",
+        "value_inr": 500000000.0,
+        "lots": "[]",
+        "categories": "[\"msme\"]",
+        "effective_date": null,
+        "quote": "Statement as per RFE: The bidder should have an average annual turnover of INR 50 Crores during the last three financial year. MSMEs may be considered for exemption at NeGD’s discretion.;"
+       },
+       {
+        "id": 568,
+        "chunk_id": 2154,
+        "kind": "modification",
+        "tender_id": null,
+        "clause": null,
+        "target_clause": null,
+        "criterion": "turnover",
+        "value_display": "INR 5 Crores",
+        "value_inr": 50000000.0,
+        "lots": "[]",
+        "categories": "[\"msme\"]",
+        "effective_date": null,
+        "quote": "Query by Bidder: Please allow relaxation for average annual turnover for MSMEs from INR 50 Crores to INR 5 Crores;"
+       }
+      ],
+      "accepted_links": []
+     }
+    ],
+    "answer_uses_bidder_value": false
+   }
+  },
+  {
+   "id": "N3",
+   "case": "deleted net-worth clause",
+   "system": "bm25",
+   "stage": "authority_attribution",
+   "status": "insufficient_evidence",
+   "conclusion": "No net worth requirement was found in this pack.",
+   "facts": {
+    "extraction": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "quote": "positive net",
+      "chunk_ids": [
+       457
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "quote": "This clause is removed.",
+      "chunk_ids": [
+       1071
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     }
+    ],
+    "revision_passage_mixes_existing_column": [],
+    "retrieval": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "in_context": true
+     }
+    ],
+    "base_rules": [],
+    "revision_rules": [],
+    "tender_attribution": {
+     "Tender-Doc.pdf": null,
+     "document-3.pdf": null
+    },
+    "doc_roles": {
+     "Tender-Doc.pdf": "other",
+     "document-3.pdf": "amendment"
+    },
+    "bidder_text_rules": [],
+    "answer_uses_bidder_value": false
+   }
+  },
+  {
+   "id": "N3",
+   "case": "deleted net-worth clause",
+   "system": "linkrag",
+   "stage": "authority_attribution",
+   "status": "insufficient_evidence",
+   "conclusion": "No net worth requirement was found in this pack.",
+   "facts": {
+    "extraction": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "quote": "positive net",
+      "chunk_ids": [
+       457
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "quote": "This clause is removed.",
+      "chunk_ids": [
+       1071
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     }
+    ],
+    "revision_passage_mixes_existing_column": [],
+    "retrieval": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "in_context": true
+     }
+    ],
+    "base_rules": [],
+    "revision_rules": [],
+    "tender_attribution": {
+     "Tender-Doc.pdf": null,
+     "document-3.pdf": null
+    },
+    "doc_roles": {
+     "Tender-Doc.pdf": "other",
+     "document-3.pdf": "amendment"
+    },
+    "bidder_text_rules": [],
+    "answer_uses_bidder_value": false
+   }
+  },
+  {
+   "id": "N4",
+   "case": "bidder suggestion versus issuer ruling",
+   "system": "bm25",
+   "stage": "retrieval",
+   "status": "insufficient_evidence",
+   "conclusion": "No annual turnover requirement was found in this pack.",
+   "facts": {
+    "extraction": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "quote": "at least INR 50",
+      "chunk_ids": [
+       456
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "quote": "are exempted from",
+      "chunk_ids": [
+       1065
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     }
+    ],
+    "revision_passage_mixes_existing_column": [],
+    "retrieval": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "in_context": false
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "in_context": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "N4",
+   "case": "bidder suggestion versus issuer ruling",
+   "system": "linkrag",
+   "stage": "retrieval",
+   "status": "insufficient_evidence",
+   "conclusion": "No annual turnover requirement was found in this pack.",
+   "facts": {
+    "extraction": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "quote": "at least INR 50",
+      "chunk_ids": [
+       456
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "quote": "are exempted from",
+      "chunk_ids": [
+       1065
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     }
+    ],
+    "revision_passage_mixes_existing_column": [],
+    "retrieval": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "in_context": false
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "in_context": false
+     }
+    ]
+   }
+  }
+ ]
+}

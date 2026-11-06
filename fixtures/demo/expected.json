@@ -1,0 +1,59 @@
+[
+ {
+  "name": "main",
+  "question": "Our registered micro-enterprise has ₹3 crore turnover and is bidding for Lot B. Do we meet the turnover requirement on 2 July 2026?",
+  "form": {},
+  "status": "supported",
+  "outcome": "meets",
+  "value": "₹2 crore",
+  "pages": [
+   [
+    "T17_base_tender.pdf",
+    3
+   ],
+   [
+    "T17_amendment_1.pdf",
+    2
+   ],
+   [
+    "T17_annexure_C.pdf",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "lot_a",
+  "question": "Our registered micro-enterprise has ₹3 crore turnover and is bidding for Lot A. Do we meet the turnover requirement on 2 July 2026?",
+  "form": {},
+  "status": "supported",
+  "outcome": "does_not_meet",
+  "value": "₹5 crore",
+  "pages": [
+   [
+    "T17_base_tender.pdf",
+    3
+   ]
+  ]
+ },
+ {
+  "name": "before_effective_date",
+  "question": "Our registered micro-enterprise has ₹3 crore turnover and is bidding for Lot B. Do we meet the turnover requirement on 30 June 2026?",
+  "form": {},
+  "status": "supported",
+  "outcome": "does_not_meet",
+  "value": "₹5 crore",
+  "pages": [
+   [
+    "T17_base_tender.pdf",
+    3
+   ]
+  ]
+ },
+ {
+  "name": "category_missing",
+  "question": "Our firm has ₹3 crore turnover and is bidding for Lot B. Do we meet the turnover requirement on 2 July 2026?",
+  "form": {},
+  "status": "needs_input",
+  "required_field": "bidder_category"
+ }
+]

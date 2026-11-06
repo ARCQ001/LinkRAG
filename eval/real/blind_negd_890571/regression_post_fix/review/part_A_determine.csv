@@ -1,0 +1,13 @@
+﻿case_id,question,answerable_from_documents (yes/partly/no),answer_type (threshold_applies/meets/does_not_meet/exempt/not_required/must_ask/not_in_documents/other),value (e.g. ₹40 crore),must_ask_what,your_answer_in_words,source_documents,physical_pages,controlling_passages,notes
+B01,What minimum average annual turnover must a bidder have to qualify for the call centre empanelment?,,,,,,,,,
+B02,Our average annual turnover is ₹30 crore. Do we meet the turnover requirement for the call centre empanelment?,,,,,,,,,
+B03,Bidders asked NeGD in the pre-bid queries to reduce the turnover requirement to ₹25 crore. What turnover requirement applies after NeGD's responses?,,,,,,,,,
+B04,What earnest money deposit must a bidder submit with the call centre RFE?,,,,,,,,,
+B05,"We are a large company, not an MSE. What EMD must we submit with the call centre RFE?",,,,,,,,,
+B06,We are an MSE registered under MSME with a Udyam certificate. Do we have to pay the EMD for the call centre RFE?,,,,,,,,,
+B07,Is a positive net worth required for the call centre empanelment?,,,,,,,,,
+B08,Can a CA certificate be submitted instead of a statutory auditor's certificate to prove net worth for the call centre empanelment?,,,,,,,,,
+B09,What security deposit must an empanelled call centre agency submit?,,,,,,,,,
+B10,What minimum seat capacity must the bidder's operational call centre have?,,,,,,,,,
+B11,We are an MSE registered under MSME. Is our firm exempt from the turnover criterion of the call centre RFE?,,,,,,,,,
+B12,Do we meet the turnover requirement for the call centre empanelment?,,,,,,,,,

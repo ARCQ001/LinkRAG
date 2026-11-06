@@ -1,0 +1,182 @@
+[
+ {
+  "id": "H01",
+  "pack": "heldout_nit341",
+  "question": "What average annual turnover must a bidder show for Lot 3 of NIT/2026/341?",
+  "form": {}
+ },
+ {
+  "id": "H02",
+  "pack": "heldout_nit341",
+  "question": "What value of similar works must the bidder have completed?",
+  "form": {}
+ },
+ {
+  "id": "H03",
+  "pack": "heldout_nit341",
+  "question": "How much earnest money is payable per lot?",
+  "form": {}
+ },
+ {
+  "id": "H04",
+  "pack": "heldout_nit341",
+  "question": "We are an Eligible Startup bidding for Lot 2 with turnover of Rs 55 lakh. Do we meet the turnover requirement on 25 August 2026?",
+  "form": {}
+ },
+ {
+  "id": "H05",
+  "pack": "heldout_nit341",
+  "question": "What turnover is required for an Eligible Startup bidding for Lot 2 on 1 September 2026?",
+  "form": {}
+ },
+ {
+  "id": "H06",
+  "pack": "heldout_nit341",
+  "question": "Our Eligible Startup bids for Lot 2 with turnover of Rs 55 lakh. Do we meet the turnover requirement on 15 August 2026?",
+  "form": {}
+ },
+ {
+  "id": "H07",
+  "pack": "heldout_nit341",
+  "question": "Our Eligible Startup bids for Lot 1 with turnover of Rs 55 lakh. Do we meet the turnover requirement on 25 August 2026?",
+  "form": {}
+ },
+ {
+  "id": "H08",
+  "pack": "heldout_nit341",
+  "question": "Which turnover applies on 22 August 2026 to an Eligible Startup bidding for Lot 2, and how is that category defined?",
+  "form": {}
+ },
+ {
+  "id": "H09",
+  "pack": "heldout_nit341",
+  "question": "Our firm has turnover of Rs 55 lakh and is bidding for Lot 2. Do we meet the turnover requirement on 25 August 2026?",
+  "form": {}
+ },
+ {
+  "id": "H10",
+  "pack": "heldout_nit341",
+  "question": "What is the minimum annual turnover for Lot 4 of NIT/2026/341?",
+  "form": {}
+ },
+ {
+  "id": "H11",
+  "pack": "heldout_kl07",
+  "question": "What net worth must the bidder have under KL-2026-07?",
+  "form": {}
+ },
+ {
+  "id": "H12",
+  "pack": "heldout_kl07",
+  "question": "What bid security is payable for Lot B?",
+  "form": {}
+ },
+ {
+  "id": "H13",
+  "pack": "heldout_kl07",
+  "question": "What is the minimum average annual turnover for Lot A on 5 August 2026?",
+  "form": {}
+ },
+ {
+  "id": "H14",
+  "pack": "heldout_kl07",
+  "question": "What is the minimum average annual turnover for Lot A on 20 July 2026?",
+  "form": {}
+ },
+ {
+  "id": "H15",
+  "pack": "heldout_kl07",
+  "question": "We are a WOE bidding for Lot C with turnover of ₹90 lakh. Do we meet the turnover criterion on 12 August 2026?",
+  "form": {}
+ },
+ {
+  "id": "H16",
+  "pack": "heldout_kl07",
+  "question": "Does a women-owned enterprise with ₹80 lakh turnover meet the turnover requirement for Lot C on 15 August 2026?",
+  "form": {}
+ },
+ {
+  "id": "H17",
+  "pack": "heldout_kl07",
+  "question": "We are a WOE bidding for Lot B with turnover of ₹90 lakh. Do we meet the turnover criterion on 12 August 2026?",
+  "form": {}
+ },
+ {
+  "id": "H18",
+  "pack": "heldout_kl07",
+  "question": "We are a WOE bidding for Lot C with turnover of ₹90 lakh. Do we meet the turnover criterion?",
+  "form": {}
+ },
+ {
+  "id": "H19",
+  "pack": "heldout_kl07",
+  "question": "What turnover must a WOE bidding for Lot C meet on 20 August 2026?",
+  "form": {}
+ },
+ {
+  "id": "H20",
+  "pack": "heldout_kl07",
+  "question": "What turnover is required for Lot C on 12 August 2026 for a bidder that is not a women-owned enterprise?",
+  "form": {}
+ },
+ {
+  "id": "H21",
+  "pack": "heldout_pb55",
+  "question": "What net worth is required under PB-55?",
+  "form": {}
+ },
+ {
+  "id": "H22",
+  "pack": "heldout_pb55",
+  "question": "What turnover is required for Lot 2 on 1 October 2026 for a bidder that is not an MSE?",
+  "form": {}
+ },
+ {
+  "id": "H23",
+  "pack": "heldout_pb55",
+  "question": "We are an MSE bidding for Lot 2 with turnover of ₹1.8 crore. Do we meet the turnover requirement on 25 September 2026?",
+  "form": {}
+ },
+ {
+  "id": "H24",
+  "pack": "heldout_pb55",
+  "question": "What turnover is required for an MSE bidding for Lot 2 on 30 September 2026?",
+  "form": {}
+ },
+ {
+  "id": "H25",
+  "pack": "heldout_pb55",
+  "question": "What turnover is required for an MSE bidding for Lot 2 on 6 October 2026?",
+  "form": {}
+ },
+ {
+  "id": "H26",
+  "pack": "heldout_pb55",
+  "question": "We are an MSE bidding for Lot 2 with turnover of ₹2.5 crore. Do we meet the turnover requirement on 28 September 2026?",
+  "form": {}
+ },
+ {
+  "id": "H27",
+  "pack": "heldout_pb55",
+  "question": "We are an MSE bidding for Lot 2 with turnover of ₹1.8 crore. Do we meet the turnover requirement on 18 September 2026?",
+  "form": {}
+ },
+ {
+  "id": "H28",
+  "pack": "heldout_pb55",
+  "question": "Our MSE bids for Lot 2 with turnover of ₹1.6 crore. On 10 October 2026, do we meet the turnover requirement?",
+  "form": {}
+ },
+ {
+  "id": "H29",
+  "pack": "heldout_pb55",
+  "question": "What is the performance security percentage under PB-55?",
+  "form": {}
+ },
+ {
+  "id": "H30",
+  "pack": "heldout_pb55",
+  "question": "Our MSE bids for Lot 2 with ₹1 crore turnover. Do we meet the turnover requirement on 1 October 2026?",
+  "form": {}
+ }
+]

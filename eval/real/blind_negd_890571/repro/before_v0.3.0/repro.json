@@ -1,0 +1,282 @@
+{
+ "code": "snapshots/v0.3.0_pre_blind",
+ "backend": "C:\\Users\\Dell\\OneDrive\\Desktop\\real\\snapshots\\v0.3.0_pre_blind\\backend\\api.py",
+ "results": {
+  "B01": {
+   "first_failing_stage": "pdf_table_extraction",
+   "all_failing": [
+    "pdf_table_extraction",
+    "retrieval",
+    "amendment_applicability",
+    "answer_generation"
+   ],
+   "linkrag": {
+    "status": "supported",
+    "conclusion": "Under tender N-21/180/2025-DIC, clause 9.4 (no applicable amendment), the annual turnover requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is ₹40 crores."
+   },
+   "other_systems": {
+    "bm25": {
+     "status": "insufficient_evidence",
+     "conclusion": "The evidence does not contain a annual turnover requirement for tender N-21/180/2025-DIC."
+    },
+    "bm25_suppressed": {
+     "status": "insufficient_evidence",
+     "conclusion": "The evidence does not contain a annual turnover requirement for tender N-21/180/2025-DIC."
+    }
+   },
+   "facts": {
+    "extraction": [
+     {
+      "file": "Document.pdf",
+      "page": 12,
+      "text": "Average Annual Turnover (AAT) of at least ₹ 40 crores in India",
+      "passages_holding_it": []
+     }
+    ],
+    "tender_attribution": {
+     "Document.pdf": "N-21/180/2025-DIC"
+    },
+    "in_linkrag_context": [
+     false
+    ],
+    "applicable_rule": {
+     "value": "₹40 crores",
+     "chain": [
+      "Document.pdf p20 [base_rule]"
+     ]
+    },
+    "question_parse": {
+     "intent": "requirement",
+     "bidder_value_inr": null
+    }
+   }
+  },
+  "B02": {
+   "first_failing_stage": "pdf_table_extraction",
+   "all_failing": [
+    "pdf_table_extraction",
+    "retrieval",
+    "amendment_applicability",
+    "answer_generation"
+   ],
+   "linkrag": {
+    "status": "supported",
+    "conclusion": "No, for the annual turnover criterion only. Under tender N-21/180/2025-DIC, clause 9.4 (no applicable amendment), the requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is ₹40 crores. The stated ₹30 crore does not meet it."
+   },
+   "other_systems": {
+    "bm25": {
+     "status": "insufficient_evidence",
+     "conclusion": "The evidence does not contain a annual turnover requirement for tender N-21/180/2025-DIC."
+    },
+    "bm25_suppressed": {
+     "status": "insufficient_evidence",
+     "conclusion": "The evidence does not contain a annual turnover requirement for tender N-21/180/2025-DIC."
+    }
+   },
+   "facts": {
+    "extraction": [
+     {
+      "file": "Document.pdf",
+      "page": 12,
+      "text": "Average Annual Turnover (AAT) of at least ₹ 40 crores in India",
+      "passages_holding_it": []
+     }
+    ],
+    "tender_attribution": {
+     "Document.pdf": "N-21/180/2025-DIC"
+    },
+    "in_linkrag_context": [
+     false
+    ],
+    "applicable_rule": {
+     "value": "₹40 crores",
+     "chain": [
+      "Document.pdf p20 [base_rule]"
+     ]
+    },
+    "question_parse": {
+     "intent": "compliance",
+     "bidder_value_inr": 300000000.0
+    }
+   }
+  },
+  "B03": {
+   "first_failing_stage": "pdf_table_extraction",
+   "all_failing": [
+    "pdf_table_extraction",
+    "authority_attribution",
+    "retrieval",
+    "amendment_applicability",
+    "answer_generation"
+   ],
+   "linkrag": {
+    "status": "supported",
+    "conclusion": "No, for the annual turnover criterion only. Under tender N-21/180/2025-DIC, clause 9.4 (no applicable amendment), the requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is ₹40 crores. The stated ₹25 crore does not meet it."
+   },
+   "other_systems": {
+    "bm25": {
+     "status": "insufficient_evidence",
+     "conclusion": "The evidence does not contain a annual turnover requirement for tender N-21/180/2025-DIC."
+    },
+    "bm25_suppressed": {
+     "status": "insufficient_evidence",
+     "conclusion": "The evidence does not contain a annual turnover requirement for tender N-21/180/2025-DIC."
+    }
+   },
+   "facts": {
+    "extraction": [
+     {
+      "file": "Document.pdf",
+      "page": 12,
+      "text": "Average Annual Turnover (AAT) of at least ₹ 40 crores in India",
+      "passages_holding_it": []
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 1,
+      "text": "amend the Average Annual Turnover requirement of Rs. 25 Crore",
+      "passages_holding_it": [
+       822
+      ]
+     }
+    ],
+    "tender_attribution": {
+     "Document.pdf": "N-21/180/2025-DIC",
+     "Corrigendum.pdf": null
+    },
+    "in_linkrag_context": [
+     false,
+     true
+    ],
+    "applicable_rule": {
+     "value": "₹40 crores",
+     "chain": [
+      "Document.pdf p20 [base_rule]"
+     ]
+    },
+    "question_parse": {
+     "intent": "compliance",
+     "bidder_value_inr": 250000000.0
+    }
+   }
+  },
+  "B06": {
+   "first_failing_stage": "authority_attribution",
+   "all_failing": [
+    "authority_attribution",
+    "amendment_applicability",
+    "answer_generation"
+   ],
+   "linkrag": {
+    "status": "supported",
+    "conclusion": "Under tender N-21/180/2025-DIC, clause 7.18.3 (no applicable amendment), the earnest money deposit (bid security) requirement for a bidder in the category 'mse' bidding for the lot (no as-of date needed for this outcome) is Rs 5,00,000."
+   },
+   "other_systems": {
+    "bm25": {
+     "status": "insufficient_evidence",
+     "conclusion": "The evidence does not contain a earnest money deposit (bid security) requirement for tender N-21/180/2025-DIC."
+    },
+    "bm25_suppressed": {
+     "status": "insufficient_evidence",
+     "conclusion": "The evidence does not contain a earnest money deposit (bid security) requirement for tender N-21/180/2025-DIC."
+    }
+   },
+   "facts": {
+    "extraction": [
+     {
+      "file": "Document.pdf",
+      "page": 17,
+      "text": "Bid security of Rs 5,00,000",
+      "passages_holding_it": [
+       261
+      ]
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 1,
+      "text": "EMD is exempt for MSE (Micro and Small Enterprise) who are registered under MSME",
+      "passages_holding_it": [
+       821
+      ]
+     }
+    ],
+    "tender_attribution": {
+     "Document.pdf": "N-21/180/2025-DIC",
+     "Corrigendum.pdf": null
+    },
+    "rules_on_ruling_page": [
+     "modification",
+     "modification",
+     "modification",
+     "modification",
+     "modification",
+     "modification",
+     "modification"
+    ],
+    "in_linkrag_context": [
+     true,
+     true
+    ],
+    "applicable_rule": {
+     "value": "Rs 5,00,000",
+     "chain": [
+      "Document.pdf p17 [base_rule]"
+     ]
+    },
+    "question_parse": {
+     "intent": "requirement",
+     "bidder_value_inr": null
+    }
+   }
+  },
+  "B11": {
+   "first_failing_stage": "pdf_table_extraction",
+   "all_failing": [
+    "pdf_table_extraction",
+    "retrieval",
+    "amendment_applicability",
+    "answer_generation"
+   ],
+   "linkrag": {
+    "status": "supported",
+    "conclusion": "Under tender N-21/180/2025-DIC, clause 9.4 (no applicable amendment), the annual turnover requirement for a bidder in the category 'mse' bidding for the lot (no as-of date needed for this outcome) is ₹40 crores."
+   },
+   "other_systems": {
+    "bm25": {
+     "status": "insufficient_evidence",
+     "conclusion": "The evidence does not contain a annual turnover requirement for tender N-21/180/2025-DIC."
+    },
+    "bm25_suppressed": {
+     "status": "insufficient_evidence",
+     "conclusion": "The evidence does not contain a annual turnover requirement for tender N-21/180/2025-DIC."
+    }
+   },
+   "facts": {
+    "extraction": [
+     {
+      "file": "Document.pdf",
+      "page": 12,
+      "text": "Average Annual Turnover (AAT) of at least ₹ 40 crores in India",
+      "passages_holding_it": []
+     }
+    ],
+    "tender_attribution": {
+     "Document.pdf": "N-21/180/2025-DIC"
+    },
+    "in_linkrag_context": [
+     false
+    ],
+    "applicable_rule": {
+     "value": "₹40 crores",
+     "chain": [
+      "Document.pdf p20 [base_rule]"
+     ]
+    },
+    "question_parse": {
+     "intent": "requirement",
+     "bidder_value_inr": null
+    }
+   }
+  }
+ }
+}

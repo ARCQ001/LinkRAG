@@ -1,0 +1,34 @@
+{
+ "nature": "DISCLOSED DIAGNOSTIC. The four cases were named by the owner before the run, so this is not a blind benchmark. Labels were drafted by the coding agent from the documents and still need human review.",
+ "as_of": "2025-12-20",
+ "corpus": [
+  {"id": "A_tender_doc", "path": "external/negd_885957/A_tender_doc/Tender-Doc.pdf", "why": "original RFE"},
+  {"id": "D_corrigendum_1", "path": "external/negd_885957/D_corrigendum_1/CB_20251121173949-2.pdf", "why": "Corrigendum-I, official archive copy (scanned)"},
+  {"id": "E_prebid_meeting", "path": "external/negd_885957/E_prebid_meeting/Pre-Bid-Meeting-1.pdf", "why": "pre-bid meeting notice"},
+  {"id": "F_corrigendum_2_prebid", "path": "external/negd_885957/F_corrigendum_2_prebid/document-3.pdf", "why": "Corrigendum/Addendum dated 16.12.2025 with pre-bid responses"}
+ ],
+ "excluded": {
+  "B_rfe_with_corrigendum": "duplicate: RFE pages identical to A plus scanned Corrigendum-I",
+  "C_corrigendum_I_search": "duplicate: text version of D",
+  "G_corrigendum_3_prebid": "later revision (24 Dec 2025), kept separate",
+  "H_corrigendum_IV": "later revision, kept separate",
+  "I_corrigendum_V": "later revision, kept separate",
+  "J_reopening": "different tender (2026_DIT_920971_1)",
+  "K_reopening_extension": "different tender (re-opening)",
+  "L_empanelment_notification": "outcome notice"
+ },
+ "questions": [
+  {"id": "N1", "case": "revised turnover threshold",
+   "question": "What minimum average annual turnover must a bidder that is not an MSME or startup show for the AI/ML empanelment RFE on 20 December 2025?",
+   "form": {}},
+  {"id": "N2", "case": "exemption evidence continuing onto the next page",
+   "question": "We are an MSME bidder. On 20 December 2025, what evidence must we submit to claim the exemption from the turnover criterion?",
+   "form": {}},
+  {"id": "N3", "case": "deleted net-worth clause",
+   "question": "Does a bidder need to show positive net worth for the AI/ML empanelment RFE on 20 December 2025?",
+   "form": {}},
+  {"id": "N4", "case": "bidder suggestion versus issuer ruling",
+   "question": "Several bidders asked NeGD in pre-bid queries to change the turnover threshold. What turnover requirement applies to an MSME bidder on 20 December 2025?",
+   "form": {}}
+ ]
+}

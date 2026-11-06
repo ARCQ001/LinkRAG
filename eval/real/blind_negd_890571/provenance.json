@@ -1,0 +1,427 @@
+{
+ "tender_id": "2025_DIT_890571_1",
+ "issuer": "National e-Governance Division (NeGD), Ministry of Electronics and Information Technology, Government of India",
+ "title": "Empanelment of Call Centre Agencies for Setup, Operation and Maintenance of Call Centre Services",
+ "inspected_at_utc": "2026-11-05T18:13:27+00:00",
+ "documents": [
+  {
+   "id": "A_document",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/03/Document.pdf",
+   "found_via": "empanelment_page",
+   "archive_title": "View Document",
+   "archive_post_date": null,
+   "final_url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/03/Document.pdf",
+   "status": 200,
+   "downloaded_at_utc": "2026-11-05T18:08:04+00:00",
+   "sha256": "64be08ce31ff742d4444ebcfaebd8e22dc626b8192970f8c5c9406c74082d96f",
+   "size_bytes": 540680,
+   "last_modified": "Wed, 18 Mar 2026 10:48:31 GMT",
+   "file": "A_document/Document.pdf",
+   "error": null,
+   "page_count": 47,
+   "text_pages": 47,
+   "image_only_pages": [],
+   "pdf_creation": "D:20251219131559+05'30'",
+   "pdf_mod": "D:20251219131559+05'30'",
+   "producer": "Microsoft® Word for Microsoft 365",
+   "mentions_tender_id": false,
+   "mentions_corrigendum": true,
+   "date_lines": [],
+   "pages": [
+    {
+     "page": 1,
+     "chars": 325,
+     "images": 1,
+     "first_line": "1"
+    },
+    {
+     "page": 2,
+     "chars": 1288,
+     "images": 0,
+     "first_line": "2"
+    },
+    {
+     "page": 3,
+     "chars": 2867,
+     "images": 0,
+     "first_line": "3"
+    },
+    {
+     "page": 4,
+     "chars": 926,
+     "images": 0,
+     "first_line": "4"
+    },
+    {
+     "page": 5,
+     "chars": 245,
+     "images": 0,
+     "first_line": "5"
+    },
+    {
+     "page": 6,
+     "chars": 1208,
+     "images": 0,
+     "first_line": "6"
+    },
+    {
+     "page": 7,
+     "chars": 3354,
+     "images": 0,
+     "first_line": "7"
+    },
+    {
+     "page": 8,
+     "chars": 370,
+     "images": 0,
+     "first_line": "8"
+    },
+    {
+     "page": 9,
+     "chars": 1368,
+     "images": 0,
+     "first_line": "9"
+    },
+    {
+     "page": 10,
+     "chars": 2153,
+     "images": 0,
+     "first_line": "10"
+    },
+    {
+     "page": 11,
+     "chars": 1582,
+     "images": 0,
+     "first_line": "11"
+    },
+    {
+     "page": 12,
+     "chars": 1583,
+     "images": 0,
+     "first_line": "12"
+    },
+    {
+     "page": 13,
+     "chars": 1874,
+     "images": 0,
+     "first_line": "13"
+    },
+    {
+     "page": 14,
+     "chars": 2593,
+     "images": 0,
+     "first_line": "14"
+    },
+    {
+     "page": 15,
+     "chars": 1533,
+     "images": 0,
+     "first_line": "15"
+    },
+    {
+     "page": 16,
+     "chars": 2588,
+     "images": 0,
+     "first_line": "16"
+    },
+    {
+     "page": 17,
+     "chars": 2752,
+     "images": 0,
+     "first_line": "17"
+    },
+    {
+     "page": 18,
+     "chars": 2620,
+     "images": 0,
+     "first_line": "18"
+    },
+    {
+     "page": 19,
+     "chars": 2444,
+     "images": 0,
+     "first_line": "19"
+    },
+    {
+     "page": 20,
+     "chars": 2442,
+     "images": 0,
+     "first_line": "20"
+    },
+    {
+     "page": 21,
+     "chars": 2244,
+     "images": 0,
+     "first_line": "21"
+    },
+    {
+     "page": 22,
+     "chars": 2907,
+     "images": 0,
+     "first_line": "22"
+    },
+    {
+     "page": 23,
+     "chars": 2989,
+     "images": 0,
+     "first_line": "23"
+    },
+    {
+     "page": 24,
+     "chars": 2841,
+     "images": 0,
+     "first_line": "24"
+    },
+    {
+     "page": 25,
+     "chars": 2669,
+     "images": 0,
+     "first_line": "25"
+    },
+    {
+     "page": 26,
+     "chars": 3188,
+     "images": 0,
+     "first_line": "26"
+    },
+    {
+     "page": 27,
+     "chars": 3189,
+     "images": 0,
+     "first_line": "27"
+    },
+    {
+     "page": 28,
+     "chars": 2971,
+     "images": 0,
+     "first_line": "28"
+    },
+    {
+     "page": 29,
+     "chars": 2922,
+     "images": 0,
+     "first_line": "29"
+    },
+    {
+     "page": 30,
+     "chars": 2715,
+     "images": 0,
+     "first_line": "30"
+    },
+    {
+     "page": 31,
+     "chars": 3458,
+     "images": 0,
+     "first_line": "31"
+    },
+    {
+     "page": 32,
+     "chars": 3029,
+     "images": 0,
+     "first_line": "32"
+    },
+    {
+     "page": 33,
+     "chars": 2614,
+     "images": 0,
+     "first_line": "33"
+    },
+    {
+     "page": 34,
+     "chars": 2365,
+     "images": 0,
+     "first_line": "34"
+    },
+    {
+     "page": 35,
+     "chars": 2539,
+     "images": 0,
+     "first_line": "35"
+    },
+    {
+     "page": 36,
+     "chars": 2924,
+     "images": 0,
+     "first_line": "36"
+    },
+    {
+     "page": 37,
+     "chars": 3456,
+     "images": 0,
+     "first_line": "37"
+    },
+    {
+     "page": 38,
+     "chars": 1715,
+     "images": 0,
+     "first_line": "38"
+    },
+    {
+     "page": 39,
+     "chars": 1209,
+     "images": 0,
+     "first_line": "39"
+    },
+    {
+     "page": 40,
+     "chars": 1945,
+     "images": 0,
+     "first_line": "40"
+    },
+    {
+     "page": 41,
+     "chars": 1806,
+     "images": 0,
+     "first_line": "41"
+    },
+    {
+     "page": 42,
+     "chars": 1287,
+     "images": 0,
+     "first_line": "42"
+    },
+    {
+     "page": 43,
+     "chars": 1207,
+     "images": 0,
+     "first_line": "43"
+    },
+    {
+     "page": 44,
+     "chars": 2078,
+     "images": 0,
+     "first_line": "44"
+    },
+    {
+     "page": 45,
+     "chars": 113,
+     "images": 0,
+     "first_line": "45"
+    },
+    {
+     "page": 46,
+     "chars": 1077,
+     "images": 0,
+     "first_line": "46"
+    },
+    {
+     "page": 47,
+     "chars": 444,
+     "images": 0,
+     "first_line": "47"
+    }
+   ]
+  },
+  {
+   "id": "B_corrigendum",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/03/Corrigendum.pdf",
+   "found_via": "empanelment_page",
+   "archive_title": "Corrigendum, if any",
+   "archive_post_date": null,
+   "final_url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/03/Corrigendum.pdf",
+   "status": 200,
+   "downloaded_at_utc": "2026-11-05T18:08:04+00:00",
+   "sha256": "c51a0f40c44752dc393326c27ca831af80a7f4471d6d1e6647714153bf224c1a",
+   "size_bytes": 298076,
+   "last_modified": "Wed, 18 Mar 2026 10:48:08 GMT",
+   "file": "B_corrigendum/Corrigendum.pdf",
+   "error": null,
+   "page_count": 5,
+   "text_pages": 5,
+   "image_only_pages": [],
+   "pdf_creation": "D:20260106165150+05'30'",
+   "pdf_mod": "D:20260106165150+05'30'",
+   "producer": "Microsoft: Print To PDF",
+   "mentions_tender_id": false,
+   "mentions_corrigendum": true,
+   "date_lines": [],
+   "pages": [
+    {
+     "page": 1,
+     "chars": 3797,
+     "images": 0,
+     "first_line": "Corrigendum 1: Department of Electronics and Information Technology(DeitY)||National e-Governance Division MCIT"
+    },
+    {
+     "page": 2,
+     "chars": 4015,
+     "images": 0,
+     "first_line": "Corrigendum 1: Department of Electronics and Information Technology(DeitY)||National e-Governance Division MCIT"
+    },
+    {
+     "page": 3,
+     "chars": 2043,
+     "images": 0,
+     "first_line": "Corrigendum 1: Department of Electronics and Information Technology(DeitY)||National e-Governance Division MCIT"
+    },
+    {
+     "page": 4,
+     "chars": 3182,
+     "images": 0,
+     "first_line": "Corrigendum 1: Department of Electronics and Information Technology(DeitY)||National e-Governance Division MCIT"
+    },
+    {
+     "page": 5,
+     "chars": 3613,
+     "images": 0,
+     "first_line": "Corrigendum 1: Department of Electronics and Information Technology(DeitY)||National e-Governance Division MCIT"
+    }
+   ]
+  },
+  {
+   "id": "C_letter_of_empanelment",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/03/Letter-of-Empanelment.pdf",
+   "found_via": "empanelment_page",
+   "archive_title": "Letter of Empanelment",
+   "archive_post_date": null,
+   "final_url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/03/Letter-of-Empanelment.pdf",
+   "status": 200,
+   "downloaded_at_utc": "2026-11-05T18:08:04+00:00",
+   "sha256": "9626b58534c34403973cdd5ce115bd84b8449134daf06459712cfbe5f766a3ed",
+   "size_bytes": 118883,
+   "last_modified": "Wed, 18 Mar 2026 10:48:21 GMT",
+   "file": "C_letter_of_empanelment/Letter-of-Empanelment.pdf",
+   "error": null,
+   "page_count": 4,
+   "text_pages": 3,
+   "image_only_pages": [
+    1
+   ],
+   "pdf_creation": "",
+   "pdf_mod": "D:20260318082345Z",
+   "producer": "iLovePDF",
+   "mentions_tender_id": false,
+   "mentions_corrigendum": false,
+   "date_lines": [],
+   "pages": [
+    {
+     "page": 1,
+     "chars": 0,
+     "images": 5,
+     "first_line": ""
+    },
+    {
+     "page": 2,
+     "chars": 1736,
+     "images": 0,
+     "first_line": "ANNEXURE: CALL CENTER EMPANELMENT LETTER WITH CONTACT"
+    },
+    {
+     "page": 3,
+     "chars": 1954,
+     "images": 0,
+     "first_line": "COMPANY NAME: M/S DR ITM PRIVATE LIMITED"
+    },
+    {
+     "page": 4,
+     "chars": 453,
+     "images": 0,
+     "first_line": "Email"
+    }
+   ]
+  }
+ ],
+ "exact_duplicates": [],
+ "near_duplicate_pages": [],
+ "pages_found_in_other_documents": {}
+}

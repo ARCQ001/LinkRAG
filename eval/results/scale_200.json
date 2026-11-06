@@ -1,0 +1,25 @@
+{
+ "pdfs": 200,
+ "ingest_ok": 200,
+ "ingest_failed": 0,
+ "pages": 250,
+ "passages": 1000,
+ "tenders": 50,
+ "ingest_wall_seconds": 33.38,
+ "index_db_mb": 1.07,
+ "originals_mb": 27.49,
+ "queries": 60,
+ "query_latency_ms_p50": 11.86,
+ "query_latency_ms_p95": 14.14,
+ "status_counts": {
+  "supported": 60
+ },
+ "environment": {
+  "python": "3.12.6",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "logical_cpus": 8,
+  "ram_gb": 7.7,
+  "mode": "deterministic offline; in-process TestClient; 2 ingest workers; warm process; first query rebuilds the pack context cache"
+ }
+}

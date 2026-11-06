@@ -1,0 +1,18 @@
+{
+ "frozen_at": "2026-11-05",
+ "purpose": "code/config before the NeGD real-document diagnostic (no changes after this point are part of the before-run)",
+ "RULES_VERSION": 2,
+ "CONTEXT_BUDGET": 10,
+ "SEED_LIMIT": 20,
+ "MAX_LINKS_PER_RULE": 10,
+ "python": "3.12.6",
+ "sqlite": "3.45.3",
+ "packages": {
+  "fastapi": "0.162.0",
+  "pymupdf": "1.28.2",
+  "uvicorn": "0.54.0",
+  "pydantic": "2.14.3",
+  "httpx": "0.28.1",
+  "python-multipart": "0.0.33"
+ }
+}

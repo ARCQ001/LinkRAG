@@ -1,0 +1,8 @@
+{
+ "suite": "fresh_cdac_asp",
+ "packs": {"cdac_asp": ["external/cdac_asp/A_rfe/index.aspx_id_tenders_ASP-RFE.pdf",
+                        "external/cdac_asp/B_corrigendum/index.aspx_id_tenders_Date_Change_Corrigendum.pdf",
+                        "external/cdac_asp/C_corrigendum_2/index.aspx_id_tenders_Date-change-corrigendum_13.11.2026.pdf"]},
+ "questions": "eval/real/fresh_cdac_asp/questions.json",
+ "labels": "eval/real/fresh_cdac_asp/labels.json"
+}

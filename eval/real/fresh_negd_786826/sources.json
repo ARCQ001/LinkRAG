@@ -1,0 +1,20 @@
+{
+ "tender_id": "2023_DIT_786826_2",
+ "issuer": "National e-Governance Division (NeGD), Ministry of Electronics and Information Technology, Government of India",
+ "title": "Empanelment of Consulting Organisations for Implementing Initiatives under Digital India Program",
+ "archive_pages": [
+  "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')"
+ ],
+ "selection_rule": "eval/real/fresh_selection.md",
+ "documents": [
+  {"id": "A_rfe", "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/RFE_consulting_agencies_21.12.2023-1.pdf", "found_via": "empanelment_page", "listed_file": "RFE_consulting_agencies_21.12.2023-1.pdf", "archive_post_date": null},
+  {"id": "B_corr1_bid_date", "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/Corr-1_Notification-reg-bid-submission-date-1.pdf", "found_via": "empanelment_page", "listed_file": "Corr-1_Notification-reg-bid-submission-date-1.pdf", "archive_post_date": null},
+  {"id": "C_corr2_15jan2024", "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/Corrigendum-dated-15-Jan-2024_2-1.pdf", "found_via": "empanelment_page", "listed_file": "Corrigendum-dated-15-Jan-2024_2-1.pdf", "archive_post_date": null},
+  {"id": "D_corr3_25jan2024", "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/Corringendum-3_RFE_25-Jan-2024_2-1.pdf", "found_via": "empanelment_page", "listed_file": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf", "archive_post_date": null},
+  {"id": "E_corr4_29jan2024", "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/Corringendum-4_RFE_29-Jan-2024_-1.pdf", "found_via": "empanelment_page", "listed_file": "Corringendum-4_RFE_29-Jan-2024_-1.pdf", "archive_post_date": null},
+  {"id": "F_corr5_13feb2024", "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/Corringendum-5_RFE_13-Feb-2024-1.pdf", "found_via": "empanelment_page", "listed_file": "Corringendum-5_RFE_13-Feb-2024-1.pdf", "archive_post_date": null},
+  {"id": "G_letter_revised_rates", "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf", "found_via": "empanelment_page", "listed_file": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf", "archive_post_date": null},
+  {"id": "H_office_order_cpi_2026", "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/Office-Order_Revision-of-Rates-CPI_2026-1.pdf", "found_via": "empanelment_page", "listed_file": "Office-Order_Revision-of-Rates-CPI_2026-1.pdf", "archive_post_date": null},
+  {"id": "I_office_order_rates", "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/08/Office-Order_Revision-of-Rates.pdf", "found_via": "empanelment_page", "listed_file": "Office-Order_Revision-of-Rates.pdf", "archive_post_date": null}
+ ]
+}

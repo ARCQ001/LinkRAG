@@ -1,0 +1,32 @@
+{
+ "tender_id": "C-DAC/GPU/01/2026",
+ "issuer": "Centre for Development of Advanced Computing (C-DAC)",
+ "title": "Request for Empanelment (RFE) of AI Service Providers (ASP) for Provisioning of AI Compute Capacity",
+ "archive_pages": [
+  "https://www.cdac.in/index.aspx?id=tenders_eoi (Expression of Interest list, entry 4 in page order: 'Request for Empanelment (RFE) of AI Service Providers (ASP) for Provisioning of AI Compute Capacity', Date: Nov 13, 2026; links: title, 'Corrigendum', 'Corrigendum 2'; listing read 2026-11-06 local)"
+ ],
+ "selection_rule": "eval/real/fresh2_selection.md (amendment v2)",
+ "documents": [
+  {
+   "id": "A_rfe",
+   "url": "https://www.cdac.in/index.aspx?id=tenders_ASP-RFE",
+   "found_via": "eoi_list",
+   "listed_file": "title link",
+   "archive_post_date": null
+  },
+  {
+   "id": "B_corrigendum",
+   "url": "https://www.cdac.in/index.aspx?id=tenders_Date_Change_Corrigendum",
+   "found_via": "eoi_list",
+   "listed_file": "Corrigendum",
+   "archive_post_date": null
+  },
+  {
+   "id": "C_corrigendum_2",
+   "url": "https://www.cdac.in/index.aspx?id=tenders_Date-change-corrigendum_13.11.2026",
+   "found_via": "eoi_list",
+   "listed_file": "Corrigendum 2",
+   "archive_post_date": null
+  }
+ ]
+}

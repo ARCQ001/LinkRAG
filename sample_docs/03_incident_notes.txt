@@ -1,0 +1,5 @@
+LinkRAG Demo: Incident Review
+
+The Orion Gateway depends on the Atlas Ledger.
+
+During the September deployment, the gateway was interrupted because the ledger was unavailable. This report is the source for the incident, not for the policy.

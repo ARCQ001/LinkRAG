@@ -1,0 +1,20 @@
+{
+ "note": "Diagnostic expectations for scripts/stage_probe.py, derived from labels.json and written before the first run. Drafted by the coding agent; pending consultant review like the labels.",
+ "tender_id": "2026_DIT_929273_1",
+ "cases": {
+  "G01": {"controlling": [{"file": "index.aspx_id_tenders_ASP-RFE.pdf", "page": 16, "text": "minimum of Rs. 120 Crore", "role": "base", "rule": {"kind": "requirement", "value_inr": 1200000000}}],
+          "expect": {"status": "supported", "outcome": "requirement", "value_inr": 1200000000, "intent": "requirement", "bidder_value_inr": null}},
+  "G02": {"controlling": [{"file": "index.aspx_id_tenders_ASP-RFE.pdf", "page": 16, "text": "minimum of Rs. 120 Crore", "role": "base", "rule": {"kind": "requirement", "value_inr": 1200000000}}],
+          "expect": {"status": "supported", "outcome": "meets", "value_inr": 1200000000, "intent": "compliance", "bidder_value_inr": 1500000000}},
+  "G03": {"controlling": [{"file": "index.aspx_id_tenders_ASP-RFE.pdf", "page": 16, "text": "minimum of Rs. 120 Crore", "role": "base", "rule": {"kind": "requirement", "value_inr": 1200000000}}],
+          "expect": {"status": "supported", "outcome": "does_not_meet", "value_inr": 1200000000, "intent": "compliance", "bidder_value_inr": 1000000000}},
+  "G04": {"controlling": [{"file": "index.aspx_id_tenders_ASP-RFE.pdf", "page": 16, "text": "minimum of Rs. 120 Crore", "role": "base", "rule": {"kind": "requirement", "value_inr": 1200000000}}],
+          "expect": {"status": "needs_input", "outcome": null, "value_inr": null, "intent": "compliance", "required_field": "bidder_value"}},
+  "G05": {"controlling": [{"file": "index.aspx_id_tenders_ASP-RFE.pdf", "page": 16, "text": "Positive Net Worth as on 31-03-2026", "role": "base", "rule": {"kind": "requirement"}}],
+          "expect": {"status": "supported", "outcome": "requirement", "value_inr": null}},
+  "G06": {"controlling": [{"file": "index.aspx_id_tenders_ASP-RFE.pdf", "page": 17, "text": "In lieu of the Earnest Money Deposit (EMD)", "role": "base"}],
+          "expect": {"status": "supported", "outcome": "not_required", "value_inr": null}},
+  "G07": {"controlling": [{"file": "index.aspx_id_tenders_ASP-RFE.pdf", "page": 16, "text": "minimum of Rs. 120 Crore", "role": "base", "rule": {"kind": "requirement", "value_inr": 1200000000}}],
+          "expect": {"status": "supported", "outcome": "requirement", "value_inr": 1200000000}}
+ }
+}

@@ -1,0 +1,13 @@
+﻿case_id,question,answerable_from_documents (yes/partly/no),answer_type (threshold_applies/meets/does_not_meet/exempt/not_required/must_ask/not_in_documents/other),value (e.g. ₹40 crore),must_ask_what,your_answer_in_words,source_documents,physical_pages,controlling_passages,notes
+G01,What minimum average annual turnover must a bidder have to be empanelled as an AI Service Provider under C-DAC's RFE?,,,,,,,,,
+G02,Our average annual audited turnover for FY 23-24 to 25-26 is Rs. 150 crore. Do we meet the turnover criterion of C-DAC's AI Service Provider RFE?,,,,,,,,,
+G03,Our average annual turnover is Rs. 100 crore. Do we qualify on turnover for the AI Service Provider empanelment?,,,,,,,,,
+G04,Do we meet the turnover requirement for C-DAC's AI Service Provider empanelment?,,,,,,,,,
+G05,Must a bidder have a positive net worth to apply for the AI Service Provider RFE?,,,,,,,,,
+G06,What earnest money deposit must a bidder submit with the AI Service Provider RFE?,,,,,,,,,
+G07,We are a registered MSE. Are we exempt from the turnover criterion of the AI Service Provider RFE?,,,,,,,,,
+G08,What bank guarantee must a bidder furnish if it is still deploying the required 512 AICUs?,,,,,,,,,
+G09,What is the last date and time for bid submission for C-DAC's AI Service Provider RFE?,,,,,,,,,
+G10,What minimum AI compute capacity must a bidder have installed or be setting up at a single data centre?,,,,,,,,,
+G11,How many completed Government projects earn full marks for previous similar experience?,,,,,,,,,
+G12,What minimum value of similar works must a bidder have completed to be eligible for the AI Service Provider RFE?,,,,,,,,,

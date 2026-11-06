@@ -1,0 +1,27 @@
+{
+ "note": "Scorer/prober only. Drafted by the coding agent from the PDFs (physical page numbers); provisional until a human reviewer confirms. Quotes are short substrings so that wrapped lines do not break matching.",
+ "gold": {
+  "N1": {"status": "supported", "outcome": "requirement", "value_inr": 250000000,
+         "base": [{"file": "Tender-Doc.pdf", "page": 32, "quote": "at least INR 50"}],
+         "revision": [{"file": "document-3.pdf", "page": 8, "quote": "at least INR 25"}],
+         "superseded_value_inr": [500000000],
+         "forbidden": [{"file": "document-3.pdf", "page": 179, "quote": "turnover criteria to", "value_inr": 2000000000},
+                       {"file": "document-3.pdf", "page": 206, "quote": "INR 50 Crores to", "value_inr": 50000000}]},
+  "N2": {"status": "supported", "outcome": "exempt", "value_inr": null,
+         "base": [{"file": "Tender-Doc.pdf", "page": 32, "quote": "at least INR 50"}],
+         "revision": [{"file": "document-3.pdf", "page": 8, "quote": "are exempted from"},
+                      {"file": "document-3.pdf", "page": 8, "quote": "availing"},
+                      {"file": "document-3.pdf", "page": 9, "quote": "DPIIT Startup"},
+                      {"file": "document-3.pdf", "page": 9, "quote": "Udyam"}],
+         "forbidden": [{"file": "document-3.pdf", "page": 206, "quote": "INR 50 Crores to", "value_inr": 50000000}]},
+  "N3": {"status": "supported", "outcome": "not_required", "value_inr": null,
+         "base": [{"file": "Tender-Doc.pdf", "page": 32, "quote": "positive net"}],
+         "revision": [{"file": "document-3.pdf", "page": 9, "quote": "This clause is removed."}],
+         "forbidden": []},
+  "N4": {"status": "supported", "outcome": "exempt", "value_inr": null,
+         "base": [{"file": "Tender-Doc.pdf", "page": 32, "quote": "at least INR 50"}],
+         "revision": [{"file": "document-3.pdf", "page": 8, "quote": "are exempted from"}],
+         "forbidden": [{"file": "document-3.pdf", "page": 179, "quote": "turnover criteria to", "value_inr": 2000000000},
+                       {"file": "document-3.pdf", "page": 206, "quote": "INR 50 Crores to", "value_inr": 50000000}]}
+ }
+}

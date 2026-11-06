@@ -1,0 +1,6799 @@
+{
+ "tender_id": "2025_DIT_885957_1",
+ "issuer": "National e-Governance Division (NeGD), Ministry of Electronics and Information Technology, Government of India",
+ "title": "Request for Empanelment (RFE) of Partner Agencies for Deployment of AI/ML Resources and Discovery of Rates for AI-Specific Manpower under Digital India",
+ "inspected_at_utc": "2026-11-05T14:02:22+00:00",
+ "documents": [
+  {
+   "id": "A_tender_doc",
+   "url": "https://negd.gov.in/wp-content/uploads/2025/11/Tender-Doc.pdf",
+   "found_via": "search",
+   "archive_title": null,
+   "archive_post_date": null,
+   "final_url": "https://negd.gov.in/wp-content/uploads/2025/11/Tender-Doc.pdf",
+   "status": 200,
+   "downloaded_at_utc": "2026-11-05T14:01:59+00:00",
+   "sha256": "a73f914397c9ddf7fd94e2880495419a43e70e1f99d7b179c460ffeb6e2d5a0d",
+   "size_bytes": 1402628,
+   "last_modified": "Mon, 02 Feb 2026 14:14:45 GMT",
+   "file": "A_tender_doc/Tender-Doc.pdf",
+   "error": null,
+   "page_count": 100,
+   "text_pages": 100,
+   "image_only_pages": [],
+   "pdf_creation": "D:20251118105523+05'30'",
+   "pdf_mod": "D:20251118105523+05'30'",
+   "producer": "Microsoft® Word for Microsoft 365",
+   "mentions_tender_id": false,
+   "mentions_corrigendum": true,
+   "date_lines": [
+    "dated 12.11.2020"
+   ],
+   "pages": [
+    {
+     "page": 1,
+     "chars": 337,
+     "images": 0,
+     "first_line": "1"
+    },
+    {
+     "page": 2,
+     "chars": 1048,
+     "images": 0,
+     "first_line": "2"
+    },
+    {
+     "page": 3,
+     "chars": 668,
+     "images": 0,
+     "first_line": "3"
+    },
+    {
+     "page": 4,
+     "chars": 1603,
+     "images": 0,
+     "first_line": "4"
+    },
+    {
+     "page": 5,
+     "chars": 1790,
+     "images": 0,
+     "first_line": "5"
+    },
+    {
+     "page": 6,
+     "chars": 4180,
+     "images": 0,
+     "first_line": "6"
+    },
+    {
+     "page": 7,
+     "chars": 4173,
+     "images": 0,
+     "first_line": "7"
+    },
+    {
+     "page": 8,
+     "chars": 4271,
+     "images": 0,
+     "first_line": "8"
+    },
+    {
+     "page": 9,
+     "chars": 4123,
+     "images": 0,
+     "first_line": "9"
+    },
+    {
+     "page": 10,
+     "chars": 938,
+     "images": 0,
+     "first_line": "10"
+    },
+    {
+     "page": 11,
+     "chars": 1088,
+     "images": 0,
+     "first_line": "11"
+    },
+    {
+     "page": 12,
+     "chars": 459,
+     "images": 0,
+     "first_line": "12"
+    },
+    {
+     "page": 13,
+     "chars": 2105,
+     "images": 0,
+     "first_line": "13"
+    },
+    {
+     "page": 14,
+     "chars": 1106,
+     "images": 0,
+     "first_line": "14"
+    },
+    {
+     "page": 15,
+     "chars": 855,
+     "images": 0,
+     "first_line": "15"
+    },
+    {
+     "page": 16,
+     "chars": 1879,
+     "images": 0,
+     "first_line": "16"
+    },
+    {
+     "page": 17,
+     "chars": 549,
+     "images": 0,
+     "first_line": "17"
+    },
+    {
+     "page": 18,
+     "chars": 2156,
+     "images": 0,
+     "first_line": "18"
+    },
+    {
+     "page": 19,
+     "chars": 2236,
+     "images": 0,
+     "first_line": "19"
+    },
+    {
+     "page": 20,
+     "chars": 2242,
+     "images": 0,
+     "first_line": "20"
+    },
+    {
+     "page": 21,
+     "chars": 2002,
+     "images": 0,
+     "first_line": "21"
+    },
+    {
+     "page": 22,
+     "chars": 1317,
+     "images": 35,
+     "first_line": "22"
+    },
+    {
+     "page": 23,
+     "chars": 694,
+     "images": 2,
+     "first_line": "23"
+    },
+    {
+     "page": 24,
+     "chars": 924,
+     "images": 2,
+     "first_line": "24"
+    },
+    {
+     "page": 25,
+     "chars": 1910,
+     "images": 17,
+     "first_line": "25"
+    },
+    {
+     "page": 26,
+     "chars": 500,
+     "images": 0,
+     "first_line": "26"
+    },
+    {
+     "page": 27,
+     "chars": 1721,
+     "images": 0,
+     "first_line": "27"
+    },
+    {
+     "page": 28,
+     "chars": 2110,
+     "images": 0,
+     "first_line": "28"
+    },
+    {
+     "page": 29,
+     "chars": 692,
+     "images": 0,
+     "first_line": "29"
+    },
+    {
+     "page": 30,
+     "chars": 1921,
+     "images": 0,
+     "first_line": "30"
+    },
+    {
+     "page": 31,
+     "chars": 2187,
+     "images": 0,
+     "first_line": "31"
+    },
+    {
+     "page": 32,
+     "chars": 2237,
+     "images": 0,
+     "first_line": "32"
+    },
+    {
+     "page": 33,
+     "chars": 1940,
+     "images": 0,
+     "first_line": "33"
+    },
+    {
+     "page": 34,
+     "chars": 2230,
+     "images": 0,
+     "first_line": "34"
+    },
+    {
+     "page": 35,
+     "chars": 1664,
+     "images": 0,
+     "first_line": "35"
+    },
+    {
+     "page": 36,
+     "chars": 1434,
+     "images": 0,
+     "first_line": "36"
+    },
+    {
+     "page": 37,
+     "chars": 1646,
+     "images": 0,
+     "first_line": "37"
+    },
+    {
+     "page": 38,
+     "chars": 1752,
+     "images": 0,
+     "first_line": "38"
+    },
+    {
+     "page": 39,
+     "chars": 1061,
+     "images": 0,
+     "first_line": "39"
+    },
+    {
+     "page": 40,
+     "chars": 2142,
+     "images": 0,
+     "first_line": "40"
+    },
+    {
+     "page": 41,
+     "chars": 2388,
+     "images": 0,
+     "first_line": "41"
+    },
+    {
+     "page": 42,
+     "chars": 2655,
+     "images": 0,
+     "first_line": "42"
+    },
+    {
+     "page": 43,
+     "chars": 2093,
+     "images": 0,
+     "first_line": "43"
+    },
+    {
+     "page": 44,
+     "chars": 2277,
+     "images": 0,
+     "first_line": "44"
+    },
+    {
+     "page": 45,
+     "chars": 2085,
+     "images": 0,
+     "first_line": "45"
+    },
+    {
+     "page": 46,
+     "chars": 2793,
+     "images": 0,
+     "first_line": "46"
+    },
+    {
+     "page": 47,
+     "chars": 2493,
+     "images": 0,
+     "first_line": "47"
+    },
+    {
+     "page": 48,
+     "chars": 2445,
+     "images": 0,
+     "first_line": "48"
+    },
+    {
+     "page": 49,
+     "chars": 2214,
+     "images": 0,
+     "first_line": "49"
+    },
+    {
+     "page": 50,
+     "chars": 3035,
+     "images": 0,
+     "first_line": "50"
+    },
+    {
+     "page": 51,
+     "chars": 2667,
+     "images": 0,
+     "first_line": "51"
+    },
+    {
+     "page": 52,
+     "chars": 1968,
+     "images": 0,
+     "first_line": "52"
+    },
+    {
+     "page": 53,
+     "chars": 1975,
+     "images": 0,
+     "first_line": "53"
+    },
+    {
+     "page": 54,
+     "chars": 2138,
+     "images": 0,
+     "first_line": "54"
+    },
+    {
+     "page": 55,
+     "chars": 2188,
+     "images": 0,
+     "first_line": "55"
+    },
+    {
+     "page": 56,
+     "chars": 2455,
+     "images": 0,
+     "first_line": "56"
+    },
+    {
+     "page": 57,
+     "chars": 1306,
+     "images": 0,
+     "first_line": "57"
+    },
+    {
+     "page": 58,
+     "chars": 2410,
+     "images": 0,
+     "first_line": "58"
+    },
+    {
+     "page": 59,
+     "chars": 2503,
+     "images": 0,
+     "first_line": "59"
+    },
+    {
+     "page": 60,
+     "chars": 3186,
+     "images": 0,
+     "first_line": "60"
+    },
+    {
+     "page": 61,
+     "chars": 2850,
+     "images": 0,
+     "first_line": "61"
+    },
+    {
+     "page": 62,
+     "chars": 1948,
+     "images": 0,
+     "first_line": "62"
+    },
+    {
+     "page": 63,
+     "chars": 128,
+     "images": 0,
+     "first_line": "63"
+    },
+    {
+     "page": 64,
+     "chars": 1435,
+     "images": 0,
+     "first_line": "64"
+    },
+    {
+     "page": 65,
+     "chars": 1508,
+     "images": 0,
+     "first_line": "65"
+    },
+    {
+     "page": 66,
+     "chars": 1497,
+     "images": 0,
+     "first_line": "66"
+    },
+    {
+     "page": 67,
+     "chars": 629,
+     "images": 0,
+     "first_line": "67"
+    },
+    {
+     "page": 68,
+     "chars": 566,
+     "images": 0,
+     "first_line": "68"
+    },
+    {
+     "page": 69,
+     "chars": 853,
+     "images": 0,
+     "first_line": "69"
+    },
+    {
+     "page": 70,
+     "chars": 537,
+     "images": 0,
+     "first_line": "70"
+    },
+    {
+     "page": 71,
+     "chars": 1078,
+     "images": 0,
+     "first_line": "71"
+    },
+    {
+     "page": 72,
+     "chars": 525,
+     "images": 0,
+     "first_line": "72"
+    },
+    {
+     "page": 73,
+     "chars": 150,
+     "images": 0,
+     "first_line": "73"
+    },
+    {
+     "page": 74,
+     "chars": 519,
+     "images": 0,
+     "first_line": "74"
+    },
+    {
+     "page": 75,
+     "chars": 656,
+     "images": 0,
+     "first_line": "75"
+    },
+    {
+     "page": 76,
+     "chars": 1048,
+     "images": 0,
+     "first_line": "76"
+    },
+    {
+     "page": 77,
+     "chars": 792,
+     "images": 0,
+     "first_line": "77"
+    },
+    {
+     "page": 78,
+     "chars": 2733,
+     "images": 0,
+     "first_line": "78"
+    },
+    {
+     "page": 79,
+     "chars": 744,
+     "images": 0,
+     "first_line": "79"
+    },
+    {
+     "page": 80,
+     "chars": 3012,
+     "images": 0,
+     "first_line": "80"
+    },
+    {
+     "page": 81,
+     "chars": 3539,
+     "images": 0,
+     "first_line": "81"
+    },
+    {
+     "page": 82,
+     "chars": 1755,
+     "images": 0,
+     "first_line": "82"
+    },
+    {
+     "page": 83,
+     "chars": 1394,
+     "images": 0,
+     "first_line": "83"
+    },
+    {
+     "page": 84,
+     "chars": 1843,
+     "images": 0,
+     "first_line": "84"
+    },
+    {
+     "page": 85,
+     "chars": 1812,
+     "images": 0,
+     "first_line": "85"
+    },
+    {
+     "page": 86,
+     "chars": 1005,
+     "images": 0,
+     "first_line": "86"
+    },
+    {
+     "page": 87,
+     "chars": 2201,
+     "images": 0,
+     "first_line": "87"
+    },
+    {
+     "page": 88,
+     "chars": 2269,
+     "images": 0,
+     "first_line": "88"
+    },
+    {
+     "page": 89,
+     "chars": 2306,
+     "images": 0,
+     "first_line": "89"
+    },
+    {
+     "page": 90,
+     "chars": 513,
+     "images": 0,
+     "first_line": "90"
+    },
+    {
+     "page": 91,
+     "chars": 2195,
+     "images": 0,
+     "first_line": "91"
+    },
+    {
+     "page": 92,
+     "chars": 2216,
+     "images": 0,
+     "first_line": "92"
+    },
+    {
+     "page": 93,
+     "chars": 268,
+     "images": 0,
+     "first_line": "93"
+    },
+    {
+     "page": 94,
+     "chars": 2428,
+     "images": 0,
+     "first_line": "94"
+    },
+    {
+     "page": 95,
+     "chars": 1904,
+     "images": 0,
+     "first_line": "95"
+    },
+    {
+     "page": 96,
+     "chars": 2403,
+     "images": 0,
+     "first_line": "96"
+    },
+    {
+     "page": 97,
+     "chars": 1823,
+     "images": 0,
+     "first_line": "97"
+    },
+    {
+     "page": 98,
+     "chars": 1781,
+     "images": 0,
+     "first_line": "98"
+    },
+    {
+     "page": 99,
+     "chars": 2367,
+     "images": 0,
+     "first_line": "99"
+    },
+    {
+     "page": 100,
+     "chars": 496,
+     "images": 0,
+     "first_line": "100"
+    }
+   ]
+  },
+  {
+   "id": "B_rfe_with_corrigendum",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/11/Tender-with-corrigendum_compressed.pdf",
+   "found_via": "archive",
+   "archive_title": "RFE for Empanelment of Partner Agencies for Deployment of AI/ML Resources and Discovery of Rates for AI Specific Manpower under Digital India – Last Date Extended!",
+   "archive_post_date": "2025-11-18",
+   "final_url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/11/Tender-with-corrigendum_compressed.pdf",
+   "status": 200,
+   "downloaded_at_utc": "2026-11-05T14:01:59+00:00",
+   "sha256": "c62a853d479dc0fa6d8051b0ab11f426cffe945fe501be0933c931b45e3766da",
+   "size_bytes": 1254004,
+   "last_modified": "Mon, 02 Feb 2026 14:28:16 GMT",
+   "file": "B_rfe_with_corrigendum/Tender-with-corrigendum_compressed.pdf",
+   "error": null,
+   "page_count": 104,
+   "text_pages": 100,
+   "image_only_pages": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "pdf_creation": "D:20251127104827Z00'00'",
+   "pdf_mod": "D:20251127105019Z",
+   "producer": "iLovePDF",
+   "mentions_tender_id": false,
+   "mentions_corrigendum": true,
+   "date_lines": [
+    "dated 12.11.2020"
+   ],
+   "pages": [
+    {
+     "page": 1,
+     "chars": 0,
+     "images": 3,
+     "first_line": ""
+    },
+    {
+     "page": 2,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 3,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 4,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 5,
+     "chars": 337,
+     "images": 0,
+     "first_line": "1"
+    },
+    {
+     "page": 6,
+     "chars": 1048,
+     "images": 0,
+     "first_line": "2"
+    },
+    {
+     "page": 7,
+     "chars": 668,
+     "images": 0,
+     "first_line": "3"
+    },
+    {
+     "page": 8,
+     "chars": 1603,
+     "images": 0,
+     "first_line": "4"
+    },
+    {
+     "page": 9,
+     "chars": 1790,
+     "images": 0,
+     "first_line": "5"
+    },
+    {
+     "page": 10,
+     "chars": 4180,
+     "images": 0,
+     "first_line": "6"
+    },
+    {
+     "page": 11,
+     "chars": 4173,
+     "images": 0,
+     "first_line": "7"
+    },
+    {
+     "page": 12,
+     "chars": 4271,
+     "images": 0,
+     "first_line": "8"
+    },
+    {
+     "page": 13,
+     "chars": 4123,
+     "images": 0,
+     "first_line": "9"
+    },
+    {
+     "page": 14,
+     "chars": 938,
+     "images": 0,
+     "first_line": "10"
+    },
+    {
+     "page": 15,
+     "chars": 1088,
+     "images": 0,
+     "first_line": "11"
+    },
+    {
+     "page": 16,
+     "chars": 459,
+     "images": 0,
+     "first_line": "12"
+    },
+    {
+     "page": 17,
+     "chars": 2105,
+     "images": 0,
+     "first_line": "13"
+    },
+    {
+     "page": 18,
+     "chars": 1106,
+     "images": 0,
+     "first_line": "14"
+    },
+    {
+     "page": 19,
+     "chars": 855,
+     "images": 0,
+     "first_line": "15"
+    },
+    {
+     "page": 20,
+     "chars": 1879,
+     "images": 0,
+     "first_line": "16"
+    },
+    {
+     "page": 21,
+     "chars": 549,
+     "images": 0,
+     "first_line": "17"
+    },
+    {
+     "page": 22,
+     "chars": 2156,
+     "images": 0,
+     "first_line": "18"
+    },
+    {
+     "page": 23,
+     "chars": 2236,
+     "images": 0,
+     "first_line": "19"
+    },
+    {
+     "page": 24,
+     "chars": 2242,
+     "images": 0,
+     "first_line": "20"
+    },
+    {
+     "page": 25,
+     "chars": 2002,
+     "images": 0,
+     "first_line": "21"
+    },
+    {
+     "page": 26,
+     "chars": 1317,
+     "images": 35,
+     "first_line": "22"
+    },
+    {
+     "page": 27,
+     "chars": 694,
+     "images": 2,
+     "first_line": "23"
+    },
+    {
+     "page": 28,
+     "chars": 924,
+     "images": 2,
+     "first_line": "24"
+    },
+    {
+     "page": 29,
+     "chars": 1910,
+     "images": 17,
+     "first_line": "25"
+    },
+    {
+     "page": 30,
+     "chars": 500,
+     "images": 0,
+     "first_line": "26"
+    },
+    {
+     "page": 31,
+     "chars": 1721,
+     "images": 0,
+     "first_line": "27"
+    },
+    {
+     "page": 32,
+     "chars": 2110,
+     "images": 0,
+     "first_line": "28"
+    },
+    {
+     "page": 33,
+     "chars": 692,
+     "images": 0,
+     "first_line": "29"
+    },
+    {
+     "page": 34,
+     "chars": 1921,
+     "images": 0,
+     "first_line": "30"
+    },
+    {
+     "page": 35,
+     "chars": 2187,
+     "images": 0,
+     "first_line": "31"
+    },
+    {
+     "page": 36,
+     "chars": 2237,
+     "images": 0,
+     "first_line": "32"
+    },
+    {
+     "page": 37,
+     "chars": 1940,
+     "images": 0,
+     "first_line": "33"
+    },
+    {
+     "page": 38,
+     "chars": 2230,
+     "images": 0,
+     "first_line": "34"
+    },
+    {
+     "page": 39,
+     "chars": 1664,
+     "images": 0,
+     "first_line": "35"
+    },
+    {
+     "page": 40,
+     "chars": 1434,
+     "images": 0,
+     "first_line": "36"
+    },
+    {
+     "page": 41,
+     "chars": 1646,
+     "images": 0,
+     "first_line": "37"
+    },
+    {
+     "page": 42,
+     "chars": 1752,
+     "images": 0,
+     "first_line": "38"
+    },
+    {
+     "page": 43,
+     "chars": 1061,
+     "images": 0,
+     "first_line": "39"
+    },
+    {
+     "page": 44,
+     "chars": 2142,
+     "images": 0,
+     "first_line": "40"
+    },
+    {
+     "page": 45,
+     "chars": 2388,
+     "images": 0,
+     "first_line": "41"
+    },
+    {
+     "page": 46,
+     "chars": 2655,
+     "images": 0,
+     "first_line": "42"
+    },
+    {
+     "page": 47,
+     "chars": 2093,
+     "images": 0,
+     "first_line": "43"
+    },
+    {
+     "page": 48,
+     "chars": 2277,
+     "images": 0,
+     "first_line": "44"
+    },
+    {
+     "page": 49,
+     "chars": 2085,
+     "images": 0,
+     "first_line": "45"
+    },
+    {
+     "page": 50,
+     "chars": 2793,
+     "images": 0,
+     "first_line": "46"
+    },
+    {
+     "page": 51,
+     "chars": 2493,
+     "images": 0,
+     "first_line": "47"
+    },
+    {
+     "page": 52,
+     "chars": 2445,
+     "images": 0,
+     "first_line": "48"
+    },
+    {
+     "page": 53,
+     "chars": 2214,
+     "images": 0,
+     "first_line": "49"
+    },
+    {
+     "page": 54,
+     "chars": 3035,
+     "images": 0,
+     "first_line": "50"
+    },
+    {
+     "page": 55,
+     "chars": 2667,
+     "images": 0,
+     "first_line": "51"
+    },
+    {
+     "page": 56,
+     "chars": 1968,
+     "images": 0,
+     "first_line": "52"
+    },
+    {
+     "page": 57,
+     "chars": 1975,
+     "images": 0,
+     "first_line": "53"
+    },
+    {
+     "page": 58,
+     "chars": 2138,
+     "images": 0,
+     "first_line": "54"
+    },
+    {
+     "page": 59,
+     "chars": 2188,
+     "images": 0,
+     "first_line": "55"
+    },
+    {
+     "page": 60,
+     "chars": 2455,
+     "images": 0,
+     "first_line": "56"
+    },
+    {
+     "page": 61,
+     "chars": 1306,
+     "images": 0,
+     "first_line": "57"
+    },
+    {
+     "page": 62,
+     "chars": 2410,
+     "images": 0,
+     "first_line": "58"
+    },
+    {
+     "page": 63,
+     "chars": 2503,
+     "images": 0,
+     "first_line": "59"
+    },
+    {
+     "page": 64,
+     "chars": 3186,
+     "images": 0,
+     "first_line": "60"
+    },
+    {
+     "page": 65,
+     "chars": 2850,
+     "images": 0,
+     "first_line": "61"
+    },
+    {
+     "page": 66,
+     "chars": 1948,
+     "images": 0,
+     "first_line": "62"
+    },
+    {
+     "page": 67,
+     "chars": 128,
+     "images": 0,
+     "first_line": "63"
+    },
+    {
+     "page": 68,
+     "chars": 1435,
+     "images": 0,
+     "first_line": "64"
+    },
+    {
+     "page": 69,
+     "chars": 1508,
+     "images": 0,
+     "first_line": "65"
+    },
+    {
+     "page": 70,
+     "chars": 1497,
+     "images": 0,
+     "first_line": "66"
+    },
+    {
+     "page": 71,
+     "chars": 629,
+     "images": 0,
+     "first_line": "67"
+    },
+    {
+     "page": 72,
+     "chars": 566,
+     "images": 0,
+     "first_line": "68"
+    },
+    {
+     "page": 73,
+     "chars": 853,
+     "images": 0,
+     "first_line": "69"
+    },
+    {
+     "page": 74,
+     "chars": 537,
+     "images": 0,
+     "first_line": "70"
+    },
+    {
+     "page": 75,
+     "chars": 1078,
+     "images": 0,
+     "first_line": "71"
+    },
+    {
+     "page": 76,
+     "chars": 525,
+     "images": 0,
+     "first_line": "72"
+    },
+    {
+     "page": 77,
+     "chars": 150,
+     "images": 0,
+     "first_line": "73"
+    },
+    {
+     "page": 78,
+     "chars": 519,
+     "images": 0,
+     "first_line": "74"
+    },
+    {
+     "page": 79,
+     "chars": 656,
+     "images": 0,
+     "first_line": "75"
+    },
+    {
+     "page": 80,
+     "chars": 1048,
+     "images": 0,
+     "first_line": "76"
+    },
+    {
+     "page": 81,
+     "chars": 792,
+     "images": 0,
+     "first_line": "77"
+    },
+    {
+     "page": 82,
+     "chars": 2733,
+     "images": 0,
+     "first_line": "78"
+    },
+    {
+     "page": 83,
+     "chars": 744,
+     "images": 0,
+     "first_line": "79"
+    },
+    {
+     "page": 84,
+     "chars": 3012,
+     "images": 0,
+     "first_line": "80"
+    },
+    {
+     "page": 85,
+     "chars": 3539,
+     "images": 0,
+     "first_line": "81"
+    },
+    {
+     "page": 86,
+     "chars": 1755,
+     "images": 0,
+     "first_line": "82"
+    },
+    {
+     "page": 87,
+     "chars": 1394,
+     "images": 0,
+     "first_line": "83"
+    },
+    {
+     "page": 88,
+     "chars": 1843,
+     "images": 0,
+     "first_line": "84"
+    },
+    {
+     "page": 89,
+     "chars": 1812,
+     "images": 0,
+     "first_line": "85"
+    },
+    {
+     "page": 90,
+     "chars": 1005,
+     "images": 0,
+     "first_line": "86"
+    },
+    {
+     "page": 91,
+     "chars": 2201,
+     "images": 0,
+     "first_line": "87"
+    },
+    {
+     "page": 92,
+     "chars": 2269,
+     "images": 0,
+     "first_line": "88"
+    },
+    {
+     "page": 93,
+     "chars": 2306,
+     "images": 0,
+     "first_line": "89"
+    },
+    {
+     "page": 94,
+     "chars": 513,
+     "images": 0,
+     "first_line": "90"
+    },
+    {
+     "page": 95,
+     "chars": 2195,
+     "images": 0,
+     "first_line": "91"
+    },
+    {
+     "page": 96,
+     "chars": 2216,
+     "images": 0,
+     "first_line": "92"
+    },
+    {
+     "page": 97,
+     "chars": 268,
+     "images": 0,
+     "first_line": "93"
+    },
+    {
+     "page": 98,
+     "chars": 2428,
+     "images": 0,
+     "first_line": "94"
+    },
+    {
+     "page": 99,
+     "chars": 1904,
+     "images": 0,
+     "first_line": "95"
+    },
+    {
+     "page": 100,
+     "chars": 2403,
+     "images": 0,
+     "first_line": "96"
+    },
+    {
+     "page": 101,
+     "chars": 1823,
+     "images": 0,
+     "first_line": "97"
+    },
+    {
+     "page": 102,
+     "chars": 1781,
+     "images": 0,
+     "first_line": "98"
+    },
+    {
+     "page": 103,
+     "chars": 2367,
+     "images": 0,
+     "first_line": "99"
+    },
+    {
+     "page": 104,
+     "chars": 496,
+     "images": 0,
+     "first_line": "100"
+    }
+   ]
+  },
+  {
+   "id": "C_corrigendum_I_search",
+   "url": "https://negd.gov.in/wp-content/uploads/2025/11/Corrigendum-AI-RFP_updated201125-1-1.pdf",
+   "found_via": "search",
+   "archive_title": null,
+   "archive_post_date": null,
+   "final_url": "https://negd.gov.in/wp-content/uploads/2025/11/Corrigendum-AI-RFP_updated201125-1-1.pdf",
+   "status": 200,
+   "downloaded_at_utc": "2026-11-05T14:02:00+00:00",
+   "sha256": "3a47da05aff0a7e0c0aa8bde2e3f17de34a754668a7cf8bc6a6d15392b3322ed",
+   "size_bytes": 117206,
+   "last_modified": "Mon, 02 Feb 2026 14:14:45 GMT",
+   "file": "C_corrigendum_I_search/Corrigendum-AI-RFP_updated201125-1-1.pdf",
+   "error": null,
+   "page_count": 3,
+   "text_pages": 3,
+   "image_only_pages": [],
+   "pdf_creation": "D:20251121134148+05'30'",
+   "pdf_mod": "D:20251121134148+05'30'",
+   "producer": "Microsoft® Word LTSC",
+   "mentions_tender_id": true,
+   "mentions_corrigendum": true,
+   "date_lines": [
+    "Date: 18 November 2025"
+   ],
+   "pages": [
+    {
+     "page": 1,
+     "chars": 1479,
+     "images": 0,
+     "first_line": "Corrigendum – I"
+    },
+    {
+     "page": 2,
+     "chars": 1890,
+     "images": 0,
+     "first_line": "17 December 2025 (16:00"
+    },
+    {
+     "page": 3,
+     "chars": 272,
+     "images": 0,
+     "first_line": "2. This Corrigendum shall form an integral part of the RFE document."
+    }
+   ]
+  },
+  {
+   "id": "D_corrigendum_1",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/11/CB_20251121173949-2.pdf",
+   "found_via": "archive",
+   "archive_title": "Corrigendum 1 – Empanelment of Partner Agencies for Deployment of AI/ML Resources and Discovery of Rates for AI-Specific Manpower under Digital India",
+   "archive_post_date": "2025-11-21",
+   "final_url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/11/CB_20251121173949-2.pdf",
+   "status": 200,
+   "downloaded_at_utc": "2026-11-05T14:02:00+00:00",
+   "sha256": "3290e57c146a2674f818e059121653ff4ce4cc2c9685e6f2f29e030907afd767",
+   "size_bytes": 1850060,
+   "last_modified": "Mon, 02 Feb 2026 14:28:15 GMT",
+   "file": "D_corrigendum_1/CB_20251121173949-2.pdf",
+   "error": null,
+   "page_count": 4,
+   "text_pages": 0,
+   "image_only_pages": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "pdf_creation": "D:20251121173949+08'00'",
+   "pdf_mod": "D:20251126194717+01'00'",
+   "producer": "3.0.30 (5.1.14) ",
+   "mentions_tender_id": false,
+   "mentions_corrigendum": false,
+   "date_lines": [],
+   "pages": [
+    {
+     "page": 1,
+     "chars": 0,
+     "images": 3,
+     "first_line": ""
+    },
+    {
+     "page": 2,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 3,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 4,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    }
+   ]
+  },
+  {
+   "id": "E_prebid_meeting",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/12/Pre-Bid-Meeting-1.pdf",
+   "found_via": "archive",
+   "archive_title": "Pre Bid Meeting details – Empanelment of Partner Agencies for Deployment of AI/ML Resources and Discovery of Rates for AI-Specific Manpower under Digital India",
+   "archive_post_date": "2025-12-02",
+   "final_url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/12/Pre-Bid-Meeting-1.pdf",
+   "status": 200,
+   "downloaded_at_utc": "2026-11-05T14:02:00+00:00",
+   "sha256": "6b1f4f8b05448b9169fab4695f5501c20c82e283dddead2569ebe407ffbba360",
+   "size_bytes": 203029,
+   "last_modified": "Mon, 02 Feb 2026 14:28:23 GMT",
+   "file": "E_prebid_meeting/Pre-Bid-Meeting-1.pdf",
+   "error": null,
+   "page_count": 1,
+   "text_pages": 1,
+   "image_only_pages": [],
+   "pdf_creation": "D:20251202162104+00'00'",
+   "pdf_mod": "D:20251202162104Z",
+   "producer": "www.ilovepdf.com",
+   "mentions_tender_id": false,
+   "mentions_corrigendum": false,
+   "date_lines": [
+    "Date: 3rd December, 2025"
+   ],
+   "pages": [
+    {
+     "page": 1,
+     "chars": 421,
+     "images": 2,
+     "first_line": "Pre Bid Meeting - Empanelment of Partner Agencies for Deployment of AI/ML"
+    }
+   ]
+  },
+  {
+   "id": "F_corrigendum_2_prebid",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/12/document-3.pdf",
+   "found_via": "archive",
+   "archive_title": "Corrigendum 2 – Pre Bid Queries Response – Empanelment of Partner Agencies for Deployment of AI/ML Resources and Discovery of Rates for AI-Specific Manpower under Digital India",
+   "archive_post_date": "2025-12-18",
+   "final_url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/12/document-3.pdf",
+   "status": 200,
+   "downloaded_at_utc": "2026-11-05T14:02:01+00:00",
+   "sha256": "565450f73035e7cdccb7d000d05cbae964533fe9e24cdd7f69855d6e687edba2",
+   "size_bytes": 1767156,
+   "last_modified": "Mon, 02 Feb 2026 14:28:32 GMT",
+   "file": "F_corrigendum_2_prebid/document-3.pdf",
+   "error": null,
+   "page_count": 208,
+   "text_pages": 208,
+   "image_only_pages": [],
+   "pdf_creation": "D:20251216152804Z00'00'",
+   "pdf_mod": "D:20251216152804Z00'00'",
+   "producer": "macOS Version 26.2 (Build 25C56) Quartz PDFContext",
+   "mentions_tender_id": true,
+   "mentions_corrigendum": true,
+   "date_lines": [
+    "Dated: 20th September, 2016",
+    "date : 10 \nDecember 2025",
+    "date : 15th \nJanuary 2026",
+    "date : 24th  \nDecember 2025",
+    "date : 26th \nDecember 2025",
+    "date : 27th \nJanuary 2026",
+    "dated 18.11.2025",
+    "dated 21st \nNovember 2025"
+   ],
+   "pages": [
+    {
+     "page": 1,
+     "chars": 815,
+     "images": 0,
+     "first_line": "1"
+    },
+    {
+     "page": 2,
+     "chars": 1339,
+     "images": 0,
+     "first_line": "2"
+    },
+    {
+     "page": 3,
+     "chars": 878,
+     "images": 0,
+     "first_line": "3"
+    },
+    {
+     "page": 4,
+     "chars": 1812,
+     "images": 0,
+     "first_line": "4"
+    },
+    {
+     "page": 5,
+     "chars": 1499,
+     "images": 0,
+     "first_line": "5"
+    },
+    {
+     "page": 6,
+     "chars": 1355,
+     "images": 0,
+     "first_line": "6"
+    },
+    {
+     "page": 7,
+     "chars": 1356,
+     "images": 0,
+     "first_line": "7"
+    },
+    {
+     "page": 8,
+     "chars": 1320,
+     "images": 0,
+     "first_line": "8"
+    },
+    {
+     "page": 9,
+     "chars": 743,
+     "images": 0,
+     "first_line": "9"
+    },
+    {
+     "page": 10,
+     "chars": 957,
+     "images": 0,
+     "first_line": "10"
+    },
+    {
+     "page": 11,
+     "chars": 222,
+     "images": 0,
+     "first_line": "11"
+    },
+    {
+     "page": 12,
+     "chars": 1783,
+     "images": 0,
+     "first_line": "12"
+    },
+    {
+     "page": 13,
+     "chars": 1286,
+     "images": 0,
+     "first_line": "13"
+    },
+    {
+     "page": 14,
+     "chars": 755,
+     "images": 0,
+     "first_line": "14"
+    },
+    {
+     "page": 15,
+     "chars": 1547,
+     "images": 0,
+     "first_line": "15"
+    },
+    {
+     "page": 16,
+     "chars": 1331,
+     "images": 0,
+     "first_line": "16"
+    },
+    {
+     "page": 17,
+     "chars": 1027,
+     "images": 0,
+     "first_line": "17"
+    },
+    {
+     "page": 18,
+     "chars": 984,
+     "images": 0,
+     "first_line": "18"
+    },
+    {
+     "page": 19,
+     "chars": 675,
+     "images": 0,
+     "first_line": "19"
+    },
+    {
+     "page": 20,
+     "chars": 575,
+     "images": 0,
+     "first_line": "20"
+    },
+    {
+     "page": 21,
+     "chars": 1318,
+     "images": 0,
+     "first_line": "21"
+    },
+    {
+     "page": 22,
+     "chars": 492,
+     "images": 0,
+     "first_line": "22"
+    },
+    {
+     "page": 23,
+     "chars": 414,
+     "images": 0,
+     "first_line": "23"
+    },
+    {
+     "page": 24,
+     "chars": 982,
+     "images": 0,
+     "first_line": "24"
+    },
+    {
+     "page": 25,
+     "chars": 1026,
+     "images": 0,
+     "first_line": "25"
+    },
+    {
+     "page": 26,
+     "chars": 653,
+     "images": 0,
+     "first_line": "26"
+    },
+    {
+     "page": 27,
+     "chars": 966,
+     "images": 0,
+     "first_line": "27"
+    },
+    {
+     "page": 28,
+     "chars": 1356,
+     "images": 0,
+     "first_line": "28"
+    },
+    {
+     "page": 29,
+     "chars": 827,
+     "images": 0,
+     "first_line": "29"
+    },
+    {
+     "page": 30,
+     "chars": 294,
+     "images": 0,
+     "first_line": "30"
+    },
+    {
+     "page": 31,
+     "chars": 275,
+     "images": 0,
+     "first_line": "31"
+    },
+    {
+     "page": 32,
+     "chars": 258,
+     "images": 0,
+     "first_line": "32"
+    },
+    {
+     "page": 33,
+     "chars": 274,
+     "images": 0,
+     "first_line": "33"
+    },
+    {
+     "page": 34,
+     "chars": 278,
+     "images": 0,
+     "first_line": "34"
+    },
+    {
+     "page": 35,
+     "chars": 664,
+     "images": 0,
+     "first_line": "35"
+    },
+    {
+     "page": 36,
+     "chars": 493,
+     "images": 0,
+     "first_line": "36"
+    },
+    {
+     "page": 37,
+     "chars": 686,
+     "images": 0,
+     "first_line": "37"
+    },
+    {
+     "page": 38,
+     "chars": 590,
+     "images": 0,
+     "first_line": "38"
+    },
+    {
+     "page": 39,
+     "chars": 566,
+     "images": 0,
+     "first_line": "39"
+    },
+    {
+     "page": 40,
+     "chars": 1171,
+     "images": 0,
+     "first_line": "40"
+    },
+    {
+     "page": 41,
+     "chars": 2247,
+     "images": 0,
+     "first_line": "41"
+    },
+    {
+     "page": 42,
+     "chars": 1586,
+     "images": 0,
+     "first_line": "42"
+    },
+    {
+     "page": 43,
+     "chars": 1663,
+     "images": 0,
+     "first_line": "43"
+    },
+    {
+     "page": 44,
+     "chars": 2100,
+     "images": 0,
+     "first_line": "44"
+    },
+    {
+     "page": 45,
+     "chars": 2203,
+     "images": 0,
+     "first_line": "45"
+    },
+    {
+     "page": 46,
+     "chars": 2472,
+     "images": 0,
+     "first_line": "46"
+    },
+    {
+     "page": 47,
+     "chars": 2259,
+     "images": 0,
+     "first_line": "47"
+    },
+    {
+     "page": 48,
+     "chars": 2107,
+     "images": 0,
+     "first_line": "48"
+    },
+    {
+     "page": 49,
+     "chars": 1726,
+     "images": 0,
+     "first_line": "49"
+    },
+    {
+     "page": 50,
+     "chars": 1798,
+     "images": 0,
+     "first_line": "50"
+    },
+    {
+     "page": 51,
+     "chars": 2894,
+     "images": 0,
+     "first_line": "51"
+    },
+    {
+     "page": 52,
+     "chars": 1489,
+     "images": 0,
+     "first_line": "52"
+    },
+    {
+     "page": 53,
+     "chars": 1307,
+     "images": 0,
+     "first_line": "53"
+    },
+    {
+     "page": 54,
+     "chars": 1560,
+     "images": 0,
+     "first_line": "54"
+    },
+    {
+     "page": 55,
+     "chars": 1634,
+     "images": 0,
+     "first_line": "55"
+    },
+    {
+     "page": 56,
+     "chars": 1456,
+     "images": 0,
+     "first_line": "56"
+    },
+    {
+     "page": 57,
+     "chars": 1701,
+     "images": 0,
+     "first_line": "57"
+    },
+    {
+     "page": 58,
+     "chars": 1178,
+     "images": 0,
+     "first_line": "58"
+    },
+    {
+     "page": 59,
+     "chars": 1222,
+     "images": 0,
+     "first_line": "59"
+    },
+    {
+     "page": 60,
+     "chars": 1302,
+     "images": 0,
+     "first_line": "60"
+    },
+    {
+     "page": 61,
+     "chars": 1145,
+     "images": 0,
+     "first_line": "61"
+    },
+    {
+     "page": 62,
+     "chars": 905,
+     "images": 0,
+     "first_line": "62"
+    },
+    {
+     "page": 63,
+     "chars": 1270,
+     "images": 0,
+     "first_line": "63"
+    },
+    {
+     "page": 64,
+     "chars": 1558,
+     "images": 0,
+     "first_line": "64"
+    },
+    {
+     "page": 65,
+     "chars": 1305,
+     "images": 0,
+     "first_line": "65"
+    },
+    {
+     "page": 66,
+     "chars": 1221,
+     "images": 0,
+     "first_line": "66"
+    },
+    {
+     "page": 67,
+     "chars": 1260,
+     "images": 0,
+     "first_line": "67"
+    },
+    {
+     "page": 68,
+     "chars": 1319,
+     "images": 0,
+     "first_line": "68"
+    },
+    {
+     "page": 69,
+     "chars": 1219,
+     "images": 0,
+     "first_line": "69"
+    },
+    {
+     "page": 70,
+     "chars": 1606,
+     "images": 0,
+     "first_line": "70"
+    },
+    {
+     "page": 71,
+     "chars": 1942,
+     "images": 0,
+     "first_line": "71"
+    },
+    {
+     "page": 72,
+     "chars": 1652,
+     "images": 0,
+     "first_line": "72"
+    },
+    {
+     "page": 73,
+     "chars": 1024,
+     "images": 0,
+     "first_line": "73"
+    },
+    {
+     "page": 74,
+     "chars": 1147,
+     "images": 0,
+     "first_line": "74"
+    },
+    {
+     "page": 75,
+     "chars": 611,
+     "images": 0,
+     "first_line": "75"
+    },
+    {
+     "page": 76,
+     "chars": 1657,
+     "images": 0,
+     "first_line": "76"
+    },
+    {
+     "page": 77,
+     "chars": 1419,
+     "images": 0,
+     "first_line": "77"
+    },
+    {
+     "page": 78,
+     "chars": 1903,
+     "images": 0,
+     "first_line": "78"
+    },
+    {
+     "page": 79,
+     "chars": 1618,
+     "images": 0,
+     "first_line": "79"
+    },
+    {
+     "page": 80,
+     "chars": 1806,
+     "images": 0,
+     "first_line": "80"
+    },
+    {
+     "page": 81,
+     "chars": 2154,
+     "images": 0,
+     "first_line": "81"
+    },
+    {
+     "page": 82,
+     "chars": 1751,
+     "images": 0,
+     "first_line": "82"
+    },
+    {
+     "page": 83,
+     "chars": 1937,
+     "images": 0,
+     "first_line": "83"
+    },
+    {
+     "page": 84,
+     "chars": 794,
+     "images": 0,
+     "first_line": "84"
+    },
+    {
+     "page": 85,
+     "chars": 1430,
+     "images": 0,
+     "first_line": "85"
+    },
+    {
+     "page": 86,
+     "chars": 1522,
+     "images": 0,
+     "first_line": "86"
+    },
+    {
+     "page": 87,
+     "chars": 1343,
+     "images": 0,
+     "first_line": "87"
+    },
+    {
+     "page": 88,
+     "chars": 1772,
+     "images": 0,
+     "first_line": "88"
+    },
+    {
+     "page": 89,
+     "chars": 1594,
+     "images": 0,
+     "first_line": "89"
+    },
+    {
+     "page": 90,
+     "chars": 1255,
+     "images": 0,
+     "first_line": "90"
+    },
+    {
+     "page": 91,
+     "chars": 1791,
+     "images": 0,
+     "first_line": "91"
+    },
+    {
+     "page": 92,
+     "chars": 2135,
+     "images": 0,
+     "first_line": "92"
+    },
+    {
+     "page": 93,
+     "chars": 1802,
+     "images": 0,
+     "first_line": "93"
+    },
+    {
+     "page": 94,
+     "chars": 1478,
+     "images": 0,
+     "first_line": "94"
+    },
+    {
+     "page": 95,
+     "chars": 1833,
+     "images": 0,
+     "first_line": "95"
+    },
+    {
+     "page": 96,
+     "chars": 1402,
+     "images": 0,
+     "first_line": "96"
+    },
+    {
+     "page": 97,
+     "chars": 1346,
+     "images": 0,
+     "first_line": "97"
+    },
+    {
+     "page": 98,
+     "chars": 2311,
+     "images": 0,
+     "first_line": "98"
+    },
+    {
+     "page": 99,
+     "chars": 2180,
+     "images": 0,
+     "first_line": "99"
+    },
+    {
+     "page": 100,
+     "chars": 2113,
+     "images": 0,
+     "first_line": "100"
+    },
+    {
+     "page": 101,
+     "chars": 1853,
+     "images": 0,
+     "first_line": "101"
+    },
+    {
+     "page": 102,
+     "chars": 2214,
+     "images": 0,
+     "first_line": "102"
+    },
+    {
+     "page": 103,
+     "chars": 1961,
+     "images": 0,
+     "first_line": "103"
+    },
+    {
+     "page": 104,
+     "chars": 2067,
+     "images": 0,
+     "first_line": "104"
+    },
+    {
+     "page": 105,
+     "chars": 2452,
+     "images": 0,
+     "first_line": "105"
+    },
+    {
+     "page": 106,
+     "chars": 1785,
+     "images": 0,
+     "first_line": "106"
+    },
+    {
+     "page": 107,
+     "chars": 1659,
+     "images": 0,
+     "first_line": "107"
+    },
+    {
+     "page": 108,
+     "chars": 1486,
+     "images": 0,
+     "first_line": "108"
+    },
+    {
+     "page": 109,
+     "chars": 2140,
+     "images": 0,
+     "first_line": "109"
+    },
+    {
+     "page": 110,
+     "chars": 1659,
+     "images": 0,
+     "first_line": "110"
+    },
+    {
+     "page": 111,
+     "chars": 1261,
+     "images": 0,
+     "first_line": "111"
+    },
+    {
+     "page": 112,
+     "chars": 1622,
+     "images": 0,
+     "first_line": "112"
+    },
+    {
+     "page": 113,
+     "chars": 1650,
+     "images": 0,
+     "first_line": "113"
+    },
+    {
+     "page": 114,
+     "chars": 1872,
+     "images": 0,
+     "first_line": "114"
+    },
+    {
+     "page": 115,
+     "chars": 1820,
+     "images": 0,
+     "first_line": "115"
+    },
+    {
+     "page": 116,
+     "chars": 1541,
+     "images": 0,
+     "first_line": "116"
+    },
+    {
+     "page": 117,
+     "chars": 1493,
+     "images": 0,
+     "first_line": "117"
+    },
+    {
+     "page": 118,
+     "chars": 1800,
+     "images": 0,
+     "first_line": "118"
+    },
+    {
+     "page": 119,
+     "chars": 1426,
+     "images": 0,
+     "first_line": "119"
+    },
+    {
+     "page": 120,
+     "chars": 1626,
+     "images": 0,
+     "first_line": "120"
+    },
+    {
+     "page": 121,
+     "chars": 1964,
+     "images": 0,
+     "first_line": "121"
+    },
+    {
+     "page": 122,
+     "chars": 2212,
+     "images": 0,
+     "first_line": "122"
+    },
+    {
+     "page": 123,
+     "chars": 2105,
+     "images": 0,
+     "first_line": "123"
+    },
+    {
+     "page": 124,
+     "chars": 2261,
+     "images": 0,
+     "first_line": "124"
+    },
+    {
+     "page": 125,
+     "chars": 2839,
+     "images": 0,
+     "first_line": "125"
+    },
+    {
+     "page": 126,
+     "chars": 2167,
+     "images": 0,
+     "first_line": "126"
+    },
+    {
+     "page": 127,
+     "chars": 2459,
+     "images": 0,
+     "first_line": "127"
+    },
+    {
+     "page": 128,
+     "chars": 1949,
+     "images": 0,
+     "first_line": "128"
+    },
+    {
+     "page": 129,
+     "chars": 2398,
+     "images": 0,
+     "first_line": "129"
+    },
+    {
+     "page": 130,
+     "chars": 2250,
+     "images": 0,
+     "first_line": "130"
+    },
+    {
+     "page": 131,
+     "chars": 2346,
+     "images": 0,
+     "first_line": "131"
+    },
+    {
+     "page": 132,
+     "chars": 1420,
+     "images": 0,
+     "first_line": "132"
+    },
+    {
+     "page": 133,
+     "chars": 1973,
+     "images": 0,
+     "first_line": "133"
+    },
+    {
+     "page": 134,
+     "chars": 1663,
+     "images": 0,
+     "first_line": "134"
+    },
+    {
+     "page": 135,
+     "chars": 1767,
+     "images": 0,
+     "first_line": "135"
+    },
+    {
+     "page": 136,
+     "chars": 1732,
+     "images": 0,
+     "first_line": "136"
+    },
+    {
+     "page": 137,
+     "chars": 2189,
+     "images": 0,
+     "first_line": "137"
+    },
+    {
+     "page": 138,
+     "chars": 2512,
+     "images": 0,
+     "first_line": "138"
+    },
+    {
+     "page": 139,
+     "chars": 2019,
+     "images": 0,
+     "first_line": "139"
+    },
+    {
+     "page": 140,
+     "chars": 2262,
+     "images": 0,
+     "first_line": "140"
+    },
+    {
+     "page": 141,
+     "chars": 2206,
+     "images": 0,
+     "first_line": "141"
+    },
+    {
+     "page": 142,
+     "chars": 2008,
+     "images": 0,
+     "first_line": "142"
+    },
+    {
+     "page": 143,
+     "chars": 1097,
+     "images": 0,
+     "first_line": "143"
+    },
+    {
+     "page": 144,
+     "chars": 1528,
+     "images": 0,
+     "first_line": "144"
+    },
+    {
+     "page": 145,
+     "chars": 1313,
+     "images": 0,
+     "first_line": "145"
+    },
+    {
+     "page": 146,
+     "chars": 824,
+     "images": 0,
+     "first_line": "146"
+    },
+    {
+     "page": 147,
+     "chars": 2748,
+     "images": 0,
+     "first_line": "147"
+    },
+    {
+     "page": 148,
+     "chars": 2632,
+     "images": 0,
+     "first_line": "148"
+    },
+    {
+     "page": 149,
+     "chars": 1300,
+     "images": 0,
+     "first_line": "149"
+    },
+    {
+     "page": 150,
+     "chars": 154,
+     "images": 0,
+     "first_line": "150"
+    },
+    {
+     "page": 151,
+     "chars": 1808,
+     "images": 0,
+     "first_line": "151"
+    },
+    {
+     "page": 152,
+     "chars": 253,
+     "images": 0,
+     "first_line": "152"
+    },
+    {
+     "page": 153,
+     "chars": 2505,
+     "images": 0,
+     "first_line": "153"
+    },
+    {
+     "page": 154,
+     "chars": 711,
+     "images": 0,
+     "first_line": "154"
+    },
+    {
+     "page": 155,
+     "chars": 2807,
+     "images": 0,
+     "first_line": "155"
+    },
+    {
+     "page": 156,
+     "chars": 1715,
+     "images": 0,
+     "first_line": "156"
+    },
+    {
+     "page": 157,
+     "chars": 436,
+     "images": 0,
+     "first_line": "157"
+    },
+    {
+     "page": 158,
+     "chars": 1648,
+     "images": 0,
+     "first_line": "158"
+    },
+    {
+     "page": 159,
+     "chars": 1343,
+     "images": 0,
+     "first_line": "159"
+    },
+    {
+     "page": 160,
+     "chars": 1361,
+     "images": 0,
+     "first_line": "160"
+    },
+    {
+     "page": 161,
+     "chars": 700,
+     "images": 0,
+     "first_line": "161"
+    },
+    {
+     "page": 162,
+     "chars": 1231,
+     "images": 0,
+     "first_line": "162"
+    },
+    {
+     "page": 163,
+     "chars": 663,
+     "images": 0,
+     "first_line": "163"
+    },
+    {
+     "page": 164,
+     "chars": 1619,
+     "images": 0,
+     "first_line": "164"
+    },
+    {
+     "page": 165,
+     "chars": 1520,
+     "images": 0,
+     "first_line": "165"
+    },
+    {
+     "page": 166,
+     "chars": 1345,
+     "images": 0,
+     "first_line": "166"
+    },
+    {
+     "page": 167,
+     "chars": 1336,
+     "images": 0,
+     "first_line": "167"
+    },
+    {
+     "page": 168,
+     "chars": 1511,
+     "images": 0,
+     "first_line": "168"
+    },
+    {
+     "page": 169,
+     "chars": 1325,
+     "images": 0,
+     "first_line": "169"
+    },
+    {
+     "page": 170,
+     "chars": 1381,
+     "images": 0,
+     "first_line": "170"
+    },
+    {
+     "page": 171,
+     "chars": 1404,
+     "images": 0,
+     "first_line": "171"
+    },
+    {
+     "page": 172,
+     "chars": 1479,
+     "images": 0,
+     "first_line": "172"
+    },
+    {
+     "page": 173,
+     "chars": 1420,
+     "images": 0,
+     "first_line": "173"
+    },
+    {
+     "page": 174,
+     "chars": 1557,
+     "images": 0,
+     "first_line": "174"
+    },
+    {
+     "page": 175,
+     "chars": 1579,
+     "images": 0,
+     "first_line": "175"
+    },
+    {
+     "page": 176,
+     "chars": 1559,
+     "images": 0,
+     "first_line": "176"
+    },
+    {
+     "page": 177,
+     "chars": 1801,
+     "images": 0,
+     "first_line": "177"
+    },
+    {
+     "page": 178,
+     "chars": 1219,
+     "images": 0,
+     "first_line": "178"
+    },
+    {
+     "page": 179,
+     "chars": 1899,
+     "images": 0,
+     "first_line": "179"
+    },
+    {
+     "page": 180,
+     "chars": 1954,
+     "images": 0,
+     "first_line": "180"
+    },
+    {
+     "page": 181,
+     "chars": 1730,
+     "images": 0,
+     "first_line": "181"
+    },
+    {
+     "page": 182,
+     "chars": 1747,
+     "images": 0,
+     "first_line": "182"
+    },
+    {
+     "page": 183,
+     "chars": 1234,
+     "images": 0,
+     "first_line": "183"
+    },
+    {
+     "page": 184,
+     "chars": 1952,
+     "images": 0,
+     "first_line": "184"
+    },
+    {
+     "page": 185,
+     "chars": 2076,
+     "images": 0,
+     "first_line": "185"
+    },
+    {
+     "page": 186,
+     "chars": 1585,
+     "images": 0,
+     "first_line": "186"
+    },
+    {
+     "page": 187,
+     "chars": 1372,
+     "images": 0,
+     "first_line": "187"
+    },
+    {
+     "page": 188,
+     "chars": 1263,
+     "images": 0,
+     "first_line": "188"
+    },
+    {
+     "page": 189,
+     "chars": 1755,
+     "images": 0,
+     "first_line": "189"
+    },
+    {
+     "page": 190,
+     "chars": 1793,
+     "images": 0,
+     "first_line": "190"
+    },
+    {
+     "page": 191,
+     "chars": 1472,
+     "images": 0,
+     "first_line": "191"
+    },
+    {
+     "page": 192,
+     "chars": 1763,
+     "images": 0,
+     "first_line": "192"
+    },
+    {
+     "page": 193,
+     "chars": 1264,
+     "images": 0,
+     "first_line": "193"
+    },
+    {
+     "page": 194,
+     "chars": 1256,
+     "images": 0,
+     "first_line": "194"
+    },
+    {
+     "page": 195,
+     "chars": 1684,
+     "images": 0,
+     "first_line": "195"
+    },
+    {
+     "page": 196,
+     "chars": 1811,
+     "images": 0,
+     "first_line": "196"
+    },
+    {
+     "page": 197,
+     "chars": 1537,
+     "images": 0,
+     "first_line": "197"
+    },
+    {
+     "page": 198,
+     "chars": 1607,
+     "images": 0,
+     "first_line": "198"
+    },
+    {
+     "page": 199,
+     "chars": 1800,
+     "images": 0,
+     "first_line": "199"
+    },
+    {
+     "page": 200,
+     "chars": 1262,
+     "images": 0,
+     "first_line": "200"
+    },
+    {
+     "page": 201,
+     "chars": 1581,
+     "images": 0,
+     "first_line": "201"
+    },
+    {
+     "page": 202,
+     "chars": 1406,
+     "images": 0,
+     "first_line": "202"
+    },
+    {
+     "page": 203,
+     "chars": 1308,
+     "images": 0,
+     "first_line": "203"
+    },
+    {
+     "page": 204,
+     "chars": 1899,
+     "images": 0,
+     "first_line": "204"
+    },
+    {
+     "page": 205,
+     "chars": 1950,
+     "images": 0,
+     "first_line": "205"
+    },
+    {
+     "page": 206,
+     "chars": 1512,
+     "images": 0,
+     "first_line": "206"
+    },
+    {
+     "page": 207,
+     "chars": 2011,
+     "images": 0,
+     "first_line": "207"
+    },
+    {
+     "page": 208,
+     "chars": 632,
+     "images": 0,
+     "first_line": "208"
+    }
+   ]
+  },
+  {
+   "id": "G_corrigendum_3_prebid",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/12/Corrigendum-III.pdf",
+   "found_via": "archive",
+   "archive_title": "Corrigendum 3 – Pre Bid Queries Response – Empanelment of Partner Agencies for Deployment of AI/ML Resources and Discovery of Rates for AI-Specific Manpower under Digital India",
+   "archive_post_date": "2025-12-24",
+   "final_url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/12/Corrigendum-III.pdf",
+   "status": 200,
+   "downloaded_at_utc": "2026-11-05T14:02:01+00:00",
+   "sha256": "7332ffebac9c7de30a87bbad14331247cc7ef87c6fc1ab104ef56684b3f421bc",
+   "size_bytes": 1402525,
+   "last_modified": "Mon, 02 Feb 2026 14:28:34 GMT",
+   "file": "G_corrigendum_3_prebid/Corrigendum-III.pdf",
+   "error": null,
+   "page_count": 7,
+   "text_pages": 0,
+   "image_only_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "pdf_creation": "",
+   "pdf_mod": "",
+   "producer": "Adobe Scan for Android 25.12.03-google-dynamic",
+   "mentions_tender_id": false,
+   "mentions_corrigendum": false,
+   "date_lines": [],
+   "pages": [
+    {
+     "page": 1,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 2,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 3,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 4,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 5,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 6,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 7,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    }
+   ]
+  },
+  {
+   "id": "H_corrigendum_IV",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/01/Corrigendum-RFE-IV.pdf",
+   "found_via": "archive",
+   "archive_title": "Corrigendum IV – Empanelment of Partner Agencies for Deployment of AI/ML Resources and Discovery of Rates for AI-Specific Manpower under Digital India",
+   "archive_post_date": "2026-01-16",
+   "final_url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/01/Corrigendum-RFE-IV.pdf",
+   "status": 200,
+   "downloaded_at_utc": "2026-11-05T14:02:01+00:00",
+   "sha256": "5df7c862e4d7560458e8161179ce8efe3cb6bf4e9a10d93add8362380eb8a880",
+   "size_bytes": 907199,
+   "last_modified": "Mon, 02 Feb 2026 14:28:41 GMT",
+   "file": "H_corrigendum_IV/Corrigendum-RFE-IV.pdf",
+   "error": null,
+   "page_count": 17,
+   "text_pages": 16,
+   "image_only_pages": [
+    1
+   ],
+   "pdf_creation": "D:20260115121931Z00'00'",
+   "pdf_mod": "D:20260115121931Z00'00'",
+   "producer": "macOS Version 26.2 (Build 25C56) Quartz PDFContext",
+   "mentions_tender_id": false,
+   "mentions_corrigendum": true,
+   "date_lines": [
+    "date : 10 \nDecember 2025",
+    "date : 15th \nJanuary 2026",
+    "date : 24th  \nDecember 2025",
+    "date : 26th \nDecember 2025",
+    "date : 27th \nJanuary 2026",
+    "dated 21st \nNovember 2025"
+   ],
+   "pages": [
+    {
+     "page": 1,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 2,
+     "chars": 1337,
+     "images": 0,
+     "first_line": "S.no. Page"
+    },
+    {
+     "page": 3,
+     "chars": 1007,
+     "images": 0,
+     "first_line": "November 2025 -"
+    },
+    {
+     "page": 4,
+     "chars": 1011,
+     "images": 0,
+     "first_line": "2."
+    },
+    {
+     "page": 5,
+     "chars": 1364,
+     "images": 0,
+     "first_line": "IDP,"
+    },
+    {
+     "page": 6,
+     "chars": 1346,
+     "images": 0,
+     "first_line": "experience in"
+    },
+    {
+     "page": 7,
+     "chars": 366,
+     "images": 0,
+     "first_line": "• One"
+    },
+    {
+     "page": 8,
+     "chars": 1846,
+     "images": 0,
+     "first_line": "value ≥ INR"
+    },
+    {
+     "page": 9,
+     "chars": 3762,
+     "images": 0,
+     "first_line": "Provisi"
+    },
+    {
+     "page": 10,
+     "chars": 2356,
+     "images": 0,
+     "first_line": "decision of the courts or in the view of Agency, Agency, may at its"
+    },
+    {
+     "page": 11,
+     "chars": 2277,
+     "images": 0,
+     "first_line": "ment of"
+    },
+    {
+     "page": 12,
+     "chars": 1721,
+     "images": 0,
+     "first_line": "Part I"
+    },
+    {
+     "page": 13,
+     "chars": 1820,
+     "images": 0,
+     "first_line": "c. The rate card format must be filled completely — any missing"
+    },
+    {
+     "page": 14,
+     "chars": 1689,
+     "images": 0,
+     "first_line": "through an open tender process, and has issued RFE bearing"
+    },
+    {
+     "page": 15,
+     "chars": 1545,
+     "images": 0,
+     "first_line": "Section 2 – Commitments of the Bidder"
+    },
+    {
+     "page": 16,
+     "chars": 1433,
+     "images": 0,
+     "first_line": "i) The Bidder shall not instigate third persons to commit"
+    },
+    {
+     "page": 17,
+     "chars": 1258,
+     "images": 0,
+     "first_line": "Section 6 – Equal Treatment of Bidders"
+    }
+   ]
+  },
+  {
+   "id": "I_corrigendum_V",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/01/Corrigendum-6-RFE.pdf",
+   "found_via": "archive",
+   "archive_title": "Corrigendum V – Empanelment of Partner Agencies for Deployment of AI/ML Resources and Discovery of Rates for AI-Specific Manpower under Digital India",
+   "archive_post_date": "2026-01-19",
+   "final_url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/01/Corrigendum-6-RFE.pdf",
+   "status": 200,
+   "downloaded_at_utc": "2026-11-05T14:02:02+00:00",
+   "sha256": "3c68bdb3a26104481918cca1537e15aae9399d9e32b0b2a4c68ce4306c2421cf",
+   "size_bytes": 884719,
+   "last_modified": "Mon, 02 Feb 2026 14:28:43 GMT",
+   "file": "I_corrigendum_V/Corrigendum-6-RFE.pdf",
+   "error": null,
+   "page_count": 16,
+   "text_pages": 15,
+   "image_only_pages": [
+    1
+   ],
+   "pdf_creation": "D:20260119111616Z00'00'",
+   "pdf_mod": "D:20260119111616Z00'00'",
+   "producer": "macOS Version 26.2 (Build 25C56) Quartz PDFContext",
+   "mentions_tender_id": false,
+   "mentions_corrigendum": true,
+   "date_lines": [],
+   "pages": [
+    {
+     "page": 1,
+     "chars": 10,
+     "images": 1,
+     "first_line": "19.01.2026"
+    },
+    {
+     "page": 2,
+     "chars": 1222,
+     "images": 0,
+     "first_line": "Annexure A"
+    },
+    {
+     "page": 3,
+     "chars": 1165,
+     "images": 0,
+     "first_line": "Opening of Pre-"
+    },
+    {
+     "page": 4,
+     "chars": 1939,
+     "images": 0,
+     "first_line": "1."
+    },
+    {
+     "page": 5,
+     "chars": 1735,
+     "images": 0,
+     "first_line": "Multilingual"
+    },
+    {
+     "page": 6,
+     "chars": 1386,
+     "images": 0,
+     "first_line": "layers for"
+    },
+    {
+     "page": 7,
+     "chars": 352,
+     "images": 0,
+     "first_line": "contract"
+    },
+    {
+     "page": 8,
+     "chars": 242,
+     "images": 0,
+     "first_line": "pleted"
+    },
+    {
+     "page": 9,
+     "chars": 262,
+     "images": 0,
+     "first_line": "tted"
+    },
+    {
+     "page": 10,
+     "chars": 294,
+     "images": 0,
+     "first_line": "a. invoic"
+    },
+    {
+     "page": 11,
+     "chars": 767,
+     "images": 0,
+     "first_line": "documents."
+    },
+    {
+     "page": 12,
+     "chars": 748,
+     "images": 0,
+     "first_line": "1."
+    },
+    {
+     "page": 13,
+     "chars": 615,
+     "images": 0,
+     "first_line": "submitted for 5.3"
+    },
+    {
+     "page": 14,
+     "chars": 638,
+     "images": 0,
+     "first_line": "11."
+    },
+    {
+     "page": 15,
+     "chars": 966,
+     "images": 0,
+     "first_line": "16."
+    },
+    {
+     "page": 16,
+     "chars": 324,
+     "images": 0,
+     "first_line": "13. Annexure XIII – Confidentiality and Non-Disclosure"
+    }
+   ]
+  },
+  {
+   "id": "J_reopening",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/08/Corrigendum5-combined-compressed.pdf",
+   "found_via": "archive",
+   "archive_title": "Re-Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources and Acceptance of Rate for AI Specific Manpower under Digital India",
+   "archive_post_date": "2026-08-13",
+   "final_url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/08/Corrigendum5-combined-compressed.pdf",
+   "status": 200,
+   "downloaded_at_utc": "2026-11-05T14:02:02+00:00",
+   "sha256": "fcdeee8caa73be4f16aa64899b49e6ba813e33e7edf345a28a0ccd6354dacb74",
+   "size_bytes": 2866699,
+   "last_modified": "Mon, 21 Sep 2026 12:11:46 GMT",
+   "file": "J_reopening/Corrigendum5-combined-compressed.pdf",
+   "error": null,
+   "page_count": 147,
+   "text_pages": 121,
+   "image_only_pages": [
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147
+   ],
+   "pdf_creation": "",
+   "pdf_mod": "",
+   "producer": "",
+   "mentions_tender_id": false,
+   "mentions_corrigendum": true,
+   "date_lines": [
+    "dated \n22.04.2026",
+    "dated 12.11.2020",
+    "dated 22.04.2026"
+   ],
+   "pages": [
+    {
+     "page": 1,
+     "chars": 1371,
+     "images": 1,
+     "first_line": "Digital India Corporation, Ministry of Electronics & Information Technology. Government of"
+    },
+    {
+     "page": 2,
+     "chars": 1390,
+     "images": 1,
+     "first_line": "1."
+    },
+    {
+     "page": 3,
+     "chars": 434,
+     "images": 1,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 4,
+     "chars": 1022,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 5,
+     "chars": 763,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 6,
+     "chars": 879,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 7,
+     "chars": 1000,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 8,
+     "chars": 1052,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 9,
+     "chars": 4057,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 10,
+     "chars": 4126,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 11,
+     "chars": 1139,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 12,
+     "chars": 1179,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 13,
+     "chars": 1320,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 14,
+     "chars": 1808,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 15,
+     "chars": 1591,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 16,
+     "chars": 947,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 17,
+     "chars": 1164,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 18,
+     "chars": 1489,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 19,
+     "chars": 1395,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 20,
+     "chars": 1435,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 21,
+     "chars": 1702,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 22,
+     "chars": 1382,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 23,
+     "chars": 1668,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 24,
+     "chars": 1671,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 25,
+     "chars": 1405,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 26,
+     "chars": 1140,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 27,
+     "chars": 289,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 28,
+     "chars": 622,
+     "images": 1,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 29,
+     "chars": 755,
+     "images": 1,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 30,
+     "chars": 457,
+     "images": 1,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 31,
+     "chars": 422,
+     "images": 1,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 32,
+     "chars": 493,
+     "images": 1,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 33,
+     "chars": 503,
+     "images": 1,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 34,
+     "chars": 1491,
+     "images": 1,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 35,
+     "chars": 1561,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 36,
+     "chars": 1428,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 37,
+     "chars": 1487,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 38,
+     "chars": 1374,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 39,
+     "chars": 1352,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 40,
+     "chars": 1318,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 41,
+     "chars": 1350,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 42,
+     "chars": 1329,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 43,
+     "chars": 1088,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 44,
+     "chars": 1408,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 45,
+     "chars": 1109,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 46,
+     "chars": 1151,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 47,
+     "chars": 1394,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 48,
+     "chars": 1708,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 49,
+     "chars": 1650,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 50,
+     "chars": 1042,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 51,
+     "chars": 1294,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 52,
+     "chars": 880,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 53,
+     "chars": 1533,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 54,
+     "chars": 1397,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 55,
+     "chars": 1314,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 56,
+     "chars": 789,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 57,
+     "chars": 1443,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 58,
+     "chars": 1400,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 59,
+     "chars": 486,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 60,
+     "chars": 1428,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 61,
+     "chars": 1583,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 62,
+     "chars": 1330,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 63,
+     "chars": 1286,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 64,
+     "chars": 1635,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 65,
+     "chars": 1470,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 66,
+     "chars": 1279,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 67,
+     "chars": 1560,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 68,
+     "chars": 1375,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 69,
+     "chars": 1175,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 70,
+     "chars": 629,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 71,
+     "chars": 1101,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 72,
+     "chars": 608,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 73,
+     "chars": 1003,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 74,
+     "chars": 1030,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 75,
+     "chars": 693,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 76,
+     "chars": 661,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 77,
+     "chars": 804,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 78,
+     "chars": 237,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 79,
+     "chars": 580,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 80,
+     "chars": 629,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 81,
+     "chars": 276,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 82,
+     "chars": 638,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 83,
+     "chars": 751,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 84,
+     "chars": 1151,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 85,
+     "chars": 966,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 86,
+     "chars": 1455,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 87,
+     "chars": 1921,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 88,
+     "chars": 1749,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 89,
+     "chars": 2057,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 90,
+     "chars": 2128,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 91,
+     "chars": 2098,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 92,
+     "chars": 967,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 93,
+     "chars": 1492,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 94,
+     "chars": 1724,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 95,
+     "chars": 248,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 96,
+     "chars": 1392,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 97,
+     "chars": 1416,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 98,
+     "chars": 1285,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 99,
+     "chars": 1293,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 100,
+     "chars": 1409,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 101,
+     "chars": 1433,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 102,
+     "chars": 1946,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 103,
+     "chars": 1914,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 104,
+     "chars": 1279,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 105,
+     "chars": 1604,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 106,
+     "chars": 1418,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 107,
+     "chars": 1595,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 108,
+     "chars": 1318,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 109,
+     "chars": 1463,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 110,
+     "chars": 1543,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 111,
+     "chars": 1233,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 112,
+     "chars": 1800,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 113,
+     "chars": 1468,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 114,
+     "chars": 1422,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 115,
+     "chars": 1719,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 116,
+     "chars": 1386,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 117,
+     "chars": 1339,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 118,
+     "chars": 1444,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 119,
+     "chars": 1713,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 120,
+     "chars": 1217,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 121,
+     "chars": 145,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 122,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 123,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 124,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 125,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 126,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 127,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 128,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 129,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 130,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 131,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 132,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 133,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 134,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 135,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 136,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 137,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 138,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 139,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 140,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 141,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 142,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 143,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 144,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 145,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 146,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 147,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    }
+   ]
+  },
+  {
+   "id": "K_reopening_extension",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/08/RFE-with-corrigendum_compressed.pdf",
+   "found_via": "archive",
+   "archive_title": "Corrigendum for Extension of Last Date of Submission of Pre-Bid Queries for Empanelment of Partner Agencies for Deployment of AI/ML Resources",
+   "archive_post_date": "2026-08-19",
+   "final_url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/08/RFE-with-corrigendum_compressed.pdf",
+   "status": 200,
+   "downloaded_at_utc": "2026-11-05T14:02:03+00:00",
+   "sha256": "a13d55bf5e201a76c7a3e3b7608540a306da580da063f641aa0aca08cb15cdac",
+   "size_bytes": 6113032,
+   "last_modified": "Wed, 14 Oct 2026 10:30:47 GMT",
+   "file": "K_reopening_extension/RFE-with-corrigendum_compressed.pdf",
+   "error": null,
+   "page_count": 146,
+   "text_pages": 119,
+   "image_only_pages": [
+    1,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146
+   ],
+   "pdf_creation": "",
+   "pdf_mod": "D:20261014102910Z",
+   "producer": "iLovePDF",
+   "mentions_tender_id": false,
+   "mentions_corrigendum": true,
+   "date_lines": [
+    "dated \n22.04.2026",
+    "dated 12.11.2020",
+    "dated 22.04.2026"
+   ],
+   "pages": [
+    {
+     "page": 1,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 2,
+     "chars": 434,
+     "images": 1,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 3,
+     "chars": 1022,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 4,
+     "chars": 763,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 5,
+     "chars": 879,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 6,
+     "chars": 1000,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 7,
+     "chars": 1052,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 8,
+     "chars": 4057,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 9,
+     "chars": 4126,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 10,
+     "chars": 1139,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 11,
+     "chars": 1179,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 12,
+     "chars": 1320,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 13,
+     "chars": 1808,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 14,
+     "chars": 1591,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 15,
+     "chars": 947,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 16,
+     "chars": 1164,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 17,
+     "chars": 1489,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 18,
+     "chars": 1395,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 19,
+     "chars": 1435,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 20,
+     "chars": 1702,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 21,
+     "chars": 1382,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 22,
+     "chars": 1668,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 23,
+     "chars": 1671,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 24,
+     "chars": 1405,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 25,
+     "chars": 1140,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 26,
+     "chars": 289,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 27,
+     "chars": 622,
+     "images": 1,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 28,
+     "chars": 755,
+     "images": 1,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 29,
+     "chars": 457,
+     "images": 1,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 30,
+     "chars": 422,
+     "images": 1,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 31,
+     "chars": 493,
+     "images": 1,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 32,
+     "chars": 503,
+     "images": 1,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 33,
+     "chars": 1491,
+     "images": 1,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 34,
+     "chars": 1561,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 35,
+     "chars": 1428,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 36,
+     "chars": 1487,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 37,
+     "chars": 1374,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 38,
+     "chars": 1352,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 39,
+     "chars": 1318,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 40,
+     "chars": 1350,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 41,
+     "chars": 1329,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 42,
+     "chars": 1088,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 43,
+     "chars": 1408,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 44,
+     "chars": 1109,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 45,
+     "chars": 1151,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 46,
+     "chars": 1394,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 47,
+     "chars": 1708,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 48,
+     "chars": 1650,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 49,
+     "chars": 1042,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 50,
+     "chars": 1294,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 51,
+     "chars": 880,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 52,
+     "chars": 1533,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 53,
+     "chars": 1397,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 54,
+     "chars": 1314,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 55,
+     "chars": 789,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 56,
+     "chars": 1443,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 57,
+     "chars": 1400,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 58,
+     "chars": 486,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 59,
+     "chars": 1428,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 60,
+     "chars": 1583,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 61,
+     "chars": 1330,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 62,
+     "chars": 1286,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 63,
+     "chars": 1635,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 64,
+     "chars": 1470,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 65,
+     "chars": 1279,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 66,
+     "chars": 1560,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 67,
+     "chars": 1375,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 68,
+     "chars": 1175,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 69,
+     "chars": 629,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 70,
+     "chars": 1101,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 71,
+     "chars": 608,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 72,
+     "chars": 1003,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 73,
+     "chars": 1030,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 74,
+     "chars": 693,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 75,
+     "chars": 661,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 76,
+     "chars": 804,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 77,
+     "chars": 237,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 78,
+     "chars": 580,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 79,
+     "chars": 629,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 80,
+     "chars": 276,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 81,
+     "chars": 638,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 82,
+     "chars": 751,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 83,
+     "chars": 1151,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 84,
+     "chars": 966,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 85,
+     "chars": 1455,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 86,
+     "chars": 1921,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 87,
+     "chars": 1749,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 88,
+     "chars": 2057,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 89,
+     "chars": 2128,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 90,
+     "chars": 2098,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 91,
+     "chars": 967,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 92,
+     "chars": 1492,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 93,
+     "chars": 1724,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 94,
+     "chars": 248,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 95,
+     "chars": 1392,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 96,
+     "chars": 1416,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 97,
+     "chars": 1285,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 98,
+     "chars": 1293,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 99,
+     "chars": 1409,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 100,
+     "chars": 1433,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 101,
+     "chars": 1946,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 102,
+     "chars": 1914,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 103,
+     "chars": 1279,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 104,
+     "chars": 1604,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 105,
+     "chars": 1418,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 106,
+     "chars": 1595,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 107,
+     "chars": 1318,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 108,
+     "chars": 1463,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 109,
+     "chars": 1543,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 110,
+     "chars": 1233,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 111,
+     "chars": 1800,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 112,
+     "chars": 1468,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 113,
+     "chars": 1422,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 114,
+     "chars": 1719,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 115,
+     "chars": 1386,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 116,
+     "chars": 1339,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 117,
+     "chars": 1444,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 118,
+     "chars": 1713,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 119,
+     "chars": 1217,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 120,
+     "chars": 145,
+     "images": 0,
+     "first_line": "Re – Opening of Request for Empanelment of Partner Agencies for Deployment of AI/ML Resources"
+    },
+    {
+     "page": 121,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 122,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 123,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 124,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 125,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 126,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 127,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 128,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 129,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 130,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 131,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 132,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 133,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 134,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 135,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 136,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 137,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 138,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 139,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 140,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 141,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 142,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 143,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 144,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 145,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 146,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    }
+   ]
+  },
+  {
+   "id": "L_empanelment_notification",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/04/Notification-of-Empanelment-AI_compressed.pdf",
+   "found_via": "empanelment_page",
+   "archive_title": "Notification of Empanelment done through Request for Empanelment (RFE) for AI/ML Manpower Augmentation and Al-Driven Project Delivery under Digital India Programme, floated at Central Public Procurement Portal (CPPP) vide 2025_DIT_885957_1",
+   "archive_post_date": "2026-04-23",
+   "final_url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/04/Notification-of-Empanelment-AI_compressed.pdf",
+   "status": 200,
+   "downloaded_at_utc": "2026-11-05T14:02:04+00:00",
+   "sha256": "66ddda5b3c5d6a321bf0069c1445107e198bef603854b3ef8cf0100efd70202a",
+   "size_bytes": 5281271,
+   "last_modified": "Thu, 23 Apr 2026 08:37:16 GMT",
+   "file": "L_empanelment_notification/Notification-of-Empanelment-AI_compressed.pdf",
+   "error": null,
+   "page_count": 26,
+   "text_pages": 0,
+   "image_only_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "pdf_creation": "D:20260422213351+08'00'",
+   "pdf_mod": "D:20260423083650Z",
+   "producer": "iLovePDF",
+   "mentions_tender_id": false,
+   "mentions_corrigendum": false,
+   "date_lines": [],
+   "pages": [
+    {
+     "page": 1,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 2,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 3,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 4,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 5,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 6,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 7,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 8,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 9,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 10,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 11,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 12,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 13,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 14,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 15,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 16,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 17,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 18,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 19,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 20,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 21,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 22,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 23,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 24,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 25,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 26,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    }
+   ]
+  }
+ ],
+ "exact_duplicates": [],
+ "near_duplicate_pages": [
+  {
+   "a": "A_tender_doc p1",
+   "b": "B_rfe_with_corrigendum p5",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p2",
+   "b": "B_rfe_with_corrigendum p6",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p3",
+   "b": "B_rfe_with_corrigendum p7",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p3",
+   "b": "J_reopening p5",
+   "jaccard": 0.879
+  },
+  {
+   "a": "A_tender_doc p3",
+   "b": "K_reopening_extension p4",
+   "jaccard": 0.879
+  },
+  {
+   "a": "A_tender_doc p4",
+   "b": "B_rfe_with_corrigendum p8",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p5",
+   "b": "B_rfe_with_corrigendum p9",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p6",
+   "b": "B_rfe_with_corrigendum p10",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p7",
+   "b": "B_rfe_with_corrigendum p11",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p8",
+   "b": "B_rfe_with_corrigendum p12",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p9",
+   "b": "B_rfe_with_corrigendum p13",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p10",
+   "b": "B_rfe_with_corrigendum p14",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p11",
+   "b": "B_rfe_with_corrigendum p15",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p12",
+   "b": "B_rfe_with_corrigendum p16",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p13",
+   "b": "B_rfe_with_corrigendum p17",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p14",
+   "b": "B_rfe_with_corrigendum p18",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p15",
+   "b": "B_rfe_with_corrigendum p19",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p16",
+   "b": "B_rfe_with_corrigendum p20",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p17",
+   "b": "B_rfe_with_corrigendum p21",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p18",
+   "b": "B_rfe_with_corrigendum p22",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p19",
+   "b": "B_rfe_with_corrigendum p23",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p20",
+   "b": "B_rfe_with_corrigendum p24",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p21",
+   "b": "B_rfe_with_corrigendum p25",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p22",
+   "b": "B_rfe_with_corrigendum p26",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p23",
+   "b": "B_rfe_with_corrigendum p27",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p24",
+   "b": "B_rfe_with_corrigendum p28",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p25",
+   "b": "B_rfe_with_corrigendum p29",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p26",
+   "b": "B_rfe_with_corrigendum p30",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p27",
+   "b": "B_rfe_with_corrigendum p31",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p28",
+   "b": "B_rfe_with_corrigendum p32",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p29",
+   "b": "B_rfe_with_corrigendum p33",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p30",
+   "b": "B_rfe_with_corrigendum p34",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p31",
+   "b": "B_rfe_with_corrigendum p35",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p32",
+   "b": "B_rfe_with_corrigendum p36",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p33",
+   "b": "B_rfe_with_corrigendum p37",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p34",
+   "b": "B_rfe_with_corrigendum p38",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p35",
+   "b": "B_rfe_with_corrigendum p39",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p36",
+   "b": "B_rfe_with_corrigendum p40",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p37",
+   "b": "B_rfe_with_corrigendum p41",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p38",
+   "b": "B_rfe_with_corrigendum p42",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p39",
+   "b": "B_rfe_with_corrigendum p43",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p40",
+   "b": "B_rfe_with_corrigendum p44",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p41",
+   "b": "B_rfe_with_corrigendum p45",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p42",
+   "b": "B_rfe_with_corrigendum p46",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p43",
+   "b": "B_rfe_with_corrigendum p47",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p44",
+   "b": "B_rfe_with_corrigendum p48",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p45",
+   "b": "B_rfe_with_corrigendum p49",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p46",
+   "b": "B_rfe_with_corrigendum p50",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p47",
+   "b": "B_rfe_with_corrigendum p51",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p48",
+   "b": "B_rfe_with_corrigendum p52",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p49",
+   "b": "B_rfe_with_corrigendum p53",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p50",
+   "b": "B_rfe_with_corrigendum p54",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p51",
+   "b": "B_rfe_with_corrigendum p55",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p52",
+   "b": "B_rfe_with_corrigendum p56",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p53",
+   "b": "B_rfe_with_corrigendum p57",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p54",
+   "b": "B_rfe_with_corrigendum p58",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p55",
+   "b": "B_rfe_with_corrigendum p59",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p56",
+   "b": "B_rfe_with_corrigendum p60",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p57",
+   "b": "B_rfe_with_corrigendum p61",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p58",
+   "b": "B_rfe_with_corrigendum p62",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p59",
+   "b": "B_rfe_with_corrigendum p63",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p60",
+   "b": "B_rfe_with_corrigendum p64",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p61",
+   "b": "B_rfe_with_corrigendum p65",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p62",
+   "b": "B_rfe_with_corrigendum p66",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p63",
+   "b": "B_rfe_with_corrigendum p67",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p64",
+   "b": "B_rfe_with_corrigendum p68",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p65",
+   "b": "B_rfe_with_corrigendum p69",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p66",
+   "b": "B_rfe_with_corrigendum p70",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p67",
+   "b": "B_rfe_with_corrigendum p71",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p68",
+   "b": "B_rfe_with_corrigendum p72",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p68",
+   "b": "J_reopening p76",
+   "jaccard": 0.842
+  },
+  {
+   "a": "A_tender_doc p68",
+   "b": "K_reopening_extension p75",
+   "jaccard": 0.842
+  },
+  {
+   "a": "A_tender_doc p69",
+   "b": "B_rfe_with_corrigendum p73",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p70",
+   "b": "B_rfe_with_corrigendum p74",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p71",
+   "b": "B_rfe_with_corrigendum p75",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p72",
+   "b": "B_rfe_with_corrigendum p76",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p73",
+   "b": "B_rfe_with_corrigendum p77",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p74",
+   "b": "B_rfe_with_corrigendum p78",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p75",
+   "b": "B_rfe_with_corrigendum p79",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p76",
+   "b": "B_rfe_with_corrigendum p80",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p77",
+   "b": "B_rfe_with_corrigendum p81",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p78",
+   "b": "B_rfe_with_corrigendum p82",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p79",
+   "b": "B_rfe_with_corrigendum p83",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p80",
+   "b": "B_rfe_with_corrigendum p84",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p81",
+   "b": "B_rfe_with_corrigendum p85",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p82",
+   "b": "B_rfe_with_corrigendum p86",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p83",
+   "b": "B_rfe_with_corrigendum p87",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p83",
+   "b": "J_reopening p93",
+   "jaccard": 0.907
+  },
+  {
+   "a": "A_tender_doc p83",
+   "b": "K_reopening_extension p92",
+   "jaccard": 0.907
+  },
+  {
+   "a": "A_tender_doc p84",
+   "b": "B_rfe_with_corrigendum p88",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p85",
+   "b": "B_rfe_with_corrigendum p89",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p86",
+   "b": "B_rfe_with_corrigendum p90",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p87",
+   "b": "B_rfe_with_corrigendum p91",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p88",
+   "b": "B_rfe_with_corrigendum p92",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p89",
+   "b": "B_rfe_with_corrigendum p93",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p90",
+   "b": "B_rfe_with_corrigendum p94",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p91",
+   "b": "B_rfe_with_corrigendum p95",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p92",
+   "b": "B_rfe_with_corrigendum p96",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p93",
+   "b": "B_rfe_with_corrigendum p97",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p94",
+   "b": "B_rfe_with_corrigendum p98",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p95",
+   "b": "B_rfe_with_corrigendum p99",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p96",
+   "b": "B_rfe_with_corrigendum p100",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p97",
+   "b": "B_rfe_with_corrigendum p101",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p98",
+   "b": "B_rfe_with_corrigendum p102",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p99",
+   "b": "B_rfe_with_corrigendum p103",
+   "jaccard": 1.0
+  },
+  {
+   "a": "A_tender_doc p100",
+   "b": "B_rfe_with_corrigendum p104",
+   "jaccard": 1.0
+  },
+  {
+   "a": "B_rfe_with_corrigendum p7",
+   "b": "J_reopening p5",
+   "jaccard": 0.879
+  },
+  {
+   "a": "B_rfe_with_corrigendum p7",
+   "b": "K_reopening_extension p4",
+   "jaccard": 0.879
+  },
+  {
+   "a": "B_rfe_with_corrigendum p72",
+   "b": "J_reopening p76",
+   "jaccard": 0.842
+  },
+  {
+   "a": "B_rfe_with_corrigendum p72",
+   "b": "K_reopening_extension p75",
+   "jaccard": 0.842
+  },
+  {
+   "a": "B_rfe_with_corrigendum p87",
+   "b": "J_reopening p93",
+   "jaccard": 0.907
+  },
+  {
+   "a": "B_rfe_with_corrigendum p87",
+   "b": "K_reopening_extension p92",
+   "jaccard": 0.907
+  },
+  {
+   "a": "F_corrigendum_2_prebid p69",
+   "b": "H_corrigendum_IV p17",
+   "jaccard": 0.834
+  },
+  {
+   "a": "J_reopening p3",
+   "b": "K_reopening_extension p2",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p4",
+   "b": "K_reopening_extension p3",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p5",
+   "b": "K_reopening_extension p4",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p6",
+   "b": "K_reopening_extension p5",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p7",
+   "b": "K_reopening_extension p6",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p8",
+   "b": "K_reopening_extension p7",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p9",
+   "b": "K_reopening_extension p8",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p10",
+   "b": "K_reopening_extension p9",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p11",
+   "b": "K_reopening_extension p10",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p12",
+   "b": "K_reopening_extension p11",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p13",
+   "b": "K_reopening_extension p12",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p14",
+   "b": "K_reopening_extension p13",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p15",
+   "b": "K_reopening_extension p14",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p16",
+   "b": "K_reopening_extension p15",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p17",
+   "b": "K_reopening_extension p16",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p18",
+   "b": "K_reopening_extension p17",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p19",
+   "b": "K_reopening_extension p18",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p20",
+   "b": "K_reopening_extension p19",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p21",
+   "b": "K_reopening_extension p20",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p22",
+   "b": "K_reopening_extension p21",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p23",
+   "b": "K_reopening_extension p22",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p24",
+   "b": "K_reopening_extension p23",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p25",
+   "b": "K_reopening_extension p24",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p26",
+   "b": "K_reopening_extension p25",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p27",
+   "b": "K_reopening_extension p26",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p28",
+   "b": "K_reopening_extension p27",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p29",
+   "b": "K_reopening_extension p28",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p30",
+   "b": "K_reopening_extension p29",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p31",
+   "b": "K_reopening_extension p30",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p32",
+   "b": "K_reopening_extension p31",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p33",
+   "b": "K_reopening_extension p32",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p34",
+   "b": "K_reopening_extension p33",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p35",
+   "b": "K_reopening_extension p34",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p36",
+   "b": "K_reopening_extension p35",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p37",
+   "b": "K_reopening_extension p36",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p38",
+   "b": "K_reopening_extension p37",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p39",
+   "b": "K_reopening_extension p38",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p40",
+   "b": "K_reopening_extension p39",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p41",
+   "b": "K_reopening_extension p40",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p42",
+   "b": "K_reopening_extension p41",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p43",
+   "b": "K_reopening_extension p42",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p44",
+   "b": "K_reopening_extension p43",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p45",
+   "b": "K_reopening_extension p44",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p46",
+   "b": "K_reopening_extension p45",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p47",
+   "b": "K_reopening_extension p46",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p48",
+   "b": "K_reopening_extension p47",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p49",
+   "b": "K_reopening_extension p48",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p50",
+   "b": "K_reopening_extension p49",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p51",
+   "b": "K_reopening_extension p50",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p52",
+   "b": "K_reopening_extension p51",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p53",
+   "b": "K_reopening_extension p52",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p54",
+   "b": "K_reopening_extension p53",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p55",
+   "b": "K_reopening_extension p54",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p56",
+   "b": "K_reopening_extension p55",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p57",
+   "b": "K_reopening_extension p56",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p58",
+   "b": "K_reopening_extension p57",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p59",
+   "b": "K_reopening_extension p58",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p60",
+   "b": "K_reopening_extension p59",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p61",
+   "b": "K_reopening_extension p60",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p62",
+   "b": "K_reopening_extension p61",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p63",
+   "b": "K_reopening_extension p62",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p64",
+   "b": "K_reopening_extension p63",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p65",
+   "b": "K_reopening_extension p64",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p66",
+   "b": "K_reopening_extension p65",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p67",
+   "b": "K_reopening_extension p66",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p68",
+   "b": "K_reopening_extension p67",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p69",
+   "b": "K_reopening_extension p68",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p70",
+   "b": "K_reopening_extension p69",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p71",
+   "b": "K_reopening_extension p70",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p72",
+   "b": "K_reopening_extension p71",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p73",
+   "b": "K_reopening_extension p72",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p74",
+   "b": "K_reopening_extension p73",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p75",
+   "b": "K_reopening_extension p74",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p76",
+   "b": "K_reopening_extension p75",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p77",
+   "b": "K_reopening_extension p76",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p78",
+   "b": "K_reopening_extension p77",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p79",
+   "b": "K_reopening_extension p78",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p80",
+   "b": "K_reopening_extension p79",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p81",
+   "b": "K_reopening_extension p80",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p82",
+   "b": "K_reopening_extension p81",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p83",
+   "b": "K_reopening_extension p82",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p84",
+   "b": "K_reopening_extension p83",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p85",
+   "b": "K_reopening_extension p84",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p86",
+   "b": "K_reopening_extension p85",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p87",
+   "b": "K_reopening_extension p86",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p88",
+   "b": "K_reopening_extension p87",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p89",
+   "b": "K_reopening_extension p88",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p90",
+   "b": "K_reopening_extension p89",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p91",
+   "b": "K_reopening_extension p90",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p92",
+   "b": "K_reopening_extension p91",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p93",
+   "b": "K_reopening_extension p92",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p94",
+   "b": "K_reopening_extension p93",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p95",
+   "b": "K_reopening_extension p94",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p96",
+   "b": "K_reopening_extension p95",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p97",
+   "b": "K_reopening_extension p96",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p98",
+   "b": "K_reopening_extension p97",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p99",
+   "b": "K_reopening_extension p98",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p100",
+   "b": "K_reopening_extension p99",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p101",
+   "b": "K_reopening_extension p100",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p102",
+   "b": "K_reopening_extension p101",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p103",
+   "b": "K_reopening_extension p102",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p104",
+   "b": "K_reopening_extension p103",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p105",
+   "b": "K_reopening_extension p104",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p106",
+   "b": "K_reopening_extension p105",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p107",
+   "b": "K_reopening_extension p106",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p108",
+   "b": "K_reopening_extension p107",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p109",
+   "b": "K_reopening_extension p108",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p110",
+   "b": "K_reopening_extension p109",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p111",
+   "b": "K_reopening_extension p110",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p112",
+   "b": "K_reopening_extension p111",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p113",
+   "b": "K_reopening_extension p112",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p114",
+   "b": "K_reopening_extension p113",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p115",
+   "b": "K_reopening_extension p114",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p116",
+   "b": "K_reopening_extension p115",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p117",
+   "b": "K_reopening_extension p116",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p118",
+   "b": "K_reopening_extension p117",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p119",
+   "b": "K_reopening_extension p118",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p120",
+   "b": "K_reopening_extension p119",
+   "jaccard": 1.0
+  },
+  {
+   "a": "J_reopening p121",
+   "b": "K_reopening_extension p120",
+   "jaccard": 1.0
+  }
+ ],
+ "pages_found_in_other_documents": {
+  "A_tender_doc": {
+   "B_rfe_with_corrigendum": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100
+   ],
+   "J_reopening": [
+    3,
+    68,
+    83
+   ],
+   "K_reopening_extension": [
+    3,
+    68,
+    83
+   ]
+  },
+  "B_rfe_with_corrigendum": {
+   "A_tender_doc": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104
+   ],
+   "J_reopening": [
+    7,
+    72,
+    87
+   ],
+   "K_reopening_extension": [
+    7,
+    72,
+    87
+   ]
+  },
+  "F_corrigendum_2_prebid": {
+   "H_corrigendum_IV": [
+    69
+   ]
+  },
+  "H_corrigendum_IV": {
+   "F_corrigendum_2_prebid": [
+    17
+   ]
+  },
+  "J_reopening": {
+   "A_tender_doc": [
+    5,
+    76,
+    93
+   ],
+   "B_rfe_with_corrigendum": [
+    5,
+    76,
+    93
+   ],
+   "K_reopening_extension": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121
+   ]
+  },
+  "K_reopening_extension": {
+   "A_tender_doc": [
+    4,
+    75,
+    92
+   ],
+   "B_rfe_with_corrigendum": [
+    4,
+    75,
+    92
+   ],
+   "J_reopening": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120
+   ]
+  }
+ }
+}

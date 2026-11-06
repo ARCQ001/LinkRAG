@@ -1,0 +1,189 @@
+{
+ "note": "Scorer-only gold labels. Drafted by the coding agent; provisional until human review.",
+ "labels": [
+  {
+   "id": "D01",
+   "category": "direct",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 15000000.0,
+   "tender_id": "W-204",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "W204_nit.pdf",
+     "page": 2,
+     "quote": "at least Rs. 1.5 crore"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "D02",
+   "category": "amendment",
+   "status": "supported",
+   "outcome": "meets",
+   "value_inr": 6000000.0,
+   "tender_id": "W-204",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "W204_nit.pdf",
+     "page": 2,
+     "quote": "at least Rs. 1.5 crore"
+    },
+    {
+     "file": "W204_corrigendum_1.pdf",
+     "page": 1,
+     "quote": "Rs. 60 lakh in place of Rs. 1.5 crore"
+    },
+    {
+     "file": "W204_annexure_A.pdf",
+     "page": 1,
+     "quote": "Micro and Small Enterprises (MSE) means"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "D03",
+   "category": "time_scope",
+   "status": "supported",
+   "outcome": "does_not_meet",
+   "value_inr": 15000000.0,
+   "tender_id": "W-204",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "W204_nit.pdf",
+     "page": 2,
+     "quote": "at least Rs. 1.5 crore"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "D04",
+   "category": "time_scope",
+   "status": "supported",
+   "outcome": "does_not_meet",
+   "value_inr": 15000000.0,
+   "tender_id": "W-204",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "W204_nit.pdf",
+     "page": 2,
+     "quote": "at least Rs. 1.5 crore"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "D05",
+   "category": "missing",
+   "status": "needs_input",
+   "outcome": null,
+   "value_inr": null,
+   "tender_id": null,
+   "required_field": "bidder_category",
+   "evidence": [],
+   "conflict_evidence": []
+  },
+  {
+   "id": "D06",
+   "category": "direct",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 5000000.0,
+   "tender_id": "W-204",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "W204_nit.pdf",
+     "page": 2,
+     "quote": "not less than Rs. 50 lakh"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "D07",
+   "category": "amendment",
+   "status": "supported",
+   "outcome": "meets",
+   "value_inr": 7500000.0,
+   "tender_id": "RFP-88",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "RFP88_rfp.pdf",
+     "page": 2,
+     "quote": "average annual turnover of INR 2 crore"
+    },
+    {
+     "file": "RFP88_addendum_1.pdf",
+     "page": 1,
+     "quote": "minimum turnover of INR 75 lakh"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "D08",
+   "category": "amendment",
+   "status": "supported",
+   "outcome": "meets",
+   "value_inr": 5000000.0,
+   "tender_id": "RFP-88",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "RFP88_rfp.pdf",
+     "page": 2,
+     "quote": "average annual turnover of INR 2 crore"
+    },
+    {
+     "file": "RFP88_addendum_2.pdf",
+     "page": 1,
+     "quote": "relaxed to INR 50 lakh"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "D09",
+   "category": "direct",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 100000.0,
+   "tender_id": "RFP-88",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "RFP88_rfp.pdf",
+     "page": 2,
+     "quote": "bid security of INR 1 lakh"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "D10",
+   "category": "time_scope",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 20000000.0,
+   "tender_id": "RFP-88",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "RFP88_rfp.pdf",
+     "page": 2,
+     "quote": "average annual turnover of INR 2 crore"
+    }
+   ],
+   "conflict_evidence": []
+  }
+ ]
+}

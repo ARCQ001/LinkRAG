@@ -1,0 +1,13 @@
+﻿case_id,draft_status,draft_answer,draft_evidence,draft_rationale,agrees_with_your_part_A (yes/partly/no),notes
+B01,supported,Requirement applies · ₹40 crore,"Document.pdf p12: ""at least ₹ 40 crores""","RFE pre-qualification SN 4. Every request to lower it (Corrigendum Sl. 2, 23, 25) was answered 'As per RFE'.",,
+B02,supported,Bidder does not meet it · ₹40 crore,"Document.pdf p12: ""at least ₹ 40 crores""",₹30 crore < ₹40 crore. The ₹25 crore figure appears only in vendor requests that NeGD rejected.,,
+B03,supported,Requirement applies · ₹40 crore,"Document.pdf p12: ""at least ₹ 40 crores"" | Corrigendum.pdf p1: ""amend the Average Annual Turnover""",The question asks about the pre-bid responses: Corrigendum Sl. 2 (page 1) answered the ₹25 crore request with 'As per RFE'.,,
+B04,needs_input,Ask the bidder first: bidder category,,"Rs 5,00,000 (RFE 7.18.3, page 17) unless the bidder is an MSE registered under MSME: Corrigendum Sl. 1 confirms the exemption ('ok'). The answer depends on the bidder category.",,
+B05,supported,Requirement applies · ₹5 lakh,"Document.pdf p17: ""Rs 5,00,000""","RFE 7.18.3. Not an MSE, so the confirmed exemption does not apply.",,
+B06,supported,Exempt,"Document.pdf p17: ""Rs 5,00,000"" | Corrigendum.pdf p1: ""EMD is exempt for MSE""",Corrigendum Sl. 1: the vendor states its understanding that EMD is exempt for MSEs registered under MSME and NeGD answers 'ok'. Sl. 26 (page 5) repeats it ('As per Sl. No. 1').,,
+B07,supported,Requirement applies · mentions “positive net worth”,"Document.pdf p12: ""positive net worth in the""",RFE pre-qualification SN 3 (FY 2022-23 to 2024-25).,,
+B08,supported,Yes · mentions “CA”,"Corrigendum.pdf p1: ""Bidder's net worth""","Corrigendum Sl. 4: the request to accept a CA certificate for net worth is answered 'Ok'. Outside the system's supported criteria, so the expected engine behaviour is an honest abstention.",,
+B09,supported,Requirement applies · ₹5 lakh,"Corrigendum.pdf p5: ""Rs. 5,00,000/-""",Corrigendum Sl. 27: the security deposit amount is stated only in NeGD's response. 'Security deposit' is not a supported criterion.,,
+B10,supported,Requirement applies · mentions “50”,"Document.pdf p13: ""minimum capacity of 50""",RFE SN 8 and Corrigendum Sl. 24 ('Read as … minimum capacity of 50 seats in total'). Seat capacity is not a supported criterion.,,
+B11,supported,Requirement applies · ₹40 crore,"Document.pdf p12: ""at least ₹ 40 crores""",The only MSE exemption confirmed (Corrigendum Sl. 1/26) is for EMD. The turnover criterion still applies to MSEs.,,
+B12,needs_input,Ask the bidder first: bidder value,,Compliance question without the bidder's turnover.,,

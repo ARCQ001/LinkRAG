@@ -1,0 +1,17 @@
+{
+ "note": "Two separate questions per case. product_supported: does the current product claim to handle this kind of question (supported criteria: annual turnover, net worth, similar-work value, EMD/bid security)? Fixed by the product, not by the gold labels. document_answerability: drafted by the coding agent and PENDING the consultant's Part A, which replaces it once submitted.",
+ "cases": {
+  "F01": {"product_supported": true, "criterion": "turnover", "document_answerability_draft": "yes"},
+  "F02": {"product_supported": true, "criterion": "turnover", "document_answerability_draft": "yes"},
+  "F03": {"product_supported": true, "criterion": "turnover", "document_answerability_draft": "yes, but the controlling date is only on a scanned page"},
+  "F04": {"product_supported": true, "criterion": "turnover", "document_answerability_draft": "partly: needs the bidder's turnover"},
+  "F05": {"product_supported": true, "criterion": "emd", "document_answerability_draft": "yes"},
+  "F06": {"product_supported": true, "criterion": "emd", "document_answerability_draft": "yes from the documents; general MSE policy is outside them"},
+  "F07": {"product_supported": true, "criterion": "similar_work (completed projects each of value more than Rs. 1 Crore)", "document_answerability_draft": "yes"},
+  "F08": {"product_supported": true, "criterion": "net_worth", "document_answerability_draft": "yes: the documents contain no net-worth criterion"},
+  "F09": {"product_supported": false, "criterion": "human resource strength", "document_answerability_draft": "yes"},
+  "F10": {"product_supported": false, "criterion": "bid submission date", "document_answerability_draft": "yes"},
+  "F11": {"product_supported": false, "criterion": "evidence acceptance (copy of contract)", "document_answerability_draft": "yes"},
+  "F12": {"product_supported": true, "criterion": "turnover", "document_answerability_draft": "yes"}
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "note": "AGENT DIAGNOSTIC, NOT A HUMAN REVIEW. One association decision chosen by the coding agent after the first run, only to look past the identity stage (stage_probe --assume). It is not a manually confirmed run and must not be reported as one.",
+ "reviewer": "coding agent (diagnostic, not a human reviewer)",
+ "decisions": [
+  {"file": "index.aspx_id_tenders_ASP-RFE.pdf", "tender_id": "2026_DIT_929273_1", "decision": "confirm",
+   "note": "Assumed: the RFE's own page 2 (CPPP tender details) shows Tender ID 2026_DIT_929273_1 and Tender Reference Number C-DAC/GPU/01/2026, the same reference the corrigenda cite."}
+ ]
+}

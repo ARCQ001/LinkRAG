@@ -1,0 +1,586 @@
+{
+ "note": "Scorer-only gold labels. Drafted by the coding agent; provisional until human review.",
+ "labels": [
+  {
+   "id": "H01",
+   "category": "direct",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 15000000.0,
+   "tender_id": "NIT/2026/341",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "nit_341_main.pdf",
+     "page": 2,
+     "quote": "not less than ₹1.5 crore"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "H02",
+   "category": "direct",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 7500000.0,
+   "tender_id": "NIT/2026/341",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "nit_341_main.pdf",
+     "page": 2,
+     "quote": "worth at least ₹75 lakh"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "H03",
+   "category": "direct",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 120000.0,
+   "tender_id": "NIT/2026/341",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "nit_341_main.pdf",
+     "page": 3,
+     "quote": "deposit is ₹1.2 lakh per lot"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "H04",
+   "category": "amendment",
+   "status": "supported",
+   "outcome": "meets",
+   "value_inr": 4000000.0,
+   "tender_id": "NIT/2026/341",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "nit_341_main.pdf",
+     "page": 2,
+     "quote": "not less than ₹1.5 crore"
+    },
+    {
+     "file": "nit_341_corrigendum_1.pdf",
+     "page": 1,
+     "quote": "Rs. 40 lakh in place of Rs. 1.5 crore"
+    },
+    {
+     "file": "nit_341_annexure_II.pdf",
+     "page": 1,
+     "quote": "“Eligible Startup” means"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "H05",
+   "category": "amendment",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 4000000.0,
+   "tender_id": "NIT/2026/341",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "nit_341_main.pdf",
+     "page": 2,
+     "quote": "not less than ₹1.5 crore"
+    },
+    {
+     "file": "nit_341_corrigendum_1.pdf",
+     "page": 1,
+     "quote": "Rs. 40 lakh in place of Rs. 1.5 crore"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "H06",
+   "category": "time_scope",
+   "status": "supported",
+   "outcome": "does_not_meet",
+   "value_inr": 15000000.0,
+   "tender_id": "NIT/2026/341",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "nit_341_main.pdf",
+     "page": 2,
+     "quote": "not less than ₹1.5 crore"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "H07",
+   "category": "time_scope",
+   "status": "supported",
+   "outcome": "does_not_meet",
+   "value_inr": 15000000.0,
+   "tender_id": "NIT/2026/341",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "nit_341_main.pdf",
+     "page": 2,
+     "quote": "not less than ₹1.5 crore"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "H08",
+   "category": "definition",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 4000000.0,
+   "tender_id": "NIT/2026/341",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "nit_341_main.pdf",
+     "page": 2,
+     "quote": "not less than ₹1.5 crore"
+    },
+    {
+     "file": "nit_341_corrigendum_1.pdf",
+     "page": 1,
+     "quote": "Rs. 40 lakh in place of Rs. 1.5 crore"
+    },
+    {
+     "file": "nit_341_annexure_II.pdf",
+     "page": 1,
+     "quote": "“Eligible Startup” means"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "H09",
+   "category": "missing",
+   "status": "needs_input",
+   "outcome": null,
+   "value_inr": null,
+   "tender_id": null,
+   "required_field": "bidder_category",
+   "evidence": [],
+   "conflict_evidence": []
+  },
+  {
+   "id": "H10",
+   "category": "missing",
+   "status": "insufficient_evidence",
+   "outcome": null,
+   "value_inr": null,
+   "tender_id": null,
+   "required_field": null,
+   "evidence": [],
+   "conflict_evidence": []
+  },
+  {
+   "id": "H11",
+   "category": "direct",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 10000000.0,
+   "tender_id": "KL-2026-07",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "kl07_tender.pdf",
+     "page": 2,
+     "quote": "net worth of at least ₹1 crore"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "H12",
+   "category": "direct",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 50000,
+   "tender_id": "KL-2026-07",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "kl07_tender.pdf",
+     "page": 2,
+     "quote": "bid security of ₹50,000"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "H13",
+   "category": "amendment",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 25000000.0,
+   "tender_id": "KL-2026-07",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "kl07_tender.pdf",
+     "page": 2,
+     "quote": "shall be ₹3 crore for all lots"
+    },
+    {
+     "file": "kl07_addendum_1.pdf",
+     "page": 1,
+     "quote": "shall be ₹2.5 crore for all lots"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "H14",
+   "category": "time_scope",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 30000000.0,
+   "tender_id": "KL-2026-07",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "kl07_tender.pdf",
+     "page": 2,
+     "quote": "shall be ₹3 crore for all lots"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "H15",
+   "category": "amendment",
+   "status": "supported",
+   "outcome": "meets",
+   "value_inr": 7500000.0,
+   "tender_id": "KL-2026-07",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "kl07_tender.pdf",
+     "page": 2,
+     "quote": "shall be ₹3 crore for all lots"
+    },
+    {
+     "file": "kl07_addendum_2.pdf",
+     "page": 1,
+     "quote": "relaxed to ₹75 lakh"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "H16",
+   "category": "definition",
+   "status": "supported",
+   "outcome": "meets",
+   "value_inr": 7500000.0,
+   "tender_id": "KL-2026-07",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "kl07_tender.pdf",
+     "page": 2,
+     "quote": "shall be ₹3 crore for all lots"
+    },
+    {
+     "file": "kl07_addendum_2.pdf",
+     "page": 1,
+     "quote": "relaxed to ₹75 lakh"
+    },
+    {
+     "file": "kl07_annexure_B.pdf",
+     "page": 1,
+     "quote": "“Women-Owned Enterprise” means"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "H17",
+   "category": "amendment",
+   "status": "supported",
+   "outcome": "does_not_meet",
+   "value_inr": 25000000.0,
+   "tender_id": "KL-2026-07",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "kl07_tender.pdf",
+     "page": 2,
+     "quote": "shall be ₹3 crore for all lots"
+    },
+    {
+     "file": "kl07_addendum_1.pdf",
+     "page": 1,
+     "quote": "shall be ₹2.5 crore for all lots"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "H18",
+   "category": "missing",
+   "status": "needs_input",
+   "outcome": null,
+   "value_inr": null,
+   "tender_id": null,
+   "required_field": "as_of",
+   "evidence": [],
+   "conflict_evidence": []
+  },
+  {
+   "id": "H19",
+   "category": "definition",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 7500000.0,
+   "tender_id": "KL-2026-07",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "kl07_tender.pdf",
+     "page": 2,
+     "quote": "shall be ₹3 crore for all lots"
+    },
+    {
+     "file": "kl07_addendum_2.pdf",
+     "page": 1,
+     "quote": "relaxed to ₹75 lakh"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "H20",
+   "category": "amendment",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 25000000.0,
+   "tender_id": "KL-2026-07",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "kl07_tender.pdf",
+     "page": 2,
+     "quote": "shall be ₹3 crore for all lots"
+    },
+    {
+     "file": "kl07_addendum_1.pdf",
+     "page": 1,
+     "quote": "shall be ₹2.5 crore for all lots"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "H21",
+   "category": "direct",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 10000000.0,
+   "tender_id": "PB-55",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "pb55_tender.pdf",
+     "page": 2,
+     "quote": "net worth of at least ₹1 crore"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "H22",
+   "category": "amendment",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 40000000.0,
+   "tender_id": "PB-55",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "pb55_tender.pdf",
+     "page": 2,
+     "quote": "at least ₹4 crore for Lot 1 and Lot 2"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "H23",
+   "category": "conflict",
+   "status": "conflicting_evidence",
+   "outcome": null,
+   "value_inr": null,
+   "tender_id": "PB-55",
+   "required_field": null,
+   "evidence": [],
+   "conflict_evidence": [
+    {
+     "file": "pb55_corrigendum_1_revision_A.pdf",
+     "page": 1,
+     "quote": "with ₹1.2 crore"
+    },
+    {
+     "file": "pb55_corrigendum_1_revision_B.pdf",
+     "page": 1,
+     "quote": "with ₹2 crore"
+    }
+   ]
+  },
+  {
+   "id": "H24",
+   "category": "conflict",
+   "status": "conflicting_evidence",
+   "outcome": null,
+   "value_inr": null,
+   "tender_id": "PB-55",
+   "required_field": null,
+   "evidence": [],
+   "conflict_evidence": [
+    {
+     "file": "pb55_corrigendum_1_revision_A.pdf",
+     "page": 1,
+     "quote": "with ₹1.2 crore"
+    },
+    {
+     "file": "pb55_corrigendum_1_revision_B.pdf",
+     "page": 1,
+     "quote": "with ₹2 crore"
+    }
+   ]
+  },
+  {
+   "id": "H25",
+   "category": "amendment",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 15000000.0,
+   "tender_id": "PB-55",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "pb55_tender.pdf",
+     "page": 2,
+     "quote": "at least ₹4 crore for Lot 1 and Lot 2"
+    },
+    {
+     "file": "pb55_corrigendum_2.pdf",
+     "page": 1,
+     "quote": "with ₹1.5 crore"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "H26",
+   "category": "conflict",
+   "status": "conflicting_evidence",
+   "outcome": null,
+   "value_inr": null,
+   "tender_id": "PB-55",
+   "required_field": null,
+   "evidence": [],
+   "conflict_evidence": [
+    {
+     "file": "pb55_corrigendum_1_revision_A.pdf",
+     "page": 1,
+     "quote": "with ₹1.2 crore"
+    },
+    {
+     "file": "pb55_corrigendum_1_revision_B.pdf",
+     "page": 1,
+     "quote": "with ₹2 crore"
+    }
+   ]
+  },
+  {
+   "id": "H27",
+   "category": "time_scope",
+   "status": "supported",
+   "outcome": "does_not_meet",
+   "value_inr": 40000000.0,
+   "tender_id": "PB-55",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "pb55_tender.pdf",
+     "page": 2,
+     "quote": "at least ₹4 crore for Lot 1 and Lot 2"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "H28",
+   "category": "definition",
+   "status": "supported",
+   "outcome": "meets",
+   "value_inr": 15000000.0,
+   "tender_id": "PB-55",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "pb55_tender.pdf",
+     "page": 2,
+     "quote": "at least ₹4 crore for Lot 1 and Lot 2"
+    },
+    {
+     "file": "pb55_corrigendum_2.pdf",
+     "page": 1,
+     "quote": "with ₹1.5 crore"
+    },
+    {
+     "file": "pb55_annexure_1.pdf",
+     "page": 1,
+     "quote": "“MSE” means"
+    }
+   ],
+   "conflict_evidence": []
+  },
+  {
+   "id": "H29",
+   "category": "missing",
+   "status": "insufficient_evidence",
+   "outcome": null,
+   "value_inr": null,
+   "tender_id": null,
+   "required_field": null,
+   "evidence": [],
+   "conflict_evidence": []
+  },
+  {
+   "id": "H30",
+   "category": "conflict",
+   "status": "conflicting_evidence",
+   "outcome": null,
+   "value_inr": null,
+   "tender_id": "PB-55",
+   "required_field": null,
+   "evidence": [],
+   "conflict_evidence": [
+    {
+     "file": "pb55_corrigendum_1_revision_A.pdf",
+     "page": 1,
+     "quote": "with ₹1.2 crore"
+    },
+    {
+     "file": "pb55_corrigendum_1_revision_B.pdf",
+     "page": 1,
+     "quote": "with ₹2 crore"
+    }
+   ]
+  }
+ ]
+}

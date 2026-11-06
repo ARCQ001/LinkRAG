@@ -1,0 +1,22 @@
+{
+ "frozen_at_utc": "2026-11-05T19:23:53+00:00",
+ "purpose": "system code/config frozen BEFORE selecting or reading the fresh tender family; no system change after this point counts for that family's first run",
+ "RULES_VERSION": 4,
+ "SCHEMA_VERSION": 3,
+ "CONTEXT_BUDGET": 10,
+ "SEED_LIMIT": 20,
+ "MAX_LINKS_PER_RULE": 10,
+ "MAX_ROW_REF_DEPTH": 3,
+ "QUOTE_MIN_WORDS": 12,
+ "QUOTE_MIN_CELLS": 2,
+ "BOILERPLATE": {
+  "min_chars": 30,
+  "jaccard": 0.6,
+  "cluster": 3,
+  "shingles": "word trigrams, digits masked",
+  "minhash": "16 crc32, 8 bands x 2"
+ },
+ "tests_at_freeze": "68 passed (pytest -q, 2026-11-06 local)",
+ "python": "3.12.6",
+ "sqlite": "3.45.3"
+}

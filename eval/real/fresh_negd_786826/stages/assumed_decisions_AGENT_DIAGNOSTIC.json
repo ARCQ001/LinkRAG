@@ -1,0 +1,8 @@
+{
+ "note": "AGENT DIAGNOSTIC, NOT A HUMAN REVIEW. One association decision, chosen by the coding agent only to look past the identity stage (stage_probe --assume). It is not a manually confirmed run and must not be reported as one. A consultant decides the real association.",
+ "reviewer": "coding agent (diagnostic, not a human reviewer)",
+ "decisions": [
+  {"file": "Corrigendum-dated-15-Jan-2024_2-1.pdf", "tender_id": "2023_DIT_786826_2", "decision": "confirm",
+   "note": "Assumed: the cover's '_1' is a typo for '_2' (same file number, title and cited date as Corrigenda 3-5)."}
+ ]
+}

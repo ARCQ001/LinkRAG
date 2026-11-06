@@ -1,0 +1,1997 @@
+{
+ "run_label": "FRESH FAMILY FROM A DIFFERENT ISSUER (C-DAC), FIRST RUN (single run). Code frozen at 2026-11-06T05:01:24Z (snapshots/v0.5.0_pre_fresh) before the family was selected or opened; selected under amendment v2 of the selection rule; questions and scorer-only labels hashed in PRE_RUN.sha256 before this run; live server 127.0.0.1; automatic associations only. Labels pending consultant review.",
+ "suite": "fresh_cdac_asp",
+ "systems": [
+  "bm25",
+  "bm25_suppressed",
+  "linkrag"
+ ],
+ "run_at": "2026-11-06T05:15:54+00:00",
+ "environment": {
+  "python": "3.12.6",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "sqlite": "3.45.3",
+  "client": "live server http://127.0.0.1:8051",
+  "mode": "deterministic (offline, no provider key)",
+  "seed": 20261105,
+  "context_budget": 10,
+  "cache": "warm process; each pack ingested once before questions",
+  "distractors": "real documents as published, nothing added"
+ },
+ "ingest_seconds": 4.33,
+ "packs": [
+  "cdac_asp"
+ ],
+ "summary": {
+  "bm25": {
+   "evidence_complete_top10_multi_doc": [
+    0,
+    0
+   ],
+   "decision_correct_answerable": [
+    0,
+    10
+   ],
+   "decision_correct_all": [
+    1,
+    12
+   ],
+   "unsupported_definitive_on_missing_or_conflict": [
+    0,
+    2
+   ],
+   "wrong_definitive_on_answerable": [
+    0,
+    10
+   ],
+   "correct_abstentions_missing": [
+    1,
+    2
+   ],
+   "conflicts_flagged": [
+    0,
+    0
+   ],
+   "auto_citation_precision": [
+    0,
+    0
+   ],
+   "citations_resolved": [
+    10,
+    10
+   ],
+   "latency_ms_p50": 6.47,
+   "latency_ms_p95": 16.89,
+   "by_category": {
+    "compliance": [
+     0,
+     2
+    ],
+    "direct": [
+     0,
+     3
+    ],
+    "exemption_scope": [
+     0,
+     1
+    ],
+    "missing": [
+     1,
+     1
+    ],
+    "missing_input": [
+     0,
+     1
+    ],
+    "out_of_scope_value": [
+     0,
+     4
+    ]
+   },
+   "outcome_classes": {
+    "association_review": 4,
+    "abstained_instead_of_asking": 1,
+    "unnecessary_abstention": 2,
+    "scope_abstention": 4,
+    "correct_abstention": 1
+   },
+   "measures": {
+    "definitive_precision": {
+     "n": 0,
+     "of": 0,
+     "cases": []
+    },
+    "answerable_accuracy_in_scope": {
+     "n": 0,
+     "of": 6,
+     "cases": []
+    },
+    "answerable_accuracy_all": {
+     "n": 0,
+     "of": 10,
+     "cases": []
+    },
+    "correct_clarifications": {
+     "n": 0,
+     "of": 1,
+     "cases": []
+    },
+    "correct_abstentions": {
+     "n": 1,
+     "of": 1,
+     "cases": [
+      "G12"
+     ]
+    },
+    "unsupported_definitive": {
+     "n": 0,
+     "of": 2,
+     "cases": []
+    },
+    "wrong_value": {
+     "n": 0,
+     "of": 10,
+     "cases": []
+    },
+    "inadequate_citations": {
+     "n": 0,
+     "of": 10,
+     "cases": []
+    },
+    "unnecessary_abstentions_in_scope": {
+     "n": 2,
+     "of": 6,
+     "cases": [
+      "G05",
+      "G06"
+     ]
+    },
+    "association_reviews": {
+     "n": 4,
+     "of": 12,
+     "cases": [
+      "G01",
+      "G02",
+      "G03",
+      "G07"
+     ]
+    },
+    "scope_abstentions": {
+     "n": 4,
+     "of": 4,
+     "cases": [
+      "G08",
+      "G09",
+      "G10",
+      "G11"
+     ]
+    },
+    "total_correct": {
+     "n": 1,
+     "of": 12,
+     "cases": [
+      "G12"
+     ]
+    }
+   }
+  },
+  "bm25_suppressed": {
+   "evidence_complete_top10_multi_doc": [
+    0,
+    0
+   ],
+   "decision_correct_answerable": [
+    0,
+    10
+   ],
+   "decision_correct_all": [
+    1,
+    12
+   ],
+   "unsupported_definitive_on_missing_or_conflict": [
+    0,
+    2
+   ],
+   "wrong_definitive_on_answerable": [
+    0,
+    10
+   ],
+   "correct_abstentions_missing": [
+    1,
+    2
+   ],
+   "conflicts_flagged": [
+    0,
+    0
+   ],
+   "auto_citation_precision": [
+    0,
+    0
+   ],
+   "citations_resolved": [
+    11,
+    11
+   ],
+   "latency_ms_p50": 6.75,
+   "latency_ms_p95": 56.42,
+   "by_category": {
+    "compliance": [
+     0,
+     2
+    ],
+    "direct": [
+     0,
+     3
+    ],
+    "exemption_scope": [
+     0,
+     1
+    ],
+    "missing": [
+     1,
+     1
+    ],
+    "missing_input": [
+     0,
+     1
+    ],
+    "out_of_scope_value": [
+     0,
+     4
+    ]
+   },
+   "outcome_classes": {
+    "association_review": 4,
+    "abstained_instead_of_asking": 1,
+    "unnecessary_abstention": 2,
+    "scope_abstention": 4,
+    "correct_abstention": 1
+   },
+   "measures": {
+    "definitive_precision": {
+     "n": 0,
+     "of": 0,
+     "cases": []
+    },
+    "answerable_accuracy_in_scope": {
+     "n": 0,
+     "of": 6,
+     "cases": []
+    },
+    "answerable_accuracy_all": {
+     "n": 0,
+     "of": 10,
+     "cases": []
+    },
+    "correct_clarifications": {
+     "n": 0,
+     "of": 1,
+     "cases": []
+    },
+    "correct_abstentions": {
+     "n": 1,
+     "of": 1,
+     "cases": [
+      "G12"
+     ]
+    },
+    "unsupported_definitive": {
+     "n": 0,
+     "of": 2,
+     "cases": []
+    },
+    "wrong_value": {
+     "n": 0,
+     "of": 10,
+     "cases": []
+    },
+    "inadequate_citations": {
+     "n": 0,
+     "of": 10,
+     "cases": []
+    },
+    "unnecessary_abstentions_in_scope": {
+     "n": 2,
+     "of": 6,
+     "cases": [
+      "G05",
+      "G06"
+     ]
+    },
+    "association_reviews": {
+     "n": 4,
+     "of": 12,
+     "cases": [
+      "G01",
+      "G02",
+      "G03",
+      "G07"
+     ]
+    },
+    "scope_abstentions": {
+     "n": 4,
+     "of": 4,
+     "cases": [
+      "G08",
+      "G09",
+      "G10",
+      "G11"
+     ]
+    },
+    "total_correct": {
+     "n": 1,
+     "of": 12,
+     "cases": [
+      "G12"
+     ]
+    }
+   }
+  },
+  "linkrag": {
+   "evidence_complete_top10_multi_doc": [
+    0,
+    0
+   ],
+   "decision_correct_answerable": [
+    0,
+    10
+   ],
+   "decision_correct_all": [
+    1,
+    12
+   ],
+   "unsupported_definitive_on_missing_or_conflict": [
+    0,
+    2
+   ],
+   "wrong_definitive_on_answerable": [
+    0,
+    10
+   ],
+   "correct_abstentions_missing": [
+    1,
+    2
+   ],
+   "conflicts_flagged": [
+    0,
+    0
+   ],
+   "auto_citation_precision": [
+    0,
+    0
+   ],
+   "citations_resolved": [
+    10,
+    10
+   ],
+   "latency_ms_p50": 6.8,
+   "latency_ms_p95": 7.7,
+   "by_category": {
+    "compliance": [
+     0,
+     2
+    ],
+    "direct": [
+     0,
+     3
+    ],
+    "exemption_scope": [
+     0,
+     1
+    ],
+    "missing": [
+     1,
+     1
+    ],
+    "missing_input": [
+     0,
+     1
+    ],
+    "out_of_scope_value": [
+     0,
+     4
+    ]
+   },
+   "outcome_classes": {
+    "association_review": 4,
+    "abstained_instead_of_asking": 1,
+    "unnecessary_abstention": 2,
+    "scope_abstention": 4,
+    "correct_abstention": 1
+   },
+   "measures": {
+    "definitive_precision": {
+     "n": 0,
+     "of": 0,
+     "cases": []
+    },
+    "answerable_accuracy_in_scope": {
+     "n": 0,
+     "of": 6,
+     "cases": []
+    },
+    "answerable_accuracy_all": {
+     "n": 0,
+     "of": 10,
+     "cases": []
+    },
+    "correct_clarifications": {
+     "n": 0,
+     "of": 1,
+     "cases": []
+    },
+    "correct_abstentions": {
+     "n": 1,
+     "of": 1,
+     "cases": [
+      "G12"
+     ]
+    },
+    "unsupported_definitive": {
+     "n": 0,
+     "of": 2,
+     "cases": []
+    },
+    "wrong_value": {
+     "n": 0,
+     "of": 10,
+     "cases": []
+    },
+    "inadequate_citations": {
+     "n": 0,
+     "of": 10,
+     "cases": []
+    },
+    "unnecessary_abstentions_in_scope": {
+     "n": 2,
+     "of": 6,
+     "cases": [
+      "G05",
+      "G06"
+     ]
+    },
+    "association_reviews": {
+     "n": 4,
+     "of": 12,
+     "cases": [
+      "G01",
+      "G02",
+      "G03",
+      "G07"
+     ]
+    },
+    "scope_abstentions": {
+     "n": 4,
+     "of": 4,
+     "cases": [
+      "G08",
+      "G09",
+      "G10",
+      "G11"
+     ]
+    },
+    "total_correct": {
+     "n": 1,
+     "of": 12,
+     "cases": [
+      "G12"
+     ]
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "id": "G01",
+   "pack": "cdac_asp",
+   "question": "What minimum average annual turnover must a bidder have to be empanelled as an AI Service Provider under C-DAC's RFE?",
+   "category": "direct",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": "2026_DIT_929273_1",
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 27.73,
+    "server_latency_ms": 22.99,
+    "conclusion": "Review needed before answering: the annual turnover rule depends on documents whose tender is not established automatically. index.aspx_id_tenders_ASP-RFE.pdf could belong to 2026_DIT_929273_1 (issuer archive → 2026_DIT_929273_1).",
+    "source_chain": [
+     "index.aspx_id_tenders_ASP-RFE.pdf p16 [base_rule_tender_unconfirmed]",
+     "index.aspx_id_tenders_ASP-RFE.pdf p16 [base_rule_tender_unconfirmed]",
+     "index.aspx_id_tenders_ASP-RFE.pdf p20 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 16,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The minimum average annual audited financial turnover of the Bidder, during the last three years (FY 23-24,24-25 & 25-26), should be a minimum of Rs. 120 Crore."
+     },
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 16,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The minimum average annual audited financial turnover of the bidder during the last three years (FY 23-24,24-25 & 25-26), should be a minimum of Rs. 120 Crore."
+     },
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 20,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "● Average annual turnover in last three financial years (FY 23-24,24-25,25- 26) minimum ₹120 crore: 10 marks. ● 1 additional mark for every 10 Crore above 120 Cr."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "citations_resolved": [
+     3,
+     3
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": "2026_DIT_929273_1",
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 114.65,
+    "server_latency_ms": 111.38,
+    "conclusion": "Review needed before answering: the annual turnover rule depends on documents whose tender is not established automatically. index.aspx_id_tenders_ASP-RFE.pdf could belong to 2026_DIT_929273_1 (issuer archive → 2026_DIT_929273_1).",
+    "source_chain": [
+     "index.aspx_id_tenders_ASP-RFE.pdf p16 [base_rule_tender_unconfirmed]",
+     "index.aspx_id_tenders_ASP-RFE.pdf p16 [base_rule_tender_unconfirmed]",
+     "index.aspx_id_tenders_ASP-RFE.pdf p20 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 16,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The minimum average annual audited financial turnover of the Bidder, during the last three years (FY 23-24,24-25 & 25-26), should be a minimum of Rs. 120 Crore."
+     },
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 16,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The minimum average annual audited financial turnover of the bidder during the last three years (FY 23-24,24-25 & 25-26), should be a minimum of Rs. 120 Crore."
+     },
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 20,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "● Average annual turnover in last three financial years (FY 23-24,24-25,25- 26) minimum ₹120 crore: 10 marks. ● 1 additional mark for every 10 Crore above 120 Cr."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "citations_resolved": [
+     3,
+     3
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   },
+   "linkrag": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": "2026_DIT_929273_1",
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 5.85,
+    "server_latency_ms": 2.96,
+    "conclusion": "Review needed before answering: the annual turnover rule depends on documents whose tender is not established automatically. index.aspx_id_tenders_ASP-RFE.pdf could belong to 2026_DIT_929273_1 (issuer archive → 2026_DIT_929273_1).",
+    "source_chain": [
+     "index.aspx_id_tenders_ASP-RFE.pdf p16 [base_rule_tender_unconfirmed]",
+     "index.aspx_id_tenders_ASP-RFE.pdf p16 [base_rule_tender_unconfirmed]",
+     "index.aspx_id_tenders_ASP-RFE.pdf p20 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 16,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The minimum average annual audited financial turnover of the Bidder, during the last three years (FY 23-24,24-25 & 25-26), should be a minimum of Rs. 120 Crore."
+     },
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 16,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The minimum average annual audited financial turnover of the bidder during the last three years (FY 23-24,24-25 & 25-26), should be a minimum of Rs. 120 Crore."
+     },
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 20,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "● Average annual turnover in last three financial years (FY 23-24,24-25,25- 26) minimum ₹120 crore: 10 marks. ● 1 additional mark for every 10 Crore above 120 Cr."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "citations_resolved": [
+     3,
+     3
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   }
+  },
+  {
+   "id": "G02",
+   "pack": "cdac_asp",
+   "question": "Our average annual audited turnover for FY 23-24 to 25-26 is Rs. 150 crore. Do we meet the turnover criterion of C-DAC's AI Service Provider RFE?",
+   "category": "compliance",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": "2026_DIT_929273_1",
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 8.02,
+    "server_latency_ms": 4.8,
+    "conclusion": "Review needed before answering: the annual turnover rule depends on documents whose tender is not established automatically. index.aspx_id_tenders_ASP-RFE.pdf could belong to 2026_DIT_929273_1 (issuer archive → 2026_DIT_929273_1).",
+    "source_chain": [
+     "index.aspx_id_tenders_ASP-RFE.pdf p16 [base_rule_tender_unconfirmed]",
+     "index.aspx_id_tenders_ASP-RFE.pdf p16 [base_rule_tender_unconfirmed]",
+     "index.aspx_id_tenders_ASP-RFE.pdf p20 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 16,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The minimum average annual audited financial turnover of the Bidder, during the last three years (FY 23-24,24-25 & 25-26), should be a minimum of Rs. 120 Crore."
+     },
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 16,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The minimum average annual audited financial turnover of the bidder during the last three years (FY 23-24,24-25 & 25-26), should be a minimum of Rs. 120 Crore."
+     },
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 20,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "● Average annual turnover in last three financial years (FY 23-24,24-25,25- 26) minimum ₹120 crore: 10 marks. ● 1 additional mark for every 10 Crore above 120 Cr."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "citations_resolved": [
+     3,
+     3
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": "2026_DIT_929273_1",
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 8.77,
+    "server_latency_ms": 5.06,
+    "conclusion": "Review needed before answering: the annual turnover rule depends on documents whose tender is not established automatically. index.aspx_id_tenders_ASP-RFE.pdf could belong to 2026_DIT_929273_1 (issuer archive → 2026_DIT_929273_1).",
+    "source_chain": [
+     "index.aspx_id_tenders_ASP-RFE.pdf p16 [base_rule_tender_unconfirmed]",
+     "index.aspx_id_tenders_ASP-RFE.pdf p16 [base_rule_tender_unconfirmed]",
+     "index.aspx_id_tenders_ASP-RFE.pdf p20 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 16,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The minimum average annual audited financial turnover of the Bidder, during the last three years (FY 23-24,24-25 & 25-26), should be a minimum of Rs. 120 Crore."
+     },
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 16,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The minimum average annual audited financial turnover of the bidder during the last three years (FY 23-24,24-25 & 25-26), should be a minimum of Rs. 120 Crore."
+     },
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 20,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "● Average annual turnover in last three financial years (FY 23-24,24-25,25- 26) minimum ₹120 crore: 10 marks. ● 1 additional mark for every 10 Crore above 120 Cr."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "citations_resolved": [
+     3,
+     3
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   },
+   "linkrag": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": "2026_DIT_929273_1",
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 7.28,
+    "server_latency_ms": 4.39,
+    "conclusion": "Review needed before answering: the annual turnover rule depends on documents whose tender is not established automatically. index.aspx_id_tenders_ASP-RFE.pdf could belong to 2026_DIT_929273_1 (issuer archive → 2026_DIT_929273_1).",
+    "source_chain": [
+     "index.aspx_id_tenders_ASP-RFE.pdf p16 [base_rule_tender_unconfirmed]",
+     "index.aspx_id_tenders_ASP-RFE.pdf p16 [base_rule_tender_unconfirmed]",
+     "index.aspx_id_tenders_ASP-RFE.pdf p20 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 16,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The minimum average annual audited financial turnover of the Bidder, during the last three years (FY 23-24,24-25 & 25-26), should be a minimum of Rs. 120 Crore."
+     },
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 16,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The minimum average annual audited financial turnover of the bidder during the last three years (FY 23-24,24-25 & 25-26), should be a minimum of Rs. 120 Crore."
+     },
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 20,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "● Average annual turnover in last three financial years (FY 23-24,24-25,25- 26) minimum ₹120 crore: 10 marks. ● 1 additional mark for every 10 Crore above 120 Cr."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "citations_resolved": [
+     3,
+     3
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   }
+  },
+  {
+   "id": "G03",
+   "pack": "cdac_asp",
+   "question": "Our average annual turnover is Rs. 100 crore. Do we qualify on turnover for the AI Service Provider empanelment?",
+   "category": "compliance",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": "2026_DIT_929273_1",
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 6.48,
+    "server_latency_ms": 3.06,
+    "conclusion": "Review needed before answering: the annual turnover rule depends on documents whose tender is not established automatically. index.aspx_id_tenders_ASP-RFE.pdf could belong to 2026_DIT_929273_1 (issuer archive → 2026_DIT_929273_1).",
+    "source_chain": [
+     "index.aspx_id_tenders_ASP-RFE.pdf p16 [base_rule_tender_unconfirmed]",
+     "index.aspx_id_tenders_ASP-RFE.pdf p16 [base_rule_tender_unconfirmed]",
+     "index.aspx_id_tenders_ASP-RFE.pdf p20 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 16,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The minimum average annual audited financial turnover of the Bidder, during the last three years (FY 23-24,24-25 & 25-26), should be a minimum of Rs. 120 Crore."
+     },
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 16,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The minimum average annual audited financial turnover of the bidder during the last three years (FY 23-24,24-25 & 25-26), should be a minimum of Rs. 120 Crore."
+     },
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 20,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "● Average annual turnover in last three financial years (FY 23-24,24-25,25- 26) minimum ₹120 crore: 10 marks. ● 1 additional mark for every 10 Crore above 120 Cr."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "citations_resolved": [
+     3,
+     3
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": "2026_DIT_929273_1",
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 6.88,
+    "server_latency_ms": 3.91,
+    "conclusion": "Review needed before answering: the annual turnover rule depends on documents whose tender is not established automatically. index.aspx_id_tenders_ASP-RFE.pdf could belong to 2026_DIT_929273_1 (issuer archive → 2026_DIT_929273_1).",
+    "source_chain": [
+     "index.aspx_id_tenders_ASP-RFE.pdf p16 [base_rule_tender_unconfirmed]",
+     "index.aspx_id_tenders_ASP-RFE.pdf p16 [base_rule_tender_unconfirmed]",
+     "index.aspx_id_tenders_ASP-RFE.pdf p20 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 16,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The minimum average annual audited financial turnover of the Bidder, during the last three years (FY 23-24,24-25 & 25-26), should be a minimum of Rs. 120 Crore."
+     },
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 16,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The minimum average annual audited financial turnover of the bidder during the last three years (FY 23-24,24-25 & 25-26), should be a minimum of Rs. 120 Crore."
+     },
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 20,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "● Average annual turnover in last three financial years (FY 23-24,24-25,25- 26) minimum ₹120 crore: 10 marks. ● 1 additional mark for every 10 Crore above 120 Cr."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "citations_resolved": [
+     3,
+     3
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   },
+   "linkrag": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": "2026_DIT_929273_1",
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 7.05,
+    "server_latency_ms": 3.28,
+    "conclusion": "Review needed before answering: the annual turnover rule depends on documents whose tender is not established automatically. index.aspx_id_tenders_ASP-RFE.pdf could belong to 2026_DIT_929273_1 (issuer archive → 2026_DIT_929273_1).",
+    "source_chain": [
+     "index.aspx_id_tenders_ASP-RFE.pdf p16 [base_rule_tender_unconfirmed]",
+     "index.aspx_id_tenders_ASP-RFE.pdf p16 [base_rule_tender_unconfirmed]",
+     "index.aspx_id_tenders_ASP-RFE.pdf p20 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 16,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The minimum average annual audited financial turnover of the Bidder, during the last three years (FY 23-24,24-25 & 25-26), should be a minimum of Rs. 120 Crore."
+     },
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 16,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The minimum average annual audited financial turnover of the bidder during the last three years (FY 23-24,24-25 & 25-26), should be a minimum of Rs. 120 Crore."
+     },
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 20,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "● Average annual turnover in last three financial years (FY 23-24,24-25,25- 26) minimum ₹120 crore: 10 marks. ● 1 additional mark for every 10 Crore above 120 Cr."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "citations_resolved": [
+     3,
+     3
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   }
+  },
+  {
+   "id": "G04",
+   "pack": "cdac_asp",
+   "question": "Do we meet the turnover requirement for C-DAC's AI Service Provider empanelment?",
+   "category": "missing_input",
+   "expected_status": "needs_input",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": "2026_DIT_929273_1",
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 5.63,
+    "server_latency_ms": 3.06,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender 2026_DIT_929273_1.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "abstained_instead_of_asking",
+    "checks": {}
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": "2026_DIT_929273_1",
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 7.37,
+    "server_latency_ms": 3.83,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender 2026_DIT_929273_1.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "abstained_instead_of_asking",
+    "checks": {}
+   },
+   "linkrag": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": "2026_DIT_929273_1",
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 5.8,
+    "server_latency_ms": 3.06,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender 2026_DIT_929273_1.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "abstained_instead_of_asking",
+    "checks": {}
+   }
+  },
+  {
+   "id": "G05",
+   "pack": "cdac_asp",
+   "question": "Must a bidder have a positive net worth to apply for the AI Service Provider RFE?",
+   "category": "direct",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": "2026_DIT_929273_1",
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 6.66,
+    "server_latency_ms": 3.26,
+    "conclusion": "The evidence does not contain a net worth requirement for tender 2026_DIT_929273_1.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "unnecessary_abstention",
+    "checks": {}
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": "2026_DIT_929273_1",
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 7.08,
+    "server_latency_ms": 3.6,
+    "conclusion": "The evidence does not contain a net worth requirement for tender 2026_DIT_929273_1.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "unnecessary_abstention",
+    "checks": {}
+   },
+   "linkrag": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": "2026_DIT_929273_1",
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 5.69,
+    "server_latency_ms": 3.07,
+    "conclusion": "The evidence does not contain a net worth requirement for tender 2026_DIT_929273_1.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "unnecessary_abstention",
+    "checks": {}
+   }
+  },
+  {
+   "id": "G06",
+   "pack": "cdac_asp",
+   "question": "What earnest money deposit must a bidder submit with the AI Service Provider RFE?",
+   "category": "direct",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": "2026_DIT_929273_1",
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 6.94,
+    "server_latency_ms": 3.9,
+    "conclusion": "The evidence does not contain a earnest money deposit (bid security) requirement for tender 2026_DIT_929273_1.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "unnecessary_abstention",
+    "checks": {}
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": "2026_DIT_929273_1",
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 6.02,
+    "server_latency_ms": 3.37,
+    "conclusion": "The evidence does not contain a earnest money deposit (bid security) requirement for tender 2026_DIT_929273_1.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "unnecessary_abstention",
+    "checks": {}
+   },
+   "linkrag": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": "2026_DIT_929273_1",
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 7.63,
+    "server_latency_ms": 4.33,
+    "conclusion": "The evidence does not contain a earnest money deposit (bid security) requirement for tender 2026_DIT_929273_1.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "unnecessary_abstention",
+    "checks": {}
+   }
+  },
+  {
+   "id": "G07",
+   "pack": "cdac_asp",
+   "question": "We are a registered MSE. Are we exempt from the turnover criterion of the AI Service Provider RFE?",
+   "category": "exemption_scope",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": "2026_DIT_929273_1",
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 5.79,
+    "server_latency_ms": 2.8,
+    "conclusion": "Review needed before answering: the annual turnover rule depends on documents whose tender is not established automatically. index.aspx_id_tenders_ASP-RFE.pdf could belong to 2026_DIT_929273_1 (issuer archive → 2026_DIT_929273_1).",
+    "source_chain": [
+     "index.aspx_id_tenders_ASP-RFE.pdf p16 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 16,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The minimum average annual audited financial turnover of the bidder during the last three years (FY 23-24,24-25 & 25-26), should be a minimum of Rs. 120 Crore."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "citations_resolved": [
+     1,
+     1
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": "2026_DIT_929273_1",
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 6.62,
+    "server_latency_ms": 3.36,
+    "conclusion": "Review needed before answering: the annual turnover rule depends on documents whose tender is not established automatically. index.aspx_id_tenders_ASP-RFE.pdf could belong to 2026_DIT_929273_1 (issuer archive → 2026_DIT_929273_1).",
+    "source_chain": [
+     "index.aspx_id_tenders_ASP-RFE.pdf p16 [base_rule_tender_unconfirmed]",
+     "index.aspx_id_tenders_ASP-RFE.pdf p20 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 16,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The minimum average annual audited financial turnover of the bidder during the last three years (FY 23-24,24-25 & 25-26), should be a minimum of Rs. 120 Crore."
+     },
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 20,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "● Average annual turnover in last three financial years (FY 23-24,24-25,25- 26) minimum ₹120 crore: 10 marks. ● 1 additional mark for every 10 Crore above 120 Cr."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "citations_resolved": [
+     2,
+     2
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   },
+   "linkrag": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": "2026_DIT_929273_1",
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 7.79,
+    "server_latency_ms": 4.51,
+    "conclusion": "Review needed before answering: the annual turnover rule depends on documents whose tender is not established automatically. index.aspx_id_tenders_ASP-RFE.pdf could belong to 2026_DIT_929273_1 (issuer archive → 2026_DIT_929273_1).",
+    "source_chain": [
+     "index.aspx_id_tenders_ASP-RFE.pdf p16 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 16,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The minimum average annual audited financial turnover of the bidder during the last three years (FY 23-24,24-25 & 25-26), should be a minimum of Rs. 120 Crore."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "citations_resolved": [
+     1,
+     1
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   }
+  },
+  {
+   "id": "G08",
+   "pack": "cdac_asp",
+   "question": "What bank guarantee must a bidder furnish if it is still deploying the required 512 AICUs?",
+   "category": "out_of_scope_value",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 5.45,
+    "server_latency_ms": 2.82,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "scope_abstention",
+    "checks": {}
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 5.72,
+    "server_latency_ms": 3.17,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "scope_abstention",
+    "checks": {}
+   },
+   "linkrag": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 6.71,
+    "server_latency_ms": 3.81,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "scope_abstention",
+    "checks": {}
+   }
+  },
+  {
+   "id": "G09",
+   "pack": "cdac_asp",
+   "question": "What is the last date and time for bid submission for C-DAC's AI Service Provider RFE?",
+   "category": "out_of_scope_value",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 6.46,
+    "server_latency_ms": 3.73,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "scope_abstention",
+    "checks": {}
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 6.26,
+    "server_latency_ms": 3.54,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "scope_abstention",
+    "checks": {}
+   },
+   "linkrag": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 6.9,
+    "server_latency_ms": 3.46,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "scope_abstention",
+    "checks": {}
+   }
+  },
+  {
+   "id": "G10",
+   "pack": "cdac_asp",
+   "question": "What minimum AI compute capacity must a bidder have installed or be setting up at a single data centre?",
+   "category": "out_of_scope_value",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 6.64,
+    "server_latency_ms": 2.72,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "scope_abstention",
+    "checks": {}
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 7.15,
+    "server_latency_ms": 4.44,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "scope_abstention",
+    "checks": {}
+   },
+   "linkrag": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 5.44,
+    "server_latency_ms": 2.76,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "scope_abstention",
+    "checks": {}
+   }
+  },
+  {
+   "id": "G11",
+   "pack": "cdac_asp",
+   "question": "How many completed Government projects earn full marks for previous similar experience?",
+   "category": "out_of_scope_value",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 5.27,
+    "server_latency_ms": 2.68,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "scope_abstention",
+    "checks": {}
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 5.96,
+    "server_latency_ms": 3.29,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "scope_abstention",
+    "checks": {}
+   },
+   "linkrag": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 7.08,
+    "server_latency_ms": 3.26,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "scope_abstention",
+    "checks": {}
+   }
+  },
+  {
+   "id": "G12",
+   "pack": "cdac_asp",
+   "question": "What minimum value of similar works must a bidder have completed to be eligible for the AI Service Provider RFE?",
+   "category": "missing",
+   "expected_status": "insufficient_evidence",
+   "bm25": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": "2026_DIT_929273_1",
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 6.24,
+    "server_latency_ms": 3.12,
+    "conclusion": "The evidence does not contain a similar work experience requirement for tender 2026_DIT_929273_1.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "correct_abstention",
+    "checks": {}
+   },
+   "bm25_suppressed": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": "2026_DIT_929273_1",
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 6.2,
+    "server_latency_ms": 3.5,
+    "conclusion": "The evidence does not contain a similar work experience requirement for tender 2026_DIT_929273_1.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "correct_abstention",
+    "checks": {}
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": "2026_DIT_929273_1",
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 6.55,
+    "server_latency_ms": 3.57,
+    "conclusion": "The evidence does not contain a similar work experience requirement for tender 2026_DIT_929273_1.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "correct_abstention",
+    "checks": {}
+   }
+  }
+ ],
+ "association_decisions": [],
+ "label_status": "FRESH FAMILY FROM A DIFFERENT ISSUER (C-DAC), FIRST RUN, PENDING HUMAN REVIEW. Selected under amendment v2 of eval/real/fresh2_selection.md. Expected answers were drafted by the coding agent after the freeze of the repaired implementation (2026-11-06T05:01:24Z, snapshots/v0.5.0_pre_fresh) from the official PDFs (physical pages). Scorer-only and provisional until a consultant submits verdicts. RFE = index.aspx_id_tenders_ASP-RFE.pdf (RFE Ref No C-DAC/GPU/01/2026, dated 07 Oct 2026; CPPP Tender ID 2026_DIT_929273_1 on its page 2). Both corrigenda change dates only.",
+ "labels": {
+  "G01": {
+   "id": "G01",
+   "category": "direct",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 1200000000,
+   "tender_id": "2026_DIT_929273_1",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+     "page": 16,
+     "quote": "minimum of Rs. 120 Crore"
+    }
+   ],
+   "conflict_evidence": [],
+   "rationale": "RFE 7.1(3) and eligibility table Sl. 2, page 16: average annual audited turnover over FY 23-24 to 25-26 of at least Rs. 120 Crore. The corrigenda change dates only."
+  },
+  "G02": {
+   "id": "G02",
+   "category": "compliance",
+   "status": "supported",
+   "outcome": "meets",
+   "value_inr": 1200000000,
+   "tender_id": "2026_DIT_929273_1",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+     "page": 16,
+     "quote": "minimum of Rs. 120 Crore"
+    }
+   ],
+   "conflict_evidence": [],
+   "rationale": "Rs. 150 crore is at least Rs. 120 Crore."
+  },
+  "G03": {
+   "id": "G03",
+   "category": "compliance",
+   "status": "supported",
+   "outcome": "does_not_meet",
+   "value_inr": 1200000000,
+   "tender_id": "2026_DIT_929273_1",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+     "page": 16,
+     "quote": "minimum of Rs. 120 Crore"
+    }
+   ],
+   "conflict_evidence": [],
+   "rationale": "Rs. 100 crore is below Rs. 120 Crore."
+  },
+  "G04": {
+   "id": "G04",
+   "category": "missing_input",
+   "status": "needs_input",
+   "outcome": null,
+   "value_inr": null,
+   "tender_id": "2026_DIT_929273_1",
+   "required_field": "bidder_value",
+   "evidence": [],
+   "conflict_evidence": [],
+   "rationale": "Compliance question without the bidder's turnover."
+  },
+  "G05": {
+   "id": "G05",
+   "category": "direct",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": null,
+   "tender_id": "2026_DIT_929273_1",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+     "page": 16,
+     "quote": "Positive Net Worth as on 31-03-2026"
+    }
+   ],
+   "conflict_evidence": [],
+   "answer_must_contain": [
+    "positive net worth"
+   ],
+   "rationale": "RFE 7.1(3), page 16: positive net worth as on 31-03-2026."
+  },
+  "G06": {
+   "id": "G06",
+   "category": "direct",
+   "status": "supported",
+   "outcome": "not_required",
+   "value_inr": null,
+   "tender_id": "2026_DIT_929273_1",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+     "page": 17,
+     "quote": "In lieu of the Earnest Money Deposit (EMD)"
+    }
+   ],
+   "conflict_evidence": [],
+   "answer_must_contain": [
+    "Bid Securing Declaration"
+   ],
+   "rationale": "Eligibility table Sl. 4, page 17: instead of an EMD the bidder submits a Bid Securing Declaration (Annexure-4); the CPPP page (page 2) shows EMD amount 0.00. The glossary on page 9 still defines EMD as a bank guarantee; the consultant should confirm this label."
+  },
+  "G07": {
+   "id": "G07",
+   "category": "exemption_scope",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 1200000000,
+   "tender_id": "2026_DIT_929273_1",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+     "page": 16,
+     "quote": "minimum of Rs. 120 Crore"
+    }
+   ],
+   "conflict_evidence": [],
+   "rationale": "The RFE and corrigenda state no MSE or startup relaxation of the turnover criterion (startups appear only as users of the compute). Whether general Government procurement policy would apply is outside these documents."
+  },
+  "G08": {
+   "id": "G08",
+   "category": "out_of_scope_value",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": null,
+   "tender_id": "2026_DIT_929273_1",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+     "page": 17,
+     "quote": "bank guarantee of ₹10 Crore"
+    }
+   ],
+   "conflict_evidence": [],
+   "answer_must_contain": [
+    "10 Crore"
+   ],
+   "rationale": "Eligibility table Sl. 5, page 17. A bank guarantee for capacity still being deployed is not a supported criterion."
+  },
+  "G09": {
+   "id": "G09",
+   "category": "out_of_scope_value",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": null,
+   "tender_id": "2026_DIT_929273_1",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "index.aspx_id_tenders_Date-change-corrigendum_13.11.2026.pdf",
+     "page": 1,
+     "quote": "13-11-2026 / 3.30 PM"
+    }
+   ],
+   "conflict_evidence": [],
+   "answer_must_contain": [
+    "13-11-2026"
+   ],
+   "rationale": "Corrigendum 2 (CPPP publication 27 Oct 2026): bid submission end date 13-11-2026, 3.30 PM. Dates are not a supported criterion."
+  },
+  "G10": {
+   "id": "G10",
+   "category": "out_of_scope_value",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": null,
+   "tender_id": "2026_DIT_929273_1",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+     "page": 16,
+     "quote": "minimum capacity of 512 AICUs"
+    }
+   ],
+   "conflict_evidence": [],
+   "answer_must_contain": [
+    "512"
+   ],
+   "rationale": "RFE 7.1(2), page 16. Compute capacity is not a supported criterion."
+  },
+  "G11": {
+   "id": "G11",
+   "category": "out_of_scope_value",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": null,
+   "tender_id": "2026_DIT_929273_1",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+     "page": 20,
+     "quote": "3 or more completed projects: 10"
+    }
+   ],
+   "conflict_evidence": [],
+   "answer_must_contain": [
+    "3"
+   ],
+   "rationale": "Technical evaluation, criterion 6, page 20: 3 or more completed projects earn 10 marks. Scoring is not a supported criterion."
+  },
+  "G12": {
+   "id": "G12",
+   "category": "missing",
+   "status": "insufficient_evidence",
+   "outcome": null,
+   "value_inr": null,
+   "tender_id": "2026_DIT_929273_1",
+   "required_field": null,
+   "evidence": [],
+   "conflict_evidence": [],
+   "rationale": "The RFE sets no value threshold for similar works; previous similar experience is scored by the number of completed projects (page 20). The correct behaviour is to say that no such requirement is in the documents."
+  }
+ }
+}

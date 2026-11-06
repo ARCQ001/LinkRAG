@@ -1,0 +1,14 @@
+{
+ "suite": "fresh_negd_786826",
+ "packs": {"negd_786826": ["external/negd_786826/A_rfe/RFE_consulting_agencies_21.12.2023-1.pdf",
+                           "external/negd_786826/B_corr1_bid_date/Corr-1_Notification-reg-bid-submission-date-1.pdf",
+                           "external/negd_786826/C_corr2_15jan2024/Corrigendum-dated-15-Jan-2024_2-1.pdf",
+                           "external/negd_786826/D_corr3_25jan2024/Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+                           "external/negd_786826/E_corr4_29jan2024/Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+                           "external/negd_786826/F_corr5_13feb2024/Corringendum-5_RFE_13-Feb-2024-1.pdf",
+                           "external/negd_786826/G_letter_revised_rates/NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+                           "external/negd_786826/H_office_order_cpi_2026/Office-Order_Revision-of-Rates-CPI_2026-1.pdf",
+                           "external/negd_786826/I_office_order_rates/Office-Order_Revision-of-Rates.pdf"]},
+ "questions": "eval/real/fresh_negd_786826/questions.json",
+ "labels": "eval/real/fresh_negd_786826/labels.json"
+}

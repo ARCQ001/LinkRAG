@@ -1,0 +1,32 @@
+# tests/test_repair_round.py run against the frozen snapshots/v0.3.0_pre_blind backend (2026-11-06)
+# Copy of the snapshot backend/scripts/web + snapshot tests/helpers.py + the new test file, fresh temp DB.
+# Expected: every test of a reproduced failure FAILS here; the two 'own figure' controls of the parse pairs PASS.
+PASSED tests/test_repair_round.py::test_question_parse_minimal_pairs[Our turnover is \u20b925 crore. Do we meet the turnover requirement?-compliance-250000000]
+PASSED tests/test_repair_round.py::test_question_parse_minimal_pairs[Our turnover is \u20b925 crore. Do we qualify on turnover?-compliance-250000000]
+FAILED tests/test_repair_round.py::test_wrapped_cells_rebuild_one_row_with_row_column_and_page_provenance
+FAILED tests/test_repair_round.py::test_scoring_bands_in_a_rebuilt_row_are_not_requirements
+FAILED tests/test_repair_round.py::test_numbered_all_caps_heading_starts_a_new_clause
+FAILED tests/test_repair_round.py::test_response_table_without_tender_id_is_attributed_by_its_quoted_rfe_text
+FAILED tests/test_repair_round.py::test_restated_rfe_text_never_becomes_a_rule
+FAILED tests/test_repair_round.py::test_ok_accepts_the_single_proposition_the_bidder_stated
+FAILED tests/test_repair_round.py::test_as_per_sl_no_resolves_to_the_referenced_row
+FAILED tests/test_repair_round.py::test_bidder_proposal_answered_as_per_rfe_keeps_the_requirement_and_is_cited
+FAILED tests/test_repair_round.py::test_question_parse_minimal_pairs[Bidders requested \u20b925 crore. What turnover requirement applies?-requirement-None]
+FAILED tests/test_repair_round.py::test_question_parse_minimal_pairs[Our turnover is \u20b925 crore. What turnover threshold applies?-requirement-250000000]
+FAILED tests/test_repair_round.py::test_question_parse_minimal_pairs[question4-requirement-None]
+FAILED tests/test_repair_round.py::test_question_parse_minimal_pairs[We asked NeGD to lower the threshold to \u20b925 crore, and our turnover is \u20b930 crore. Do we qualify?-compliance-300000000]
+FAILED tests/test_repair_round.py::test_question_parse_minimal_pairs[We are an MSE registered under MSME. Do we have to pay the EMD?-compliance-None]
+FAILED tests/test_repair_round.py::test_minimal_pairs_own_figure_versus_requested_figure_and_threshold_versus_qualify[Our turnover is \u20b925 crore. Do we meet the turnover requirement?-compliance-250000000-does_not_meet]
+FAILED tests/test_repair_round.py::test_minimal_pairs_own_figure_versus_requested_figure_and_threshold_versus_qualify[Bidders requested \u20b925 crore. What turnover requirement applies?-requirement-None-requirement]
+FAILED tests/test_repair_round.py::test_minimal_pairs_own_figure_versus_requested_figure_and_threshold_versus_qualify[Our turnover is \u20b925 crore. What turnover threshold applies?-requirement-250000000-requirement]
+FAILED tests/test_repair_round.py::test_minimal_pairs_own_figure_versus_requested_figure_and_threshold_versus_qualify[Our turnover is \u20b925 crore. Do we qualify on turnover?-compliance-250000000-does_not_meet]
+FAILED tests/test_repair_round.py::test_minimal_pair_bidder_proposal_versus_issuer_response[As per RFE-400000000]
+FAILED tests/test_repair_round.py::test_minimal_pair_bidder_proposal_versus_issuer_response[ok-250000000]
+FAILED tests/test_repair_round.py::test_minimal_pair_bidder_proposal_versus_issuer_response[Revised: the bidder must have an Average Annual Turnover of at least \u20b930 crore.-300000000]
+FAILED tests/test_repair_round.py::test_ruling_that_cannot_be_established_shows_the_row_and_abstains[query0-ok]
+FAILED tests/test_repair_round.py::test_ruling_that_cannot_be_established_shows_the_row_and_abstains[Please clarify how the average annual turnover will be calculated.-Ok]
+FAILED tests/test_repair_round.py::test_ruling_that_cannot_be_established_shows_the_row_and_abstains[query2-As per Sl. No. 9]
+FAILED tests/test_repair_round.py::test_one_table_keeping_and_changing_the_requirement_is_a_conflict
+FAILED tests/test_repair_round.py::test_document_acceptance_question_gets_no_verdict_but_requirement_question_does
+FAILED tests/test_repair_round.py::test_schema_v2_database_gains_the_provenance_column
+26 failed, 2 passed, 1 warning in 17.29s

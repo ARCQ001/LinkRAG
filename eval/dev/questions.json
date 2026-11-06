@@ -1,0 +1,62 @@
+[
+ {
+  "id": "D01",
+  "pack": "dev_w204",
+  "question": "What is the minimum annual turnover for Lot 1 in W-204?",
+  "form": {}
+ },
+ {
+  "id": "D02",
+  "pack": "dev_w204",
+  "question": "We are an MSE bidding for Lot 2 with turnover of Rs 80 lakh. Do we meet the turnover criterion on 20 April 2026?",
+  "form": {}
+ },
+ {
+  "id": "D03",
+  "pack": "dev_w204",
+  "question": "We are an MSE bidding for Lot 2 with turnover of Rs 80 lakh. Do we meet the turnover criterion on 10 April 2026?",
+  "form": {}
+ },
+ {
+  "id": "D04",
+  "pack": "dev_w204",
+  "question": "We are an MSE bidding for Lot 1 with turnover of Rs 80 lakh. Do we meet the turnover criterion on 20 April 2026?",
+  "form": {}
+ },
+ {
+  "id": "D05",
+  "pack": "dev_w204",
+  "question": "Our firm has Rs 80 lakh turnover and bids for Lot 2. Do we meet the turnover requirement on 20 April 2026?",
+  "form": {}
+ },
+ {
+  "id": "D06",
+  "pack": "dev_w204",
+  "question": "What net worth is required under W-204?",
+  "form": {}
+ },
+ {
+  "id": "D07",
+  "pack": "dev_rfp88",
+  "question": "Does a women-owned enterprise with turnover of INR 1 crore meet the turnover requirement for Lot D on 5 September 2026?",
+  "form": {}
+ },
+ {
+  "id": "D08",
+  "pack": "dev_rfp88",
+  "question": "Is INR 60 lakh turnover enough for a startup bidding for Lot C on 2 September 2026?",
+  "form": {}
+ },
+ {
+  "id": "D09",
+  "pack": "dev_rfp88",
+  "question": "What bid security is payable for Lot C?",
+  "form": {}
+ },
+ {
+  "id": "D10",
+  "pack": "dev_rfp88",
+  "question": "What turnover is required for a startup bidding for Lot C on 25 August 2026?",
+  "form": {}
+ }
+]

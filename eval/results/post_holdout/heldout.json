@@ -1,0 +1,1620 @@
+{
+ "suite": "heldout",
+ "systems": [
+  "bm25",
+  "linkrag"
+ ],
+ "run_at": "2026-11-05T13:43:36+00:00",
+ "environment": {
+  "python": "3.12.6",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "sqlite": "3.45.3",
+  "client": "in-process TestClient, fresh temporary database",
+  "mode": "deterministic (offline, no provider key)",
+  "seed": 20261105,
+  "context_budget": 10,
+  "cache": "warm process; each pack ingested once before questions",
+  "distractors": "one 6-page same-tender general-conditions PDF per pack (query terms, no rules)"
+ },
+ "ingest_seconds": 1.38,
+ "packs": [
+  "heldout_kl07",
+  "heldout_nit341",
+  "heldout_pb55"
+ ],
+ "summary": {
+  "bm25": {
+   "evidence_complete_top10_multi_doc": [
+    1,
+    11
+   ],
+   "decision_correct_answerable": [
+    8,
+    22
+   ],
+   "decision_correct_all": [
+    10,
+    30
+   ],
+   "unsupported_definitive_on_missing_or_conflict": [
+    0,
+    8
+   ],
+   "correct_abstentions_missing": [
+    2,
+    4
+   ],
+   "conflicts_flagged": [
+    0,
+    4
+   ],
+   "auto_citation_precision": [
+    9,
+    9
+   ],
+   "citations_resolved": [
+    9,
+    9
+   ],
+   "latency_ms_p50": 10.93,
+   "latency_ms_p95": 19.1,
+   "by_category": {
+    "amendment": [
+     1,
+     8
+    ],
+    "conflict": [
+     0,
+     4
+    ],
+    "definition": [
+     0,
+     4
+    ],
+    "direct": [
+     6,
+     6
+    ],
+    "missing": [
+     2,
+     4
+    ],
+    "time_scope": [
+     1,
+     4
+    ]
+   }
+  },
+  "linkrag": {
+   "evidence_complete_top10_multi_doc": [
+    11,
+    11
+   ],
+   "decision_correct_answerable": [
+    22,
+    22
+   ],
+   "decision_correct_all": [
+    30,
+    30
+   ],
+   "unsupported_definitive_on_missing_or_conflict": [
+    0,
+    8
+   ],
+   "correct_abstentions_missing": [
+    4,
+    4
+   ],
+   "conflicts_flagged": [
+    4,
+    4
+   ],
+   "auto_citation_precision": [
+    41,
+    49
+   ],
+   "citations_resolved": [
+    66,
+    66
+   ],
+   "latency_ms_p50": 10.55,
+   "latency_ms_p95": 13.57,
+   "by_category": {
+    "amendment": [
+     8,
+     8
+    ],
+    "conflict": [
+     4,
+     4
+    ],
+    "definition": [
+     4,
+     4
+    ],
+    "direct": [
+     6,
+     6
+    ],
+    "missing": [
+     4,
+     4
+    ],
+    "time_scope": [
+     4,
+     4
+    ]
+   }
+  }
+ },
+ "rows": [
+  {
+   "id": "H01",
+   "pack": "heldout_nit341",
+   "question": "What average annual turnover must a bidder show for Lot 3 of NIT/2026/341?",
+   "category": "direct",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 16.58,
+    "server_latency_ms": 9.87,
+    "conclusion": "Under tender NIT/2026/341, clause 5.1 (no applicable amendment), the annual turnover requirement for the bidder bidding for Lot 3 (no as-of date needed for this outcome) is ₹1.5 crore.",
+    "source_chain": [
+     "nit_341_main.pdf p2 [base_rule]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 9.41,
+    "server_latency_ms": 2.76,
+    "conclusion": "Under tender NIT/2026/341, clause 5.1 (no applicable amendment), the annual turnover requirement for the bidder bidding for Lot 3 (no as-of date needed for this outcome) is ₹1.5 crore.",
+    "source_chain": [
+     "nit_341_main.pdf p2 [base_rule]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "H02",
+   "pack": "heldout_nit341",
+   "question": "What value of similar works must the bidder have completed?",
+   "category": "direct",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 9.06,
+    "server_latency_ms": 2.39,
+    "conclusion": "Under tender NIT/2026/341, clause 5.2 (no applicable amendment), the similar work experience requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is ₹75 lakh.",
+    "source_chain": [
+     "nit_341_main.pdf p2 [base_rule]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 9.18,
+    "server_latency_ms": 2.37,
+    "conclusion": "Under tender NIT/2026/341, clause 5.2 (no applicable amendment), the similar work experience requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is ₹75 lakh.",
+    "source_chain": [
+     "nit_341_main.pdf p2 [base_rule]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "H03",
+   "pack": "heldout_nit341",
+   "question": "How much earnest money is payable per lot?",
+   "category": "direct",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 12.02,
+    "server_latency_ms": 2.32,
+    "conclusion": "Under tender NIT/2026/341, clause 6.1 (no applicable amendment), the earnest money deposit (bid security) requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is ₹1.2 lakh.",
+    "source_chain": [
+     "nit_341_main.pdf p3 [base_rule]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 8.16,
+    "server_latency_ms": 2.55,
+    "conclusion": "Under tender NIT/2026/341, clause 6.1 (no applicable amendment), the earnest money deposit (bid security) requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is ₹1.2 lakh.",
+    "source_chain": [
+     "nit_341_main.pdf p3 [base_rule]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "H04",
+   "pack": "heldout_nit341",
+   "question": "We are an Eligible Startup bidding for Lot 2 with turnover of Rs 55 lakh. Do we meet the turnover requirement on 25 August 2026?",
+   "category": "amendment",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": true,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 8.93,
+    "server_latency_ms": 2.77,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender NIT/2026/341.",
+    "source_chain": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": true,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     4,
+     4
+    ],
+    "status": "supported",
+    "latency_ms": 10.87,
+    "server_latency_ms": 3.45,
+    "conclusion": "Yes, for the annual turnover criterion only. Under tender NIT/2026/341, clause 5.1 as modified by Amendment No. 1, the requirement for a bidder in the category 'Eligible Startup' bidding for Lot 2 on 25 August 2026 is Rs. 40 lakh. The stated Rs 55 lakh meets it.",
+    "source_chain": [
+     "nit_341_main.pdf p2 [base_rule]",
+     "nit_341_corrigendum_1.pdf p1 [amendment]",
+     "nit_341_annexure_II.pdf p1 [definition]",
+     "nit_341_annexure_II.pdf p1 [definition_evidence]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     4,
+     4
+    ]
+   }
+  },
+  {
+   "id": "H05",
+   "pack": "heldout_nit341",
+   "question": "What turnover is required for an Eligible Startup bidding for Lot 2 on 1 September 2026?",
+   "category": "amendment",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": true,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 9.8,
+    "server_latency_ms": 2.99,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender NIT/2026/341.",
+    "source_chain": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": true,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     2,
+     4
+    ],
+    "status": "supported",
+    "latency_ms": 11.55,
+    "server_latency_ms": 3.61,
+    "conclusion": "Under tender NIT/2026/341, clause 5.1 as modified by Amendment No. 1, the annual turnover requirement for a bidder in the category 'Eligible Startup' bidding for Lot 2 on 1 September 2026 is Rs. 40 lakh.",
+    "source_chain": [
+     "nit_341_main.pdf p2 [base_rule]",
+     "nit_341_corrigendum_1.pdf p1 [amendment]",
+     "nit_341_annexure_II.pdf p1 [definition]",
+     "nit_341_annexure_II.pdf p1 [definition_evidence]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     4,
+     4
+    ]
+   }
+  },
+  {
+   "id": "H06",
+   "pack": "heldout_nit341",
+   "question": "Our Eligible Startup bids for Lot 2 with turnover of Rs 55 lakh. Do we meet the turnover requirement on 15 August 2026?",
+   "category": "time_scope",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 11.9,
+    "server_latency_ms": 5.19,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender NIT/2026/341.",
+    "source_chain": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 8.56,
+    "server_latency_ms": 2.57,
+    "conclusion": "No, for the annual turnover criterion only. Under tender NIT/2026/341, clause 5.1 (no applicable amendment), the requirement for a bidder in the category 'Eligible Startup' bidding for Lot 2 on 15 August 2026 is ₹1.5 crore. The stated Rs 55 lakh does not meet it.",
+    "source_chain": [
+     "nit_341_main.pdf p2 [base_rule]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "H07",
+   "pack": "heldout_nit341",
+   "question": "Our Eligible Startup bids for Lot 1 with turnover of Rs 55 lakh. Do we meet the turnover requirement on 25 August 2026?",
+   "category": "time_scope",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 10.03,
+    "server_latency_ms": 2.99,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender NIT/2026/341.",
+    "source_chain": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 10.41,
+    "server_latency_ms": 2.73,
+    "conclusion": "No, for the annual turnover criterion only. Under tender NIT/2026/341, clause 5.1 (no applicable amendment), the requirement for a bidder in the category 'Eligible Startup' bidding for Lot 1 on 25 August 2026 is ₹1.5 crore. The stated Rs 55 lakh does not meet it.",
+    "source_chain": [
+     "nit_341_main.pdf p2 [base_rule]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "H08",
+   "pack": "heldout_nit341",
+   "question": "Which turnover applies on 22 August 2026 to an Eligible Startup bidding for Lot 2, and how is that category defined?",
+   "category": "definition",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": true,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 10.81,
+    "server_latency_ms": 3.52,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender NIT/2026/341.",
+    "source_chain": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": true,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     4,
+     4
+    ],
+    "status": "supported",
+    "latency_ms": 12.77,
+    "server_latency_ms": 4.35,
+    "conclusion": "Under tender NIT/2026/341, clause 5.1 as modified by Amendment No. 1, the annual turnover requirement for a bidder in the category 'Eligible Startup' bidding for Lot 2 on 22 August 2026 is Rs. 40 lakh.",
+    "source_chain": [
+     "nit_341_main.pdf p2 [base_rule]",
+     "nit_341_corrigendum_1.pdf p1 [amendment]",
+     "nit_341_annexure_II.pdf p1 [definition]",
+     "nit_341_annexure_II.pdf p1 [definition_evidence]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     4,
+     4
+    ]
+   }
+  },
+  {
+   "id": "H09",
+   "pack": "heldout_nit341",
+   "question": "Our firm has turnover of Rs 55 lakh and is bidding for Lot 2. Do we meet the turnover requirement on 25 August 2026?",
+   "category": "missing",
+   "expected_status": "needs_input",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 15.02,
+    "server_latency_ms": 3.3,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender NIT/2026/341.",
+    "source_chain": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "status": "needs_input",
+    "latency_ms": 15.41,
+    "server_latency_ms": 4.92,
+    "conclusion": "More information is needed because it changes the outcome: Is the bidder a Eligible Startup?",
+    "source_chain": [
+     "nit_341_main.pdf p2 [base_rule]",
+     "nit_341_corrigendum_1.pdf p1 [amendment]"
+    ],
+    "required_input": [
+     "bidder_category"
+    ],
+    "citations_resolved": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "H10",
+   "pack": "heldout_nit341",
+   "question": "What is the minimum annual turnover for Lot 4 of NIT/2026/341?",
+   "category": "missing",
+   "expected_status": "insufficient_evidence",
+   "bm25": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 11.63,
+    "server_latency_ms": 4.3,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender NIT/2026/341.",
+    "source_chain": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 12.07,
+    "server_latency_ms": 2.28,
+    "conclusion": "Insufficient evidence: no requirement in the evidence covers Lot 4.",
+    "source_chain": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "H11",
+   "pack": "heldout_kl07",
+   "question": "What net worth must the bidder have under KL-2026-07?",
+   "category": "direct",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 16.28,
+    "server_latency_ms": 8.54,
+    "conclusion": "Under tender KL-2026-07, clause 6.4 (no applicable amendment), the net worth requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is ₹1 crore.",
+    "source_chain": [
+     "kl07_tender.pdf p2 [base_rule]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 8.62,
+    "server_latency_ms": 2.35,
+    "conclusion": "Under tender KL-2026-07, clause 6.4 (no applicable amendment), the net worth requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is ₹1 crore.",
+    "source_chain": [
+     "kl07_tender.pdf p2 [base_rule]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "H12",
+   "pack": "heldout_kl07",
+   "question": "What bid security is payable for Lot B?",
+   "category": "direct",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 7.99,
+    "server_latency_ms": 2.49,
+    "conclusion": "Under tender KL-2026-07, clause 6.6 (no applicable amendment), the earnest money deposit (bid security) requirement for the bidder bidding for Lot B (no as-of date needed for this outcome) is ₹50,000.",
+    "source_chain": [
+     "kl07_tender.pdf p2 [base_rule]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 8.17,
+    "server_latency_ms": 2.64,
+    "conclusion": "Under tender KL-2026-07, clause 6.6 (no applicable amendment), the earnest money deposit (bid security) requirement for the bidder bidding for Lot B (no as-of date needed for this outcome) is ₹50,000.",
+    "source_chain": [
+     "kl07_tender.pdf p2 [base_rule]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "H13",
+   "pack": "heldout_kl07",
+   "question": "What is the minimum average annual turnover for Lot A on 5 August 2026?",
+   "category": "amendment",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": true,
+    "multi_document": true,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     2,
+     2
+    ],
+    "status": "supported",
+    "latency_ms": 9.01,
+    "server_latency_ms": 2.86,
+    "conclusion": "Under tender KL-2026-07, clause 6.3 as modified by Amendment No. 1, the annual turnover requirement for the bidder bidding for Lot A on 5 August 2026 is ₹2.5 crore.",
+    "source_chain": [
+     "kl07_tender.pdf p2 [base_rule]",
+     "kl07_addendum_1.pdf p1 [amendment]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     2,
+     2
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": true,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     2,
+     2
+    ],
+    "status": "supported",
+    "latency_ms": 8.54,
+    "server_latency_ms": 2.65,
+    "conclusion": "Under tender KL-2026-07, clause 6.3 as modified by Amendment No. 1, the annual turnover requirement for the bidder bidding for Lot A on 5 August 2026 is ₹2.5 crore.",
+    "source_chain": [
+     "kl07_tender.pdf p2 [base_rule]",
+     "kl07_addendum_1.pdf p1 [amendment]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "H14",
+   "pack": "heldout_kl07",
+   "question": "What is the minimum average annual turnover for Lot A on 20 July 2026?",
+   "category": "time_scope",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 8.62,
+    "server_latency_ms": 2.85,
+    "conclusion": "Under tender KL-2026-07, clause 6.3 (no applicable amendment), the annual turnover requirement for the bidder bidding for Lot A on 20 July 2026 is ₹3 crore.",
+    "source_chain": [
+     "kl07_tender.pdf p2 [base_rule]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 7.8,
+    "server_latency_ms": 2.58,
+    "conclusion": "Under tender KL-2026-07, clause 6.3 (no applicable amendment), the annual turnover requirement for the bidder bidding for Lot A on 20 July 2026 is ₹3 crore.",
+    "source_chain": [
+     "kl07_tender.pdf p2 [base_rule]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "H15",
+   "pack": "heldout_kl07",
+   "question": "We are a WOE bidding for Lot C with turnover of ₹90 lakh. Do we meet the turnover criterion on 12 August 2026?",
+   "category": "amendment",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": true,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 7.58,
+    "server_latency_ms": 2.58,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender KL-2026-07.",
+    "source_chain": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": true,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     2,
+     4
+    ],
+    "status": "supported",
+    "latency_ms": 11.71,
+    "server_latency_ms": 4.26,
+    "conclusion": "Yes, for the annual turnover criterion only. Under tender KL-2026-07, clause 6.3 as modified by Amendment No. 2, the requirement for a bidder in the category 'Women-Owned Enterprise' bidding for Lot C on 12 August 2026 is ₹75 lakh. The stated ₹90 lakh meets it.",
+    "source_chain": [
+     "kl07_tender.pdf p2 [base_rule]",
+     "kl07_addendum_2.pdf p1 [amendment]",
+     "kl07_annexure_B.pdf p1 [definition]",
+     "kl07_annexure_B.pdf p1 [definition_evidence]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     4,
+     4
+    ]
+   }
+  },
+  {
+   "id": "H16",
+   "pack": "heldout_kl07",
+   "question": "Does a women-owned enterprise with ₹80 lakh turnover meet the turnover requirement for Lot C on 15 August 2026?",
+   "category": "definition",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": true,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 11.17,
+    "server_latency_ms": 4.05,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender KL-2026-07.",
+    "source_chain": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": true,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     4,
+     4
+    ],
+    "status": "supported",
+    "latency_ms": 12.89,
+    "server_latency_ms": 5.16,
+    "conclusion": "Yes, for the annual turnover criterion only. Under tender KL-2026-07, clause 6.3 as modified by Amendment No. 2, the requirement for a bidder in the category 'Women-Owned Enterprise' bidding for Lot C on 15 August 2026 is ₹75 lakh. The stated ₹80 lakh meets it.",
+    "source_chain": [
+     "kl07_tender.pdf p2 [base_rule]",
+     "kl07_addendum_2.pdf p1 [amendment]",
+     "kl07_annexure_B.pdf p1 [definition]",
+     "kl07_annexure_B.pdf p1 [definition_evidence]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     4,
+     4
+    ]
+   }
+  },
+  {
+   "id": "H17",
+   "pack": "heldout_kl07",
+   "question": "We are a WOE bidding for Lot B with turnover of ₹90 lakh. Do we meet the turnover criterion on 12 August 2026?",
+   "category": "amendment",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": true,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 11.56,
+    "server_latency_ms": 4.42,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender KL-2026-07.",
+    "source_chain": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": true,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     2,
+     2
+    ],
+    "status": "supported",
+    "latency_ms": 10.17,
+    "server_latency_ms": 3.65,
+    "conclusion": "No, for the annual turnover criterion only. Under tender KL-2026-07, clause 6.3 as modified by Amendment No. 1, the requirement for a bidder in the category 'Women-Owned Enterprise' bidding for Lot B on 12 August 2026 is ₹2.5 crore. The stated ₹90 lakh does not meet it.",
+    "source_chain": [
+     "kl07_tender.pdf p2 [base_rule]",
+     "kl07_addendum_1.pdf p1 [amendment]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "H18",
+   "pack": "heldout_kl07",
+   "question": "We are a WOE bidding for Lot C with turnover of ₹90 lakh. Do we meet the turnover criterion?",
+   "category": "missing",
+   "expected_status": "needs_input",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 12.79,
+    "server_latency_ms": 4.52,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender KL-2026-07.",
+    "source_chain": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "status": "needs_input",
+    "latency_ms": 11.52,
+    "server_latency_ms": 3.67,
+    "conclusion": "More information is needed because it changes the outcome: On which date should the requirement be assessed?",
+    "source_chain": [
+     "kl07_tender.pdf p2 [base_rule]",
+     "kl07_addendum_1.pdf p1 [amendment]",
+     "kl07_addendum_2.pdf p1 [amendment]"
+    ],
+    "required_input": [
+     "as_of"
+    ],
+    "citations_resolved": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "H19",
+   "pack": "heldout_kl07",
+   "question": "What turnover must a WOE bidding for Lot C meet on 20 August 2026?",
+   "category": "definition",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": true,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 10.39,
+    "server_latency_ms": 2.97,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender KL-2026-07.",
+    "source_chain": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": true,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     2,
+     4
+    ],
+    "status": "supported",
+    "latency_ms": 11.01,
+    "server_latency_ms": 4.25,
+    "conclusion": "Under tender KL-2026-07, clause 6.3 as modified by Amendment No. 2, the annual turnover requirement for a bidder in the category 'Women-Owned Enterprise' bidding for Lot C on 20 August 2026 is ₹75 lakh.",
+    "source_chain": [
+     "kl07_tender.pdf p2 [base_rule]",
+     "kl07_addendum_2.pdf p1 [amendment]",
+     "kl07_annexure_B.pdf p1 [definition]",
+     "kl07_annexure_B.pdf p1 [definition_evidence]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     4,
+     4
+    ]
+   }
+  },
+  {
+   "id": "H20",
+   "pack": "heldout_kl07",
+   "question": "What turnover is required for Lot C on 12 August 2026 for a bidder that is not a women-owned enterprise?",
+   "category": "amendment",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": true,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 11.05,
+    "server_latency_ms": 2.92,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender KL-2026-07.",
+    "source_chain": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": true,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     2,
+     2
+    ],
+    "status": "supported",
+    "latency_ms": 12.01,
+    "server_latency_ms": 4.23,
+    "conclusion": "Under tender KL-2026-07, clause 6.3 as modified by Amendment No. 1, the annual turnover requirement for a bidder outside the relaxed categories bidding for Lot C on 12 August 2026 is ₹2.5 crore.",
+    "source_chain": [
+     "kl07_tender.pdf p2 [base_rule]",
+     "kl07_addendum_1.pdf p1 [amendment]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "H21",
+   "pack": "heldout_pb55",
+   "question": "What net worth is required under PB-55?",
+   "category": "direct",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 21.17,
+    "server_latency_ms": 11.57,
+    "conclusion": "Under tender PB-55, clause 2.1 (no applicable amendment), the net worth requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is ₹1 crore.",
+    "source_chain": [
+     "pb55_tender.pdf p2 [base_rule]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 12.45,
+    "server_latency_ms": 3.2,
+    "conclusion": "Under tender PB-55, clause 2.1 (no applicable amendment), the net worth requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is ₹1 crore.",
+    "source_chain": [
+     "pb55_tender.pdf p2 [base_rule]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "H22",
+   "pack": "heldout_pb55",
+   "question": "What turnover is required for Lot 2 on 1 October 2026 for a bidder that is not an MSE?",
+   "category": "amendment",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 14.15,
+    "server_latency_ms": 5.09,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender PB-55.",
+    "source_chain": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 10.69,
+    "server_latency_ms": 3.96,
+    "conclusion": "Under tender PB-55, clause 2.2 (no applicable amendment), the annual turnover requirement for a bidder outside the relaxed categories bidding for Lot 2 on 1 October 2026 is ₹4 crore.",
+    "source_chain": [
+     "pb55_tender.pdf p2 [base_rule]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "H23",
+   "pack": "heldout_pb55",
+   "question": "We are an MSE bidding for Lot 2 with turnover of ₹1.8 crore. Do we meet the turnover requirement on 25 September 2026?",
+   "category": "conflict",
+   "expected_status": "conflicting_evidence",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 32.54,
+    "server_latency_ms": 2.5,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender PB-55.",
+    "source_chain": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "status": "conflicting_evidence",
+    "latency_ms": 9.3,
+    "server_latency_ms": 2.96,
+    "conclusion": "Unresolved conflict for the annual turnover requirement: Amendment No. 1 (Revision B) says ₹2 crore; Amendment No. 1 (Revision A) says ₹1.2 crore. The documents do not establish which one prevails (no supersession clause and no later-numbered, later-dated revision). Review both excerpts.",
+    "source_chain": [
+     "pb55_tender.pdf p2 [base_rule]",
+     "pb55_corrigendum_1_revision_B.pdf p1 [conflict]",
+     "pb55_corrigendum_1_revision_A.pdf p1 [conflict]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "H24",
+   "pack": "heldout_pb55",
+   "question": "What turnover is required for an MSE bidding for Lot 2 on 30 September 2026?",
+   "category": "conflict",
+   "expected_status": "conflicting_evidence",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 8.05,
+    "server_latency_ms": 2.49,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender PB-55.",
+    "source_chain": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "status": "conflicting_evidence",
+    "latency_ms": 9.12,
+    "server_latency_ms": 2.63,
+    "conclusion": "Unresolved conflict for the annual turnover requirement: Amendment No. 1 (Revision B) says ₹2 crore; Amendment No. 1 (Revision A) says ₹1.2 crore. The documents do not establish which one prevails (no supersession clause and no later-numbered, later-dated revision). Review both excerpts.",
+    "source_chain": [
+     "pb55_tender.pdf p2 [base_rule]",
+     "pb55_corrigendum_1_revision_B.pdf p1 [conflict]",
+     "pb55_corrigendum_1_revision_A.pdf p1 [conflict]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "H25",
+   "pack": "heldout_pb55",
+   "question": "What turnover is required for an MSE bidding for Lot 2 on 6 October 2026?",
+   "category": "amendment",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": true,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 8.48,
+    "server_latency_ms": 2.7,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender PB-55.",
+    "source_chain": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": true,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     2,
+     4
+    ],
+    "status": "supported",
+    "latency_ms": 9.42,
+    "server_latency_ms": 3.35,
+    "conclusion": "Under tender PB-55, clause 2.2 as modified by Amendment No. 2, the annual turnover requirement for a bidder in the category 'Micro and Small Enterprises (MSE)' bidding for Lot 2 on 6 October 2026 is ₹1.5 crore.",
+    "source_chain": [
+     "pb55_tender.pdf p2 [base_rule]",
+     "pb55_corrigendum_2.pdf p1 [amendment]",
+     "pb55_annexure_1.pdf p1 [definition]",
+     "pb55_annexure_1.pdf p1 [definition_evidence]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     4,
+     4
+    ]
+   }
+  },
+  {
+   "id": "H26",
+   "pack": "heldout_pb55",
+   "question": "We are an MSE bidding for Lot 2 with turnover of ₹2.5 crore. Do we meet the turnover requirement on 28 September 2026?",
+   "category": "conflict",
+   "expected_status": "conflicting_evidence",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 9.94,
+    "server_latency_ms": 2.78,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender PB-55.",
+    "source_chain": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "status": "conflicting_evidence",
+    "latency_ms": 9.43,
+    "server_latency_ms": 3.13,
+    "conclusion": "Unresolved conflict for the annual turnover requirement: Amendment No. 1 (Revision B) says ₹2 crore; Amendment No. 1 (Revision A) says ₹1.2 crore. The documents do not establish which one prevails (no supersession clause and no later-numbered, later-dated revision). Review both excerpts.",
+    "source_chain": [
+     "pb55_tender.pdf p2 [base_rule]",
+     "pb55_corrigendum_1_revision_B.pdf p1 [conflict]",
+     "pb55_corrigendum_1_revision_A.pdf p1 [conflict]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "H27",
+   "pack": "heldout_pb55",
+   "question": "We are an MSE bidding for Lot 2 with turnover of ₹1.8 crore. Do we meet the turnover requirement on 18 September 2026?",
+   "category": "time_scope",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 9.48,
+    "server_latency_ms": 2.43,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender PB-55.",
+    "source_chain": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 7.57,
+    "server_latency_ms": 2.42,
+    "conclusion": "No, for the annual turnover criterion only. Under tender PB-55, clause 2.2 (no applicable amendment), the requirement for a bidder in the category 'Micro and Small Enterprises (MSE)' bidding for Lot 2 on 18 September 2026 is ₹4 crore. The stated ₹1.8 crore does not meet it.",
+    "source_chain": [
+     "pb55_tender.pdf p2 [base_rule]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "H28",
+   "pack": "heldout_pb55",
+   "question": "Our MSE bids for Lot 2 with turnover of ₹1.6 crore. On 10 October 2026, do we meet the turnover requirement?",
+   "category": "definition",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": true,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 9.9,
+    "server_latency_ms": 2.77,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender PB-55.",
+    "source_chain": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": true,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "auto_citation_precision": [
+     4,
+     4
+    ],
+    "status": "supported",
+    "latency_ms": 14.13,
+    "server_latency_ms": 5.59,
+    "conclusion": "Yes, for the annual turnover criterion only. Under tender PB-55, clause 2.2 as modified by Amendment No. 2, the requirement for a bidder in the category 'Micro and Small Enterprises (MSE)' bidding for Lot 2 on 10 October 2026 is ₹1.5 crore. The stated ₹1.6 crore meets it.",
+    "source_chain": [
+     "pb55_tender.pdf p2 [base_rule]",
+     "pb55_corrigendum_2.pdf p1 [amendment]",
+     "pb55_annexure_1.pdf p1 [definition]",
+     "pb55_annexure_1.pdf p1 [definition_evidence]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     4,
+     4
+    ]
+   }
+  },
+  {
+   "id": "H29",
+   "pack": "heldout_pb55",
+   "question": "What is the performance security percentage under PB-55?",
+   "category": "missing",
+   "expected_status": "insufficient_evidence",
+   "bm25": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 15.3,
+    "server_latency_ms": 5.51,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 11.6,
+    "server_latency_ms": 3.95,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "H30",
+   "pack": "heldout_pb55",
+   "question": "Our MSE bids for Lot 2 with ₹1 crore turnover. Do we meet the turnover requirement on 1 October 2026?",
+   "category": "conflict",
+   "expected_status": "conflicting_evidence",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 11.73,
+    "server_latency_ms": 3.51,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender PB-55.",
+    "source_chain": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "status": "conflicting_evidence",
+    "latency_ms": 11.43,
+    "server_latency_ms": 3.47,
+    "conclusion": "Unresolved conflict for the annual turnover requirement: Amendment No. 1 (Revision B) says ₹2 crore; Amendment No. 1 (Revision A) says ₹1.2 crore. The documents do not establish which one prevails (no supersession clause and no later-numbered, later-dated revision). Review both excerpts.",
+    "source_chain": [
+     "pb55_tender.pdf p2 [base_rule]",
+     "pb55_corrigendum_1_revision_B.pdf p1 [conflict]",
+     "pb55_corrigendum_1_revision_A.pdf p1 [conflict]"
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     3,
+     3
+    ]
+   }
+  }
+ ],
+ "label_status": "Gold labels drafted by the coding agent; provisional until human review. Synthetic, fictional documents only: external validity pending."
+}

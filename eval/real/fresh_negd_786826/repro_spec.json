@@ -1,0 +1,27 @@
+{
+ "note": "Disclosed regression set (2026-11-06). Diagnostic expectations for scripts/stage_probe.py, derived from the pre-run labels (labels.json) and the official PDFs: the passages, document roles and rules a correct answer needs. Drafted by the coding agent; pending consultant review like the labels.",
+ "tender_id": "2023_DIT_786826_2",
+ "cases": {
+  "F01": {"controlling": [{"file": "RFE_consulting_agencies_21.12.2023-1.pdf", "page": 10, "text": "average of Rs. 30 Crores", "role": "base", "rule": {"kind": "requirement", "value_inr": 300000000}},
+                          {"file": "Corrigendum-dated-15-Jan-2024_2-1.pdf", "page": 12, "text": "average of Rs. 10 Crores", "role": "amendment", "rule": {"kind": "modification", "value_inr": 100000000}}],
+          "expect": {"status": "supported", "outcome": "requirement", "value_inr": 100000000, "intent": "requirement", "bidder_value_inr": null}},
+  "F02": {"controlling": [{"file": "RFE_consulting_agencies_21.12.2023-1.pdf", "page": 10, "text": "average of Rs. 30 Crores", "role": "base", "rule": {"kind": "requirement", "value_inr": 300000000}},
+                          {"file": "Corrigendum-dated-15-Jan-2024_2-1.pdf", "page": 12, "text": "average of Rs. 10 Crores", "role": "amendment", "rule": {"kind": "modification", "value_inr": 100000000}}],
+          "expect": {"status": "supported", "outcome": "meets", "value_inr": 100000000, "intent": "compliance", "bidder_value_inr": 120000000}},
+  "F03": {"controlling": [{"file": "RFE_consulting_agencies_21.12.2023-1.pdf", "page": 10, "text": "average of Rs. 30 Crores", "role": "base", "rule": {"kind": "requirement", "value_inr": 300000000}},
+                          {"file": "Corrigendum-dated-15-Jan-2024_2-1.pdf", "page": 12, "text": "average of Rs. 10 Crores", "role": "amendment", "rule": {"kind": "modification", "value_inr": 100000000}}],
+          "expect": {"status": "supported", "outcome": "requirement", "value_inr": 300000000, "intent": "requirement", "bidder_value_inr": null}},
+  "F04": {"controlling": [{"file": "RFE_consulting_agencies_21.12.2023-1.pdf", "page": 10, "text": "average of Rs. 30 Crores", "role": "base", "rule": {"kind": "requirement", "value_inr": 300000000}},
+                          {"file": "Corrigendum-dated-15-Jan-2024_2-1.pdf", "page": 12, "text": "average of Rs. 10 Crores", "role": "amendment", "rule": {"kind": "modification", "value_inr": 100000000}}],
+          "expect": {"status": "needs_input", "outcome": null, "value_inr": null, "intent": "compliance", "required_field": "bidder_value"}},
+  "F05": {"controlling": [{"file": "RFE_consulting_agencies_21.12.2023-1.pdf", "page": 16, "text": "Rs. 1,00,000", "role": "base", "rule": {"kind": "requirement", "value_inr": 100000}}],
+          "expect": {"status": "supported", "outcome": "requirement", "value_inr": 100000, "intent": "requirement", "bidder_value_inr": null}},
+  "F06": {"controlling": [{"file": "RFE_consulting_agencies_21.12.2023-1.pdf", "page": 16, "text": "Rs. 1,00,000", "role": "base", "rule": {"kind": "requirement", "value_inr": 100000}}],
+          "expect": {"status": "supported", "outcome": "requirement", "value_inr": 100000}},
+  "F07": {"controlling": [{"file": "Corrigendum-dated-15-Jan-2024_2-1.pdf", "page": 13, "text": "each of value more than Rs. 1 Crore", "role": "amendment", "rule": {"kind": "modification", "value_inr": 10000000}}],
+          "expect": {"status": "supported", "outcome": "requirement", "value_inr": 10000000}},
+  "F12": {"controlling": [{"file": "RFE_consulting_agencies_21.12.2023-1.pdf", "page": 10, "text": "average of Rs. 30 Crores", "role": "base", "rule": {"kind": "requirement", "value_inr": 300000000}},
+                          {"file": "Corrigendum-dated-15-Jan-2024_2-1.pdf", "page": 12, "text": "average of Rs. 10 Crores", "role": "amendment", "rule": {"kind": "modification", "value_inr": 100000000}}],
+          "expect": {"status": "supported", "outcome": "does_not_meet", "value_inr": 100000000, "intent": "compliance", "bidder_value_inr": 80000000}}
+ }
+}

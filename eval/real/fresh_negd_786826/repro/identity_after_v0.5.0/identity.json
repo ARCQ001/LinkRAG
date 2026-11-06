@@ -1,0 +1,3520 @@
+{
+ "manifest": "eval/real/fresh_negd_786826/manifest.json",
+ "code": "current working tree",
+ "backend": "C:\\Users\\Dell\\OneDrive\\Desktop\\real\\backend\\api.py",
+ "documents": [
+  {
+   "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+   "state": "ready",
+   "role": "base",
+   "tender_id": null,
+   "amendment_no": null,
+   "issue_date": "2023-12-21",
+   "tender_id_source": null,
+   "association": {
+    "status": "unresolved",
+    "tender_id": null,
+    "method": null,
+    "conflicts": [
+     "2023_DIT_786826_1",
+     "2023_DIT_786826_2"
+    ],
+    "depends_on_review": false,
+    "candidates": [
+     {
+      "tender_id": "2023_DIT_786826_1",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "quoted_by",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "cells": 12,
+        "page_checked": 12,
+        "strength": "strong"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "cited_date",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "cited": "2023-12-22",
+        "own": "2023-12-21",
+        "delta_days": 1,
+        "strength": "weak"
+       }
+      ]
+     },
+     {
+      "tender_id": "2023_DIT_786826_2",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "title_quoted",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "words": 14,
+        "normalised": [
+         "organisation→organization",
+         "programme→program"
+        ],
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "title_quoted",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "words": 14,
+        "normalised": [
+         "organisation→organization",
+         "programme→program"
+        ],
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "title_quoted",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "words": 14,
+        "normalised": [
+         "organisation→organization",
+         "programme→program"
+        ],
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "cited_date",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "cited": "2023-12-22",
+        "own": "2023-12-21",
+        "delta_days": 1,
+        "strength": "weak"
+       },
+       {
+        "type": "cited_date",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "cited": "2023-12-22",
+        "own": "2023-12-21",
+        "delta_days": 1,
+        "strength": "weak"
+       },
+       {
+        "type": "cited_date",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "cited": "2023-12-22",
+        "own": "2023-12-21",
+        "delta_days": 1,
+        "strength": "weak"
+       },
+       {
+        "type": "cited_date",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "cited": "2023-12-22",
+        "own": "2023-12-21",
+        "delta_days": 1,
+        "strength": "weak"
+       }
+      ]
+     }
+    ],
+    "ruled_out": [],
+    "unconfirmed_own_id": [],
+    "evidence": [
+     {
+      "type": "quoted_by",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "cells": 12,
+      "page_checked": 12,
+      "strength": "strong"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "title_quoted",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "words": 14,
+      "normalised": [
+       "organisation→organization",
+       "programme→program"
+      ],
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "title_quoted",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "words": 14,
+      "normalised": [
+       "organisation→organization",
+       "programme→program"
+      ],
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "title_quoted",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "words": 14,
+      "normalised": [
+       "organisation→organization",
+       "programme→program"
+      ],
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "cited_date",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "cited": "2023-12-22",
+      "own": "2023-12-21",
+      "delta_days": 1,
+      "strength": "weak"
+     },
+     {
+      "type": "cited_date",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "cited": "2023-12-22",
+      "own": "2023-12-21",
+      "delta_days": 1,
+      "strength": "weak"
+     },
+     {
+      "type": "cited_date",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "cited": "2023-12-22",
+      "own": "2023-12-21",
+      "delta_days": 1,
+      "strength": "weak"
+     },
+     {
+      "type": "cited_date",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "cited": "2023-12-22",
+      "own": "2023-12-21",
+      "delta_days": 1,
+      "strength": "weak"
+     },
+     {
+      "type": "cited_date",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "cited": "2023-12-22",
+      "own": "2023-12-21",
+      "delta_days": 1,
+      "strength": "weak"
+     }
+    ]
+   }
+  },
+  {
+   "file": "Corr-1_Notification-reg-bid-submission-date-1.pdf",
+   "state": "ready",
+   "role": "amendment",
+   "tender_id": null,
+   "amendment_no": null,
+   "issue_date": "2024-01-12",
+   "tender_id_source": null,
+   "association": {
+    "status": "unresolved",
+    "tender_id": null,
+    "method": null,
+    "conflicts": [
+     "2023_DIT_786826_1",
+     "2023_DIT_786826_2"
+    ],
+    "depends_on_review": false,
+    "candidates": [
+     {
+      "tender_id": "2023_DIT_786826_1",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     },
+     {
+      "tender_id": "2023_DIT_786826_2",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     }
+    ],
+    "ruled_out": [],
+    "unconfirmed_own_id": [],
+    "evidence": [
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     }
+    ]
+   }
+  },
+  {
+   "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+   "state": "partial",
+   "role": "amendment",
+   "tender_id": null,
+   "amendment_no": 2,
+   "issue_date": "2024-01-15",
+   "tender_id_source": null,
+   "association": {
+    "status": "conflict",
+    "tender_id": null,
+    "method": null,
+    "conflicts": [
+     "2023_DIT_786826_1",
+     "2023_DIT_786826_2"
+    ],
+    "depends_on_review": false,
+    "candidates": [
+     {
+      "tender_id": "2023_DIT_786826_1",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "stated_id",
+        "tender": "2023_DIT_786826_1",
+        "source": "ocr",
+        "page": 1,
+        "quote": "2023 DIT 786826 1",
+        "strength": "strong"
+       }
+      ]
+     },
+     {
+      "tender_id": "2023_DIT_786826_2",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "ocr",
+        "strength": "strong"
+       },
+       {
+        "type": "quoted_by",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "cells": 1,
+        "page_checked": 1,
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "ocr",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "ocr",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "ocr",
+        "strength": "strong"
+       },
+       {
+        "type": "quotes_document",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "cells": 4,
+        "strength": "strong"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     }
+    ],
+    "ruled_out": [],
+    "unconfirmed_own_id": [],
+    "evidence": [
+     {
+      "type": "stated_id",
+      "tender": "2023_DIT_786826_1",
+      "source": "ocr",
+      "page": 1,
+      "quote": "2023 DIT 786826 1",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "ocr",
+      "strength": "strong"
+     },
+     {
+      "type": "quoted_by",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "cells": 1,
+      "page_checked": 1,
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "ocr",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "ocr",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "ocr",
+      "strength": "strong"
+     },
+     {
+      "type": "quotes_document",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "cells": 4,
+      "strength": "strong"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     }
+    ]
+   }
+  },
+  {
+   "file": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+   "state": "ready",
+   "role": "amendment",
+   "tender_id": null,
+   "amendment_no": 3,
+   "issue_date": "2024-01-25",
+   "tender_id_source": null,
+   "association": {
+    "status": "conflict",
+    "tender_id": null,
+    "method": null,
+    "conflicts": [
+     "2023_DIT_786826_1",
+     "2023_DIT_786826_2"
+    ],
+    "depends_on_review": false,
+    "candidates": [
+     {
+      "tender_id": "2023_DIT_786826_1",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "quotes_document",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "cells": 1,
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     },
+     {
+      "tender_id": "2023_DIT_786826_2",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "stated_id",
+        "tender": "2023_DIT_786826_2",
+        "source": "text",
+        "page": 1,
+        "quote": "2023_DIT_786826_2",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     }
+    ],
+    "ruled_out": [],
+    "unconfirmed_own_id": [],
+    "evidence": [
+     {
+      "type": "stated_id",
+      "tender": "2023_DIT_786826_2",
+      "source": "text",
+      "page": 1,
+      "quote": "2023_DIT_786826_2",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "quotes_document",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "cells": 1,
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     }
+    ]
+   }
+  },
+  {
+   "file": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+   "state": "ready",
+   "role": "amendment",
+   "tender_id": null,
+   "amendment_no": 4,
+   "issue_date": "2024-01-29",
+   "tender_id_source": null,
+   "association": {
+    "status": "conflict",
+    "tender_id": null,
+    "method": null,
+    "conflicts": [
+     "2023_DIT_786826_1",
+     "2023_DIT_786826_2"
+    ],
+    "depends_on_review": false,
+    "candidates": [
+     {
+      "tender_id": "2023_DIT_786826_1",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     },
+     {
+      "tender_id": "2023_DIT_786826_2",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "stated_id",
+        "tender": "2023_DIT_786826_2",
+        "source": "text",
+        "page": 1,
+        "quote": "2023_DIT_786826_2",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     }
+    ],
+    "ruled_out": [],
+    "unconfirmed_own_id": [],
+    "evidence": [
+     {
+      "type": "stated_id",
+      "tender": "2023_DIT_786826_2",
+      "source": "text",
+      "page": 1,
+      "quote": "2023_DIT_786826_2",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     }
+    ]
+   }
+  },
+  {
+   "file": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+   "state": "ready",
+   "role": "amendment",
+   "tender_id": null,
+   "amendment_no": 5,
+   "issue_date": "2024-02-13",
+   "tender_id_source": null,
+   "association": {
+    "status": "conflict",
+    "tender_id": null,
+    "method": null,
+    "conflicts": [
+     "2023_DIT_786826_1",
+     "2023_DIT_786826_2"
+    ],
+    "depends_on_review": false,
+    "candidates": [
+     {
+      "tender_id": "2023_DIT_786826_1",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     },
+     {
+      "tender_id": "2023_DIT_786826_2",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "stated_id",
+        "tender": "2023_DIT_786826_2",
+        "source": "text",
+        "page": 1,
+        "quote": "2023_DIT_786826_2",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     }
+    ],
+    "ruled_out": [],
+    "unconfirmed_own_id": [],
+    "evidence": [
+     {
+      "type": "stated_id",
+      "tender": "2023_DIT_786826_2",
+      "source": "text",
+      "page": 1,
+      "quote": "2023_DIT_786826_2",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     }
+    ]
+   }
+  },
+  {
+   "file": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+   "state": "partial",
+   "role": "other",
+   "tender_id": null,
+   "amendment_no": null,
+   "issue_date": null,
+   "tender_id_source": null,
+   "association": {
+    "status": "conflict",
+    "tender_id": null,
+    "method": null,
+    "conflicts": [
+     "2023_DIT_786826_1",
+     "2023_DIT_786826_2"
+    ],
+    "depends_on_review": false,
+    "candidates": [
+     {
+      "tender_id": "2023_DIT_786826_1",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "ocr",
+        "strength": "strong"
+       },
+       {
+        "type": "quoted_by",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "cells": 4,
+        "page_checked": 0,
+        "strength": "strong"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     },
+     {
+      "tender_id": "2023_DIT_786826_2",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "stated_id",
+        "tender": "2023_DIT_786826_2",
+        "source": "ocr",
+        "page": 1,
+        "quote": "2023 DIT 786826_2",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "ocr",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "ocr",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "ocr",
+        "strength": "strong"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     }
+    ],
+    "ruled_out": [],
+    "unconfirmed_own_id": [],
+    "evidence": [
+     {
+      "type": "stated_id",
+      "tender": "2023_DIT_786826_2",
+      "source": "ocr",
+      "page": 1,
+      "quote": "2023 DIT 786826_2",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "ocr",
+      "strength": "strong"
+     },
+     {
+      "type": "quoted_by",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "cells": 4,
+      "page_checked": 0,
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "ocr",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "ocr",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "ocr",
+      "strength": "strong"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     }
+    ]
+   }
+  },
+  {
+   "file": "Office-Order_Revision-of-Rates-CPI_2026-1.pdf",
+   "state": "partial",
+   "role": "other",
+   "tender_id": null,
+   "amendment_no": null,
+   "issue_date": null,
+   "tender_id_source": null,
+   "association": {
+    "status": "unresolved",
+    "tender_id": null,
+    "method": null,
+    "conflicts": [
+     "2023_DIT_786826_1",
+     "2023_DIT_786826_2"
+    ],
+    "depends_on_review": false,
+    "candidates": [
+     {
+      "tender_id": "2023_DIT_786826_1",
+      "sufficient": false,
+      "evidence": [
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     },
+     {
+      "tender_id": "2023_DIT_786826_2",
+      "sufficient": false,
+      "evidence": [
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     }
+    ],
+    "ruled_out": [],
+    "unconfirmed_own_id": [],
+    "evidence": [
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     }
+    ]
+   }
+  },
+  {
+   "file": "Office-Order_Revision-of-Rates.pdf",
+   "state": "partial",
+   "role": "other",
+   "tender_id": null,
+   "amendment_no": null,
+   "issue_date": null,
+   "tender_id_source": null,
+   "association": {
+    "status": "unresolved",
+    "tender_id": null,
+    "method": null,
+    "conflicts": [
+     "2023_DIT_786826_1",
+     "2023_DIT_786826_2"
+    ],
+    "depends_on_review": false,
+    "candidates": [
+     {
+      "tender_id": "2023_DIT_786826_1",
+      "sufficient": false,
+      "evidence": [
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     },
+     {
+      "tender_id": "2023_DIT_786826_2",
+      "sufficient": false,
+      "evidence": [
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     }
+    ],
+    "ruled_out": [],
+    "unconfirmed_own_id": [],
+    "evidence": [
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     }
+    ]
+   }
+  }
+ ],
+ "criterion_rules": [
+  {
+   "id": 788,
+   "kind": "requirement",
+   "criterion": "turnover",
+   "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+   "page": 10,
+   "tender_id": null,
+   "value": "Rs. 30 Crores",
+   "value_inr": 300000000.0,
+   "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020-21, 2021-22 and 2022-23."
+  },
+  {
+   "id": 794,
+   "kind": "requirement",
+   "criterion": "emd",
+   "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+   "page": 16,
+   "tender_id": null,
+   "value": "Rs. 1,00,000",
+   "value_inr": 100000.0,
+   "quote": "i) The bidder is required to submit EMD of Rs. 1,00,000 (Rs."
+  },
+  {
+   "id": 816,
+   "kind": "requirement",
+   "criterion": "turnover",
+   "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+   "page": 42,
+   "tender_id": null,
+   "value": "Rs. 30 Crores",
+   "value_inr": 300000000.0,
+   "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020- 21, 2021-22 and 2022-23."
+  },
+  {
+   "id": 864,
+   "kind": "confirmation",
+   "criterion": "emd",
+   "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+   "page": 8,
+   "tender_id": null,
+   "value": null,
+   "value_inr": null,
+   "quote": "The account name for EMD NEFT Payment may be provided.; Clarification by NeGD: There is no change in the RFE document as it is already provided."
+  },
+  {
+   "id": 870,
+   "kind": "modification",
+   "criterion": "turnover",
+   "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+   "page": 12,
+   "tender_id": null,
+   "value": "Rs. 10 Crores",
+   "value_inr": 100000000.0,
+   "quote": "The bidder’s total turnover in India in IT consulting / advisory services should be an average of Rs. 10 Crores over the last 3 years viz. 2020-21, 2021- 22 and 2022-23."
+  }
+ ],
+ "associations": {
+  "documents": [
+   {
+    "document_id": "c59ca218-df4b-4410-9309-00b10cc04dba",
+    "display_name": "RFE_consulting_agencies_21.12.2023-1.pdf",
+    "role": "base",
+    "tender_id": null,
+    "status": "unresolved",
+    "method": null,
+    "evidence": [
+     {
+      "type": "quoted_by",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "cells": 12,
+      "page_checked": 12,
+      "strength": "strong"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "title_quoted",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "words": 14,
+      "normalised": [
+       "organisation→organization",
+       "programme→program"
+      ],
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "title_quoted",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "words": 14,
+      "normalised": [
+       "organisation→organization",
+       "programme→program"
+      ],
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "title_quoted",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "words": 14,
+      "normalised": [
+       "organisation→organization",
+       "programme→program"
+      ],
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "cited_date",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "cited": "2023-12-22",
+      "own": "2023-12-21",
+      "delta_days": 1,
+      "strength": "weak"
+     },
+     {
+      "type": "cited_date",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "cited": "2023-12-22",
+      "own": "2023-12-21",
+      "delta_days": 1,
+      "strength": "weak"
+     },
+     {
+      "type": "cited_date",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "cited": "2023-12-22",
+      "own": "2023-12-21",
+      "delta_days": 1,
+      "strength": "weak"
+     },
+     {
+      "type": "cited_date",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "cited": "2023-12-22",
+      "own": "2023-12-21",
+      "delta_days": 1,
+      "strength": "weak"
+     },
+     {
+      "type": "cited_date",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "cited": "2023-12-22",
+      "own": "2023-12-21",
+      "delta_days": 1,
+      "strength": "weak"
+     }
+    ],
+    "conflicts": [
+     "2023_DIT_786826_1",
+     "2023_DIT_786826_2"
+    ],
+    "candidates": [
+     {
+      "tender_id": "2023_DIT_786826_1",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "quoted_by",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "cells": 12,
+        "page_checked": 12,
+        "strength": "strong"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "cited_date",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "cited": "2023-12-22",
+        "own": "2023-12-21",
+        "delta_days": 1,
+        "strength": "weak"
+       }
+      ]
+     },
+     {
+      "tender_id": "2023_DIT_786826_2",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "title_quoted",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "words": 14,
+        "normalised": [
+         "organisation→organization",
+         "programme→program"
+        ],
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "title_quoted",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "words": 14,
+        "normalised": [
+         "organisation→organization",
+         "programme→program"
+        ],
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "title_quoted",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "words": 14,
+        "normalised": [
+         "organisation→organization",
+         "programme→program"
+        ],
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "cited_date",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "cited": "2023-12-22",
+        "own": "2023-12-21",
+        "delta_days": 1,
+        "strength": "weak"
+       },
+       {
+        "type": "cited_date",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "cited": "2023-12-22",
+        "own": "2023-12-21",
+        "delta_days": 1,
+        "strength": "weak"
+       },
+       {
+        "type": "cited_date",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "cited": "2023-12-22",
+        "own": "2023-12-21",
+        "delta_days": 1,
+        "strength": "weak"
+       },
+       {
+        "type": "cited_date",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "cited": "2023-12-22",
+        "own": "2023-12-21",
+        "delta_days": 1,
+        "strength": "weak"
+       }
+      ]
+     }
+    ],
+    "unresolved_readings": [],
+    "source": {
+     "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/RFE_consulting_agencies_21.12.2023-1.pdf",
+     "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+     "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')"
+    },
+    "decisions": []
+   },
+   {
+    "document_id": "dfe19238-6619-4ff7-8a1d-07eae937ebe8",
+    "display_name": "Corr-1_Notification-reg-bid-submission-date-1.pdf",
+    "role": "amendment",
+    "tender_id": null,
+    "status": "unresolved",
+    "method": null,
+    "evidence": [
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     }
+    ],
+    "conflicts": [
+     "2023_DIT_786826_1",
+     "2023_DIT_786826_2"
+    ],
+    "candidates": [
+     {
+      "tender_id": "2023_DIT_786826_1",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     },
+     {
+      "tender_id": "2023_DIT_786826_2",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     }
+    ],
+    "unresolved_readings": [],
+    "source": {
+     "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/Corr-1_Notification-reg-bid-submission-date-1.pdf",
+     "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+     "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')"
+    },
+    "decisions": []
+   },
+   {
+    "document_id": "0f1e41c7-0543-430c-b033-1687b4076090",
+    "display_name": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+    "role": "amendment",
+    "tender_id": null,
+    "status": "conflict",
+    "method": null,
+    "evidence": [
+     {
+      "type": "stated_id",
+      "tender": "2023_DIT_786826_1",
+      "source": "ocr",
+      "page": 1,
+      "quote": "2023 DIT 786826 1",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "ocr",
+      "strength": "strong"
+     },
+     {
+      "type": "quoted_by",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "cells": 1,
+      "page_checked": 1,
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "ocr",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "ocr",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "ocr",
+      "strength": "strong"
+     },
+     {
+      "type": "quotes_document",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "cells": 4,
+      "strength": "strong"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     }
+    ],
+    "conflicts": [
+     "2023_DIT_786826_1",
+     "2023_DIT_786826_2"
+    ],
+    "candidates": [
+     {
+      "tender_id": "2023_DIT_786826_1",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "stated_id",
+        "tender": "2023_DIT_786826_1",
+        "source": "ocr",
+        "page": 1,
+        "quote": "2023 DIT 786826 1",
+        "strength": "strong"
+       }
+      ]
+     },
+     {
+      "tender_id": "2023_DIT_786826_2",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "ocr",
+        "strength": "strong"
+       },
+       {
+        "type": "quoted_by",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "cells": 1,
+        "page_checked": 1,
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "ocr",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "ocr",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "ocr",
+        "strength": "strong"
+       },
+       {
+        "type": "quotes_document",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "cells": 4,
+        "strength": "strong"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     }
+    ],
+    "unresolved_readings": [],
+    "source": {
+     "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/Corrigendum-dated-15-Jan-2024_2-1.pdf",
+     "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+     "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')"
+    },
+    "decisions": []
+   },
+   {
+    "document_id": "fa5b2f88-73d7-44c2-9d8c-9e8b3b20566b",
+    "display_name": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+    "role": "amendment",
+    "tender_id": null,
+    "status": "conflict",
+    "method": null,
+    "evidence": [
+     {
+      "type": "stated_id",
+      "tender": "2023_DIT_786826_2",
+      "source": "text",
+      "page": 1,
+      "quote": "2023_DIT_786826_2",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "quotes_document",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "cells": 1,
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     }
+    ],
+    "conflicts": [
+     "2023_DIT_786826_1",
+     "2023_DIT_786826_2"
+    ],
+    "candidates": [
+     {
+      "tender_id": "2023_DIT_786826_1",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "quotes_document",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "cells": 1,
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     },
+     {
+      "tender_id": "2023_DIT_786826_2",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "stated_id",
+        "tender": "2023_DIT_786826_2",
+        "source": "text",
+        "page": 1,
+        "quote": "2023_DIT_786826_2",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     }
+    ],
+    "unresolved_readings": [],
+    "source": {
+     "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+     "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+     "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')"
+    },
+    "decisions": []
+   },
+   {
+    "document_id": "15cd93fc-aa59-43c7-ae25-4022634e94d5",
+    "display_name": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+    "role": "amendment",
+    "tender_id": null,
+    "status": "conflict",
+    "method": null,
+    "evidence": [
+     {
+      "type": "stated_id",
+      "tender": "2023_DIT_786826_2",
+      "source": "text",
+      "page": 1,
+      "quote": "2023_DIT_786826_2",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     }
+    ],
+    "conflicts": [
+     "2023_DIT_786826_1",
+     "2023_DIT_786826_2"
+    ],
+    "candidates": [
+     {
+      "tender_id": "2023_DIT_786826_1",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     },
+     {
+      "tender_id": "2023_DIT_786826_2",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "stated_id",
+        "tender": "2023_DIT_786826_2",
+        "source": "text",
+        "page": 1,
+        "quote": "2023_DIT_786826_2",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     }
+    ],
+    "unresolved_readings": [],
+    "source": {
+     "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+     "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+     "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')"
+    },
+    "decisions": []
+   },
+   {
+    "document_id": "511e8480-26e2-4bd3-9a56-e15d4053dcb2",
+    "display_name": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+    "role": "amendment",
+    "tender_id": null,
+    "status": "conflict",
+    "method": null,
+    "evidence": [
+     {
+      "type": "stated_id",
+      "tender": "2023_DIT_786826_2",
+      "source": "text",
+      "page": 1,
+      "quote": "2023_DIT_786826_2",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "text",
+      "strength": "strong"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     }
+    ],
+    "conflicts": [
+     "2023_DIT_786826_1",
+     "2023_DIT_786826_2"
+    ],
+    "candidates": [
+     {
+      "tender_id": "2023_DIT_786826_1",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     },
+     {
+      "tender_id": "2023_DIT_786826_2",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "stated_id",
+        "tender": "2023_DIT_786826_2",
+        "source": "text",
+        "page": 1,
+        "quote": "2023_DIT_786826_2",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "text",
+        "strength": "strong"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     }
+    ],
+    "unresolved_readings": [],
+    "source": {
+     "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/Corringendum-5_RFE_13-Feb-2024-1.pdf",
+     "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+     "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')"
+    },
+    "decisions": []
+   },
+   {
+    "document_id": "f403db21-c871-47ae-8576-ef149ea29157",
+    "display_name": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+    "role": "other",
+    "tender_id": null,
+    "status": "conflict",
+    "method": null,
+    "evidence": [
+     {
+      "type": "stated_id",
+      "tender": "2023_DIT_786826_2",
+      "source": "ocr",
+      "page": 1,
+      "quote": "2023 DIT 786826_2",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "ocr",
+      "strength": "strong"
+     },
+     {
+      "type": "quoted_by",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "cells": 4,
+      "page_checked": 0,
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "ocr",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "ocr",
+      "strength": "strong"
+     },
+     {
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "ocr",
+      "strength": "strong"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     }
+    ],
+    "conflicts": [
+     "2023_DIT_786826_1",
+     "2023_DIT_786826_2"
+    ],
+    "candidates": [
+     {
+      "tender_id": "2023_DIT_786826_1",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "ocr",
+        "strength": "strong"
+       },
+       {
+        "type": "quoted_by",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "cells": 4,
+        "page_checked": 0,
+        "strength": "strong"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     },
+     {
+      "tender_id": "2023_DIT_786826_2",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "stated_id",
+        "tender": "2023_DIT_786826_2",
+        "source": "ocr",
+        "page": 1,
+        "quote": "2023 DIT 786826_2",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "ocr",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "ocr",
+        "strength": "strong"
+       },
+       {
+        "type": "file_number",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "value": "N-22018/33/2022-NEGD",
+        "source": "ocr",
+        "strength": "strong"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     }
+    ],
+    "unresolved_readings": [],
+    "source": {
+     "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+     "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+     "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')"
+    },
+    "decisions": []
+   },
+   {
+    "document_id": "c67c2176-c8d0-4149-b4b4-aeb351fd1491",
+    "display_name": "Office-Order_Revision-of-Rates-CPI_2026-1.pdf",
+    "role": "other",
+    "tender_id": null,
+    "status": "unresolved",
+    "method": null,
+    "evidence": [
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     }
+    ],
+    "conflicts": [
+     "2023_DIT_786826_1",
+     "2023_DIT_786826_2"
+    ],
+    "candidates": [
+     {
+      "tender_id": "2023_DIT_786826_1",
+      "sufficient": false,
+      "evidence": [
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     },
+     {
+      "tender_id": "2023_DIT_786826_2",
+      "sufficient": false,
+      "evidence": [
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     }
+    ],
+    "unresolved_readings": [],
+    "source": {
+     "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/Office-Order_Revision-of-Rates-CPI_2026-1.pdf",
+     "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+     "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')"
+    },
+    "decisions": []
+   },
+   {
+    "document_id": "971dbe2e-f6a4-4509-993a-87450803d86a",
+    "display_name": "Office-Order_Revision-of-Rates.pdf",
+    "role": "other",
+    "tender_id": null,
+    "status": "unresolved",
+    "method": null,
+    "evidence": [
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_1",
+      "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+      "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+      "strength": "medium"
+     }
+    ],
+    "conflicts": [
+     "2023_DIT_786826_1",
+     "2023_DIT_786826_2"
+    ],
+    "candidates": [
+     {
+      "tender_id": "2023_DIT_786826_1",
+      "sufficient": false,
+      "evidence": [
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_1",
+        "via": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     },
+     {
+      "tender_id": "2023_DIT_786826_2",
+      "sufficient": false,
+      "evidence": [
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2023_DIT_786826_2",
+        "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+        "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')",
+        "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+        "strength": "medium"
+       }
+      ]
+     }
+    ],
+    "unresolved_readings": [],
+    "source": {
+     "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/08/Office-Order_Revision-of-Rates.pdf",
+     "archive_page": "https://negd.gov.in/empanelment-by-negd/",
+     "archive_row": "https://negd.gov.in/empanelment-by-negd/ (row 7: 'Consulting Organisations for Implementing Initiatives under Digital India Program', 2023_DIT_786826_2, empanelled 2024-05-17, valid to 2027-05-17; nine linked files; listing read 2026-11-06 local, page footer 'Last updated: 05-11-2026')"
+    },
+    "decisions": []
+   }
+  ],
+  "needs_review": [
+   "c59ca218-df4b-4410-9309-00b10cc04dba",
+   "dfe19238-6619-4ff7-8a1d-07eae937ebe8",
+   "0f1e41c7-0543-430c-b033-1687b4076090",
+   "fa5b2f88-73d7-44c2-9d8c-9e8b3b20566b",
+   "15cd93fc-aa59-43c7-ae25-4022634e94d5",
+   "511e8480-26e2-4bd3-9a56-e15d4053dcb2",
+   "f403db21-c871-47ae-8576-ef149ea29157",
+   "c67c2176-c8d0-4149-b4b4-aeb351fd1491",
+   "971dbe2e-f6a4-4509-993a-87450803d86a"
+  ],
+  "suffix_conflicts": [
+   {
+    "tender_number": "2023_DIT_786826",
+    "ids": [
+     "2023_DIT_786826_1",
+     "2023_DIT_786826_2"
+    ],
+    "links": [
+     {
+      "documents": [
+       "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+       "Corringendum-3_RFE_25-Jan-2024_2-1.pdf"
+      ],
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "ocr",
+      "strength": "strong"
+     },
+     {
+      "documents": [
+       "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+       "Corringendum-3_RFE_25-Jan-2024_2-1.pdf"
+      ],
+      "type": "quoted_by",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+      "cells": 1,
+      "page_checked": 1,
+      "strength": "strong"
+     },
+     {
+      "documents": [
+       "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+       "Corringendum-4_RFE_29-Jan-2024_-1.pdf"
+      ],
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "ocr",
+      "strength": "strong"
+     },
+     {
+      "documents": [
+       "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+       "Corringendum-5_RFE_13-Feb-2024-1.pdf"
+      ],
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "ocr",
+      "strength": "strong"
+     },
+     {
+      "documents": [
+       "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+       "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf"
+      ],
+      "type": "file_number",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "value": "N-22018/33/2022-NEGD",
+      "source": "ocr",
+      "strength": "strong"
+     },
+     {
+      "documents": [
+       "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+       "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf"
+      ],
+      "type": "quotes_document",
+      "tender": "2023_DIT_786826_2",
+      "via": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+      "cells": 4,
+      "strength": "strong"
+     }
+    ],
+    "documents": [
+     "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+     "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+     "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+     "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+     "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf"
+    ]
+   }
+  ]
+ }
+}

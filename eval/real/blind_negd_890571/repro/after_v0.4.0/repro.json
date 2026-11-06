@@ -1,0 +1,280 @@
+{
+ "code": "current working tree",
+ "backend": "C:\\Users\\Dell\\OneDrive\\Desktop\\real\\backend\\api.py",
+ "results": {
+  "B01": {
+   "first_failing_stage": "pass",
+   "all_failing": [],
+   "linkrag": {
+    "status": "supported",
+    "conclusion": "Under tender N-21/180/2025-DIC, clause 6 (no applicable amendment), the annual turnover requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is ₹ 40 crores."
+   },
+   "other_systems": {
+    "bm25": {
+     "status": "supported",
+     "conclusion": "Under tender N-21/180/2025-DIC, clause 6 (no applicable amendment), the annual turnover requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is ₹ 40 crores."
+    },
+    "bm25_suppressed": {
+     "status": "insufficient_evidence",
+     "conclusion": "The evidence does not contain a annual turnover requirement for tender N-21/180/2025-DIC."
+    }
+   },
+   "facts": {
+    "extraction": [
+     {
+      "file": "Document.pdf",
+      "page": 12,
+      "text": "Average Annual Turnover (AAT) of at least ₹ 40 crores in India",
+      "passages_holding_it": [
+       130
+      ]
+     }
+    ],
+    "tender_attribution": {
+     "Document.pdf": "N-21/180/2025-DIC"
+    },
+    "in_linkrag_context": [
+     true
+    ],
+    "applicable_rule": {
+     "value": "₹ 40 crores",
+     "chain": [
+      "Document.pdf p12 [base_rule]",
+      "Corrigendum.pdf p1 [issuer_confirmation]",
+      "Corrigendum.pdf p1 [issuer_confirmation]",
+      "Corrigendum.pdf p4 [issuer_confirmation]",
+      "Corrigendum.pdf p5 [issuer_confirmation]"
+     ]
+    },
+    "question_parse": {
+     "intent": "requirement",
+     "bidder_value_inr": null
+    }
+   }
+  },
+  "B02": {
+   "first_failing_stage": "pass",
+   "all_failing": [],
+   "linkrag": {
+    "status": "supported",
+    "conclusion": "No, for the annual turnover criterion only. Under tender N-21/180/2025-DIC, clause 6 (no applicable amendment), the requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is ₹ 40 crores. The stated ₹30 crore does not meet it."
+   },
+   "other_systems": {
+    "bm25": {
+     "status": "supported",
+     "conclusion": "No, for the annual turnover criterion only. Under tender N-21/180/2025-DIC, clause 6 (no applicable amendment), the requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is ₹ 40 crores. The stated ₹30 crore does not meet it."
+    },
+    "bm25_suppressed": {
+     "status": "insufficient_evidence",
+     "conclusion": "The evidence does not contain a annual turnover requirement for tender N-21/180/2025-DIC."
+    }
+   },
+   "facts": {
+    "extraction": [
+     {
+      "file": "Document.pdf",
+      "page": 12,
+      "text": "Average Annual Turnover (AAT) of at least ₹ 40 crores in India",
+      "passages_holding_it": [
+       130
+      ]
+     }
+    ],
+    "tender_attribution": {
+     "Document.pdf": "N-21/180/2025-DIC"
+    },
+    "in_linkrag_context": [
+     true
+    ],
+    "applicable_rule": {
+     "value": "₹ 40 crores",
+     "chain": [
+      "Document.pdf p12 [base_rule]",
+      "Corrigendum.pdf p1 [issuer_confirmation]",
+      "Corrigendum.pdf p1 [issuer_confirmation]",
+      "Corrigendum.pdf p4 [issuer_confirmation]",
+      "Corrigendum.pdf p5 [issuer_confirmation]"
+     ]
+    },
+    "question_parse": {
+     "intent": "compliance",
+     "bidder_value_inr": 300000000.0
+    }
+   }
+  },
+  "B03": {
+   "first_failing_stage": "pass",
+   "all_failing": [],
+   "linkrag": {
+    "status": "supported",
+    "conclusion": "Under tender N-21/180/2025-DIC, clause 6 (no applicable amendment), the annual turnover requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is ₹ 40 crores."
+   },
+   "other_systems": {
+    "bm25": {
+     "status": "supported",
+     "conclusion": "Under tender N-21/180/2025-DIC, clause 9.4 (no applicable amendment), the annual turnover requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is ₹40 crores."
+    },
+    "bm25_suppressed": {
+     "status": "insufficient_evidence",
+     "conclusion": "The evidence does not contain a annual turnover requirement for tender N-21/180/2025-DIC."
+    }
+   },
+   "facts": {
+    "extraction": [
+     {
+      "file": "Document.pdf",
+      "page": 12,
+      "text": "Average Annual Turnover (AAT) of at least ₹ 40 crores in India",
+      "passages_holding_it": [
+       130
+      ]
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 1,
+      "text": "amend the Average Annual Turnover requirement of Rs. 25 Crore",
+      "passages_holding_it": [
+       517
+      ]
+     }
+    ],
+    "tender_attribution": {
+     "Document.pdf": "N-21/180/2025-DIC",
+     "Corrigendum.pdf": "N-21/180/2025-DIC"
+    },
+    "in_linkrag_context": [
+     true,
+     true
+    ],
+    "applicable_rule": {
+     "value": "₹ 40 crores",
+     "chain": [
+      "Document.pdf p12 [base_rule]",
+      "Corrigendum.pdf p1 [issuer_confirmation]",
+      "Corrigendum.pdf p1 [issuer_confirmation]",
+      "Corrigendum.pdf p4 [issuer_confirmation]",
+      "Corrigendum.pdf p5 [issuer_confirmation]"
+     ]
+    },
+    "question_parse": {
+     "intent": "requirement",
+     "bidder_value_inr": null
+    }
+   }
+  },
+  "B06": {
+   "first_failing_stage": "pass",
+   "all_failing": [],
+   "linkrag": {
+    "status": "supported",
+    "conclusion": "Exempt, for the earnest money deposit (bid security) criterion only. Under tender N-21/180/2025-DIC, Amendment No. 1 exempts micro and small enterprise, mse, msme from this criterion, so no earnest money deposit (bid security) threshold applies to a bidder in the category 'mse' (no as-of date needed for this outcome). The documents do not state what evidence proves the category."
+   },
+   "other_systems": {
+    "bm25": {
+     "status": "insufficient_evidence",
+     "conclusion": "The evidence does not contain a earnest money deposit (bid security) requirement for tender N-21/180/2025-DIC."
+    },
+    "bm25_suppressed": {
+     "status": "insufficient_evidence",
+     "conclusion": "The evidence does not contain a earnest money deposit (bid security) requirement for tender N-21/180/2025-DIC."
+    }
+   },
+   "facts": {
+    "extraction": [
+     {
+      "file": "Document.pdf",
+      "page": 17,
+      "text": "Bid security of Rs 5,00,000",
+      "passages_holding_it": [
+       186
+      ]
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 1,
+      "text": "EMD is exempt for MSE (Micro and Small Enterprise) who are registered under MSME",
+      "passages_holding_it": [
+       516
+      ]
+     }
+    ],
+    "tender_attribution": {
+     "Document.pdf": "N-21/180/2025-DIC",
+     "Corrigendum.pdf": "N-21/180/2025-DIC"
+    },
+    "rules_on_ruling_page": [
+     "exemption",
+     "confirmation",
+     "confirmation",
+     "confirmation"
+    ],
+    "in_linkrag_context": [
+     true,
+     true
+    ],
+    "applicable_rule": {
+     "value": "exempt",
+     "chain": [
+      "Document.pdf p17 [base_rule]",
+      "Corrigendum.pdf p1 [amendment]",
+      "Corrigendum.pdf p5 [repeated_ruling]"
+     ]
+    },
+    "question_parse": {
+     "intent": "compliance",
+     "bidder_value_inr": null
+    }
+   }
+  },
+  "B11": {
+   "first_failing_stage": "pass",
+   "all_failing": [],
+   "linkrag": {
+    "status": "supported",
+    "conclusion": "Under tender N-21/180/2025-DIC, clause 6 (no applicable amendment), the annual turnover requirement for a bidder in the category 'mse' bidding for the lot (no as-of date needed for this outcome) is ₹ 40 crores."
+   },
+   "other_systems": {
+    "bm25": {
+     "status": "insufficient_evidence",
+     "conclusion": "The evidence does not contain a annual turnover requirement for tender N-21/180/2025-DIC."
+    },
+    "bm25_suppressed": {
+     "status": "insufficient_evidence",
+     "conclusion": "The evidence does not contain a annual turnover requirement for tender N-21/180/2025-DIC."
+    }
+   },
+   "facts": {
+    "extraction": [
+     {
+      "file": "Document.pdf",
+      "page": 12,
+      "text": "Average Annual Turnover (AAT) of at least ₹ 40 crores in India",
+      "passages_holding_it": [
+       130
+      ]
+     }
+    ],
+    "tender_attribution": {
+     "Document.pdf": "N-21/180/2025-DIC"
+    },
+    "in_linkrag_context": [
+     true
+    ],
+    "applicable_rule": {
+     "value": "₹ 40 crores",
+     "chain": [
+      "Document.pdf p12 [base_rule]",
+      "Corrigendum.pdf p1 [issuer_confirmation]",
+      "Corrigendum.pdf p1 [issuer_confirmation]",
+      "Corrigendum.pdf p4 [issuer_confirmation]",
+      "Corrigendum.pdf p5 [issuer_confirmation]"
+     ]
+    },
+    "question_parse": {
+     "intent": "requirement",
+     "bidder_value_inr": null
+    }
+   }
+  }
+ }
+}

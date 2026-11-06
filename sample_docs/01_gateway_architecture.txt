@@ -1,0 +1,5 @@
+LinkRAG Demo: Gateway Architecture
+
+The Orion Gateway depends on the Atlas Ledger.
+
+Every request must be recorded by Atlas Ledger before the workflow continues. The gateway design itself does not state which policy regulates its logs.

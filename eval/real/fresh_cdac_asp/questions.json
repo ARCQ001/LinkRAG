@@ -1,0 +1,14 @@
+[
+ {"id": "G01", "pack": "cdac_asp", "question": "What minimum average annual turnover must a bidder have to be empanelled as an AI Service Provider under C-DAC's RFE?", "form": {}},
+ {"id": "G02", "pack": "cdac_asp", "question": "Our average annual audited turnover for FY 23-24 to 25-26 is Rs. 150 crore. Do we meet the turnover criterion of C-DAC's AI Service Provider RFE?", "form": {}},
+ {"id": "G03", "pack": "cdac_asp", "question": "Our average annual turnover is Rs. 100 crore. Do we qualify on turnover for the AI Service Provider empanelment?", "form": {}},
+ {"id": "G04", "pack": "cdac_asp", "question": "Do we meet the turnover requirement for C-DAC's AI Service Provider empanelment?", "form": {}},
+ {"id": "G05", "pack": "cdac_asp", "question": "Must a bidder have a positive net worth to apply for the AI Service Provider RFE?", "form": {}},
+ {"id": "G06", "pack": "cdac_asp", "question": "What earnest money deposit must a bidder submit with the AI Service Provider RFE?", "form": {}},
+ {"id": "G07", "pack": "cdac_asp", "question": "We are a registered MSE. Are we exempt from the turnover criterion of the AI Service Provider RFE?", "form": {}},
+ {"id": "G08", "pack": "cdac_asp", "question": "What bank guarantee must a bidder furnish if it is still deploying the required 512 AICUs?", "form": {}},
+ {"id": "G09", "pack": "cdac_asp", "question": "What is the last date and time for bid submission for C-DAC's AI Service Provider RFE?", "form": {}},
+ {"id": "G10", "pack": "cdac_asp", "question": "What minimum AI compute capacity must a bidder have installed or be setting up at a single data centre?", "form": {}},
+ {"id": "G11", "pack": "cdac_asp", "question": "How many completed Government projects earn full marks for previous similar experience?", "form": {}},
+ {"id": "G12", "pack": "cdac_asp", "question": "What minimum value of similar works must a bidder have completed to be eligible for the AI Service Provider RFE?", "form": {}}
+]

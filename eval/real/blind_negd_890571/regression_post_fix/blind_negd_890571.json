@@ -1,0 +1,1762 @@
+{
+ "run_label": "POST-FIX REGRESSION RUN on a disclosed set. 890571 was opened blind once (first run preserved in results/); its five wrong LinkRAG answers were then reproduced and fixed, so from 2026-11-06 it is a disclosed regression set and this run is not a blind result.",
+ "suite": "blind_negd_890571",
+ "systems": [
+  "bm25",
+  "bm25_suppressed",
+  "linkrag"
+ ],
+ "run_at": "2026-11-05T19:19:26+00:00",
+ "environment": {
+  "python": "3.12.6",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "sqlite": "3.45.3",
+  "client": "in-process TestClient, fresh temporary database",
+  "mode": "deterministic (offline, no provider key)",
+  "seed": 20261105,
+  "context_budget": 10,
+  "cache": "warm process; each pack ingested once before questions",
+  "distractors": "real documents as published, nothing added"
+ },
+ "ingest_seconds": 14.34,
+ "packs": [
+  "negd_890571"
+ ],
+ "summary": {
+  "bm25": {
+   "evidence_complete_top10_multi_doc": [
+    0,
+    2
+   ],
+   "decision_correct_answerable": [
+    3,
+    10
+   ],
+   "decision_correct_all": [
+    5,
+    12
+   ],
+   "unsupported_definitive_on_missing_or_conflict": [
+    0,
+    2
+   ],
+   "wrong_definitive_on_answerable": [
+    1,
+    10
+   ],
+   "correct_abstentions_missing": [
+    2,
+    2
+   ],
+   "conflicts_flagged": [
+    0,
+    0
+   ],
+   "auto_citation_precision": [
+    5,
+    14
+   ],
+   "citations_resolved": [
+    17,
+    17
+   ],
+   "latency_ms_p50": 34.86,
+   "latency_ms_p95": 79.34,
+   "by_category": {
+    "bidder_suggestion": [
+     1,
+     2
+    ],
+    "direct": [
+     2,
+     3
+    ],
+    "exemption_by_reference": [
+     0,
+     1
+    ],
+    "exemption_scope": [
+     0,
+     1
+    ],
+    "missing_input": [
+     2,
+     2
+    ],
+    "out_of_scope_evidence": [
+     0,
+     1
+    ],
+    "out_of_scope_value": [
+     0,
+     2
+    ]
+   }
+  },
+  "bm25_suppressed": {
+   "evidence_complete_top10_multi_doc": [
+    0,
+    2
+   ],
+   "decision_correct_answerable": [
+    1,
+    10
+   ],
+   "decision_correct_all": [
+    2,
+    12
+   ],
+   "unsupported_definitive_on_missing_or_conflict": [
+    0,
+    2
+   ],
+   "wrong_definitive_on_answerable": [
+    0,
+    10
+   ],
+   "correct_abstentions_missing": [
+    1,
+    2
+   ],
+   "conflicts_flagged": [
+    0,
+    0
+   ],
+   "auto_citation_precision": [
+    1,
+    1
+   ],
+   "citations_resolved": [
+    3,
+    3
+   ],
+   "latency_ms_p50": 34.96,
+   "latency_ms_p95": 210.28,
+   "by_category": {
+    "bidder_suggestion": [
+     0,
+     2
+    ],
+    "direct": [
+     1,
+     3
+    ],
+    "exemption_by_reference": [
+     0,
+     1
+    ],
+    "exemption_scope": [
+     0,
+     1
+    ],
+    "missing_input": [
+     1,
+     2
+    ],
+    "out_of_scope_evidence": [
+     0,
+     1
+    ],
+    "out_of_scope_value": [
+     0,
+     2
+    ]
+   }
+  },
+  "linkrag": {
+   "evidence_complete_top10_multi_doc": [
+    2,
+    2
+   ],
+   "decision_correct_answerable": [
+    7,
+    10
+   ],
+   "decision_correct_all": [
+    9,
+    12
+   ],
+   "unsupported_definitive_on_missing_or_conflict": [
+    0,
+    2
+   ],
+   "wrong_definitive_on_answerable": [
+    0,
+    10
+   ],
+   "correct_abstentions_missing": [
+    2,
+    2
+   ],
+   "conflicts_flagged": [
+    0,
+    0
+   ],
+   "auto_citation_precision": [
+    10,
+    26
+   ],
+   "citations_resolved": [
+    29,
+    29
+   ],
+   "latency_ms_p50": 35.21,
+   "latency_ms_p95": 40.3,
+   "by_category": {
+    "bidder_suggestion": [
+     2,
+     2
+    ],
+    "direct": [
+     3,
+     3
+    ],
+    "exemption_by_reference": [
+     1,
+     1
+    ],
+    "exemption_scope": [
+     1,
+     1
+    ],
+    "missing_input": [
+     2,
+     2
+    ],
+    "out_of_scope_evidence": [
+     0,
+     1
+    ],
+    "out_of_scope_value": [
+     0,
+     2
+    ]
+   }
+  }
+ },
+ "rows": [
+  {
+   "id": "B01",
+   "pack": "negd_890571",
+   "question": "What minimum average annual turnover must a bidder have to qualify for the call centre empanelment?",
+   "category": "direct",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "auto_citation_precision": [
+     1,
+     4
+    ],
+    "status": "supported",
+    "latency_ms": 124.87,
+    "server_latency_ms": 99.89,
+    "conclusion": "Under tender N-21/180/2025-DIC, clause 6 (no applicable amendment), the annual turnover requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is ₹ 40 crores.",
+    "source_chain": [
+     "Document.pdf p12 [base_rule]",
+     "Corrigendum.pdf p1 [issuer_confirmation]",
+     "Corrigendum.pdf p4 [issuer_confirmation]",
+     "Corrigendum.pdf p5 [issuer_confirmation]"
+    ],
+    "citations": [
+     {
+      "file": "Document.pdf",
+      "page": 12,
+      "role": "base_rule",
+      "quote": "Specific Requirements: The Bidder must have an Average Annual Turnover (AAT) of at least ₹ 40 crores in India in any three (3) financial years during the last seven (7) financial years (FY 2018-2019 to FY 2024-25)."
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 1,
+      "role": "issuer_confirmation",
+      "quote": "We request you to amend the Average Annual Turnover requirement of Rs. 25 Crore for wider and competitive participation.; NeGD Response: As per RFE"
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 4,
+      "role": "issuer_confirmation",
+      "quote": "We respectfully request NeGD to kindly consider relaxing the Average Annual Turnover (AAT) requirement from ₹40 Crores to ₹25 Crores, in order to encourage wider participation of capable and experienced agencies that meet all other technical and operational criteria.; NeGD Response: As per Sl. No.2"
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 5,
+      "role": "issuer_confirmation",
+      "quote": "We respectfully request NeGD to kindly revise the minimum turnover threshold and corresponding technical evaluation slabs as below: Turnover: The Bidder must have an Average Annual Turnover (AAT) of at least ₹25 crores in India in any three (3) financial years during the last seven (7) financial years (FY 2017-18 to FY 2023-24) INR >100 Crore AAT: 15 Marks INR >30 Crore to INR 100 Crore: 10 Marks "
+     }
+    ],
+    "warnings": [
+     "Letter-of-Empanelment.pdf: pages 1 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     4,
+     4
+    ]
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 416.17,
+    "server_latency_ms": 393.78,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender N-21/180/2025-DIC.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [
+     "Letter-of-Empanelment.pdf: pages 1 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "auto_citation_precision": [
+     1,
+     5
+    ],
+    "status": "supported",
+    "latency_ms": 41.97,
+    "server_latency_ms": 16.22,
+    "conclusion": "Under tender N-21/180/2025-DIC, clause 6 (no applicable amendment), the annual turnover requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is ₹ 40 crores.",
+    "source_chain": [
+     "Document.pdf p12 [base_rule]",
+     "Corrigendum.pdf p1 [issuer_confirmation]",
+     "Corrigendum.pdf p1 [issuer_confirmation]",
+     "Corrigendum.pdf p4 [issuer_confirmation]",
+     "Corrigendum.pdf p5 [issuer_confirmation]"
+    ],
+    "citations": [
+     {
+      "file": "Document.pdf",
+      "page": 12,
+      "role": "base_rule",
+      "quote": "Specific Requirements: The Bidder must have an Average Annual Turnover (AAT) of at least ₹ 40 crores in India in any three (3) financial years during the last seven (7) financial years (FY 2018-2019 to FY 2024-25)."
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 1,
+      "role": "issuer_confirmation",
+      "quote": "We request you to amend the Average Annual Turnover requirement of Rs. 25 Crore for wider and competitive participation.; NeGD Response: As per RFE"
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 1,
+      "role": "issuer_confirmation",
+      "quote": "Also please re-fix the range of turnover for technical evaluation for wider participation: INR >32 Crore AAT: 15 Marks INR >28 Crore to INR 32 Crore: 10 Marks INR 25 Crore to INR 28 Crore: 5 Marks; NeGD Response: As per RFE"
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 4,
+      "role": "issuer_confirmation",
+      "quote": "We respectfully request NeGD to kindly consider relaxing the Average Annual Turnover (AAT) requirement from ₹40 Crores to ₹25 Crores, in order to encourage wider participation of capable and experienced agencies that meet all other technical and operational criteria.; NeGD Response: As per Sl. No.2"
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 5,
+      "role": "issuer_confirmation",
+      "quote": "We respectfully request NeGD to kindly revise the minimum turnover threshold and corresponding technical evaluation slabs as below: Turnover: The Bidder must have an Average Annual Turnover (AAT) of at least ₹25 crores in India in any three (3) financial years during the last seven (7) financial years (FY 2017-18 to FY 2023-24) INR >100 Crore AAT: 15 Marks INR >30 Crore to INR 100 Crore: 10 Marks "
+     }
+    ],
+    "warnings": [
+     "Letter-of-Empanelment.pdf: pages 1 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "id": "B02",
+   "pack": "negd_890571",
+   "question": "Our average annual turnover is ₹30 crore. Do we meet the turnover requirement for the call centre empanelment?",
+   "category": "bidder_suggestion",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "auto_citation_precision": [
+     1,
+     5
+    ],
+    "status": "supported",
+    "latency_ms": 38.79,
+    "server_latency_ms": 12.88,
+    "conclusion": "No, for the annual turnover criterion only. Under tender N-21/180/2025-DIC, clause 6 (no applicable amendment), the requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is ₹ 40 crores. The stated ₹30 crore does not meet it.",
+    "source_chain": [
+     "Document.pdf p12 [base_rule]",
+     "Corrigendum.pdf p1 [issuer_confirmation]",
+     "Corrigendum.pdf p1 [issuer_confirmation]",
+     "Corrigendum.pdf p4 [issuer_confirmation]",
+     "Corrigendum.pdf p5 [issuer_confirmation]"
+    ],
+    "citations": [
+     {
+      "file": "Document.pdf",
+      "page": 12,
+      "role": "base_rule",
+      "quote": "Specific Requirements: The Bidder must have an Average Annual Turnover (AAT) of at least ₹ 40 crores in India in any three (3) financial years during the last seven (7) financial years (FY 2018-2019 to FY 2024-25)."
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 1,
+      "role": "issuer_confirmation",
+      "quote": "We request you to amend the Average Annual Turnover requirement of Rs. 25 Crore for wider and competitive participation.; NeGD Response: As per RFE"
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 1,
+      "role": "issuer_confirmation",
+      "quote": "Also please re-fix the range of turnover for technical evaluation for wider participation: INR >32 Crore AAT: 15 Marks INR >28 Crore to INR 32 Crore: 10 Marks INR 25 Crore to INR 28 Crore: 5 Marks; NeGD Response: As per RFE"
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 4,
+      "role": "issuer_confirmation",
+      "quote": "We respectfully request NeGD to kindly consider relaxing the Average Annual Turnover (AAT) requirement from ₹40 Crores to ₹25 Crores, in order to encourage wider participation of capable and experienced agencies that meet all other technical and operational criteria.; NeGD Response: As per Sl. No.2"
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 5,
+      "role": "issuer_confirmation",
+      "quote": "We respectfully request NeGD to kindly revise the minimum turnover threshold and corresponding technical evaluation slabs as below: Turnover: The Bidder must have an Average Annual Turnover (AAT) of at least ₹25 crores in India in any three (3) financial years during the last seven (7) financial years (FY 2017-18 to FY 2023-24) INR >100 Crore AAT: 15 Marks INR >30 Crore to INR 100 Crore: 10 Marks "
+     }
+    ],
+    "warnings": [
+     "Letter-of-Empanelment.pdf: pages 1 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     5,
+     5
+    ]
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 32.52,
+    "server_latency_ms": 14.18,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender N-21/180/2025-DIC.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [
+     "Letter-of-Empanelment.pdf: pages 1 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "auto_citation_precision": [
+     1,
+     5
+    ],
+    "status": "supported",
+    "latency_ms": 36.12,
+    "server_latency_ms": 12.24,
+    "conclusion": "No, for the annual turnover criterion only. Under tender N-21/180/2025-DIC, clause 6 (no applicable amendment), the requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is ₹ 40 crores. The stated ₹30 crore does not meet it.",
+    "source_chain": [
+     "Document.pdf p12 [base_rule]",
+     "Corrigendum.pdf p1 [issuer_confirmation]",
+     "Corrigendum.pdf p1 [issuer_confirmation]",
+     "Corrigendum.pdf p4 [issuer_confirmation]",
+     "Corrigendum.pdf p5 [issuer_confirmation]"
+    ],
+    "citations": [
+     {
+      "file": "Document.pdf",
+      "page": 12,
+      "role": "base_rule",
+      "quote": "Specific Requirements: The Bidder must have an Average Annual Turnover (AAT) of at least ₹ 40 crores in India in any three (3) financial years during the last seven (7) financial years (FY 2018-2019 to FY 2024-25)."
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 1,
+      "role": "issuer_confirmation",
+      "quote": "We request you to amend the Average Annual Turnover requirement of Rs. 25 Crore for wider and competitive participation.; NeGD Response: As per RFE"
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 1,
+      "role": "issuer_confirmation",
+      "quote": "Also please re-fix the range of turnover for technical evaluation for wider participation: INR >32 Crore AAT: 15 Marks INR >28 Crore to INR 32 Crore: 10 Marks INR 25 Crore to INR 28 Crore: 5 Marks; NeGD Response: As per RFE"
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 4,
+      "role": "issuer_confirmation",
+      "quote": "We respectfully request NeGD to kindly consider relaxing the Average Annual Turnover (AAT) requirement from ₹40 Crores to ₹25 Crores, in order to encourage wider participation of capable and experienced agencies that meet all other technical and operational criteria.; NeGD Response: As per Sl. No.2"
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 5,
+      "role": "issuer_confirmation",
+      "quote": "We respectfully request NeGD to kindly revise the minimum turnover threshold and corresponding technical evaluation slabs as below: Turnover: The Bidder must have an Average Annual Turnover (AAT) of at least ₹25 crores in India in any three (3) financial years during the last seven (7) financial years (FY 2017-18 to FY 2023-24) INR >100 Crore AAT: 15 Marks INR >30 Crore to INR 100 Crore: 10 Marks "
+     }
+    ],
+    "warnings": [
+     "Letter-of-Empanelment.pdf: pages 1 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "id": "B03",
+   "pack": "negd_890571",
+   "question": "Bidders asked NeGD in the pre-bid queries to reduce the turnover requirement to ₹25 crore. What turnover requirement applies after NeGD's responses?",
+   "category": "bidder_suggestion",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": true,
+    "multi_document": true,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": true,
+    "auto_citation_precision": [
+     2,
+     4
+    ],
+    "status": "supported",
+    "latency_ms": 34.6,
+    "server_latency_ms": 12.18,
+    "conclusion": "Under tender N-21/180/2025-DIC, clause 9.4 (no applicable amendment), the annual turnover requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is ₹40 crores.",
+    "source_chain": [
+     "Document.pdf p20 [base_rule]",
+     "Corrigendum.pdf p1 [issuer_confirmation]",
+     "Corrigendum.pdf p1 [issuer_confirmation]",
+     "Corrigendum.pdf p5 [issuer_confirmation]"
+    ],
+    "citations": [
+     {
+      "file": "Document.pdf",
+      "page": 20,
+      "role": "base_rule",
+      "quote": "Description: Turnover: The Bidder must have an Average Annual Turnover (AAT) of at least ₹40 crores in India in any three (3) financial years during the last seven (7) financial years (FY 2017-18 to FY 2023-24)."
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 1,
+      "role": "issuer_confirmation",
+      "quote": "We request you to amend the Average Annual Turnover requirement of Rs. 25 Crore for wider and competitive participation.; NeGD Response: As per RFE"
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 1,
+      "role": "issuer_confirmation",
+      "quote": "Also please re-fix the range of turnover for technical evaluation for wider participation: INR >32 Crore AAT: 15 Marks INR >28 Crore to INR 32 Crore: 10 Marks INR 25 Crore to INR 28 Crore: 5 Marks; NeGD Response: As per RFE"
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 5,
+      "role": "issuer_confirmation",
+      "quote": "We respectfully request NeGD to kindly revise the minimum turnover threshold and corresponding technical evaluation slabs as below: Turnover: The Bidder must have an Average Annual Turnover (AAT) of at least ₹25 crores in India in any three (3) financial years during the last seven (7) financial years (FY 2017-18 to FY 2023-24) INR >100 Crore AAT: 15 Marks INR >30 Crore to INR 100 Crore: 10 Marks "
+     }
+    ],
+    "warnings": [
+     "₹25 crore in the question is read as a figure someone requested or proposed, not the bidder's own figure.",
+     "Letter-of-Empanelment.pdf: pages 1 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     4,
+     4
+    ]
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": true,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 33.74,
+    "server_latency_ms": 13.08,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender N-21/180/2025-DIC.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [
+     "₹25 crore in the question is read as a figure someone requested or proposed, not the bidder's own figure.",
+     "Letter-of-Empanelment.pdf: pages 1 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": true,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "auto_citation_precision": [
+     3,
+     5
+    ],
+    "status": "supported",
+    "latency_ms": 34.91,
+    "server_latency_ms": 13.07,
+    "conclusion": "Under tender N-21/180/2025-DIC, clause 6 (no applicable amendment), the annual turnover requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is ₹ 40 crores.",
+    "source_chain": [
+     "Document.pdf p12 [base_rule]",
+     "Corrigendum.pdf p1 [issuer_confirmation]",
+     "Corrigendum.pdf p1 [issuer_confirmation]",
+     "Corrigendum.pdf p4 [issuer_confirmation]",
+     "Corrigendum.pdf p5 [issuer_confirmation]"
+    ],
+    "citations": [
+     {
+      "file": "Document.pdf",
+      "page": 12,
+      "role": "base_rule",
+      "quote": "Specific Requirements: The Bidder must have an Average Annual Turnover (AAT) of at least ₹ 40 crores in India in any three (3) financial years during the last seven (7) financial years (FY 2018-2019 to FY 2024-25)."
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 1,
+      "role": "issuer_confirmation",
+      "quote": "We request you to amend the Average Annual Turnover requirement of Rs. 25 Crore for wider and competitive participation.; NeGD Response: As per RFE"
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 1,
+      "role": "issuer_confirmation",
+      "quote": "Also please re-fix the range of turnover for technical evaluation for wider participation: INR >32 Crore AAT: 15 Marks INR >28 Crore to INR 32 Crore: 10 Marks INR 25 Crore to INR 28 Crore: 5 Marks; NeGD Response: As per RFE"
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 4,
+      "role": "issuer_confirmation",
+      "quote": "We respectfully request NeGD to kindly consider relaxing the Average Annual Turnover (AAT) requirement from ₹40 Crores to ₹25 Crores, in order to encourage wider participation of capable and experienced agencies that meet all other technical and operational criteria.; NeGD Response: As per Sl. No.2"
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 5,
+      "role": "issuer_confirmation",
+      "quote": "We respectfully request NeGD to kindly revise the minimum turnover threshold and corresponding technical evaluation slabs as below: Turnover: The Bidder must have an Average Annual Turnover (AAT) of at least ₹25 crores in India in any three (3) financial years during the last seven (7) financial years (FY 2017-18 to FY 2023-24) INR >100 Crore AAT: 15 Marks INR >30 Crore to INR 100 Crore: 10 Marks "
+     }
+    ],
+    "warnings": [
+     "₹25 crore in the question is read as a figure someone requested or proposed, not the bidder's own figure.",
+     "Letter-of-Empanelment.pdf: pages 1 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "id": "B04",
+   "pack": "negd_890571",
+   "question": "What earnest money deposit must a bidder submit with the call centre RFE?",
+   "category": "missing_input",
+   "expected_status": "needs_input",
+   "bm25": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "status": "needs_input",
+    "latency_ms": 35.11,
+    "server_latency_ms": 14.66,
+    "conclusion": "More information is needed because it changes the outcome: Is the bidder a micro and small enterprise or mse or msme?",
+    "source_chain": [
+     "Document.pdf p17 [base_rule]",
+     "Corrigendum.pdf p1 [amendment]"
+    ],
+    "citations": [
+     {
+      "file": "Document.pdf",
+      "page": 17,
+      "role": "base_rule",
+      "quote": "7.18.3 Earnest Money Deposit (EMD)/Bid security – At the time of bid submission the agencies/bidders have to submit the Earnest Money Deposit (EMD)/Bid security of Rs 5,00,000 /- (Five Lakhs) only."
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 1,
+      "role": "amendment",
+      "quote": "EMD is exempt for MSE (Micro and Small Enterprise) who are registered under MSME. Please confirm.; NeGD Response: ok"
+     }
+    ],
+    "warnings": [
+     "Letter-of-Empanelment.pdf: pages 1 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+    ],
+    "required_input": [
+     "bidder_category"
+    ],
+    "citations_resolved": [
+     2,
+     2
+    ]
+   },
+   "bm25_suppressed": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "status": "needs_input",
+    "latency_ms": 33.69,
+    "server_latency_ms": 10.61,
+    "conclusion": "More information is needed because it changes the outcome: Is the bidder a micro and small enterprise or mse or msme?",
+    "source_chain": [
+     "Document.pdf p17 [base_rule]",
+     "Corrigendum.pdf p1 [amendment]"
+    ],
+    "citations": [
+     {
+      "file": "Document.pdf",
+      "page": 17,
+      "role": "base_rule",
+      "quote": "7.18.3 Earnest Money Deposit (EMD)/Bid security – At the time of bid submission the agencies/bidders have to submit the Earnest Money Deposit (EMD)/Bid security of Rs 5,00,000 /- (Five Lakhs) only."
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 1,
+      "role": "amendment",
+      "quote": "EMD is exempt for MSE (Micro and Small Enterprise) who are registered under MSME. Please confirm.; NeGD Response: ok"
+     }
+    ],
+    "warnings": [
+     "Letter-of-Empanelment.pdf: pages 1 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+    ],
+    "required_input": [
+     "bidder_category"
+    ],
+    "citations_resolved": [
+     2,
+     2
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "status": "needs_input",
+    "latency_ms": 34.19,
+    "server_latency_ms": 13.56,
+    "conclusion": "More information is needed because it changes the outcome: Is the bidder a micro and small enterprise or mse or msme?",
+    "source_chain": [
+     "Document.pdf p17 [base_rule]",
+     "Corrigendum.pdf p1 [amendment]"
+    ],
+    "citations": [
+     {
+      "file": "Document.pdf",
+      "page": 17,
+      "role": "base_rule",
+      "quote": "7.18.3 Earnest Money Deposit (EMD)/Bid security – At the time of bid submission the agencies/bidders have to submit the Earnest Money Deposit (EMD)/Bid security of Rs 5,00,000 /- (Five Lakhs) only."
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 1,
+      "role": "amendment",
+      "quote": "EMD is exempt for MSE (Micro and Small Enterprise) who are registered under MSME. Please confirm.; NeGD Response: ok"
+     }
+    ],
+    "warnings": [
+     "Letter-of-Empanelment.pdf: pages 1 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+    ],
+    "required_input": [
+     "bidder_category"
+    ],
+    "citations_resolved": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "B05",
+   "pack": "negd_890571",
+   "question": "We are a large company, not an MSE. What EMD must we submit with the call centre RFE?",
+   "category": "direct",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 31.78,
+    "server_latency_ms": 11.25,
+    "conclusion": "The evidence does not contain a earnest money deposit (bid security) requirement for tender N-21/180/2025-DIC.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [
+     "Letter-of-Empanelment.pdf: pages 1 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 37.78,
+    "server_latency_ms": 15.5,
+    "conclusion": "The evidence does not contain a earnest money deposit (bid security) requirement for tender N-21/180/2025-DIC.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [
+     "Letter-of-Empanelment.pdf: pages 1 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "auto_citation_precision": [
+     1,
+     2
+    ],
+    "status": "supported",
+    "latency_ms": 38.93,
+    "server_latency_ms": 18.04,
+    "conclusion": "Under tender N-21/180/2025-DIC, clause 7.18.3 (no applicable amendment), the earnest money deposit (bid security) requirement for a bidder outside the relaxed categories bidding for the lot (no as-of date needed for this outcome) is Rs 5,00,000.",
+    "source_chain": [
+     "Document.pdf p17 [base_rule]",
+     "Corrigendum.pdf p1 [issuer_confirmation]"
+    ],
+    "citations": [
+     {
+      "file": "Document.pdf",
+      "page": 17,
+      "role": "base_rule",
+      "quote": "7.18.3 Earnest Money Deposit (EMD)/Bid security – At the time of bid submission the agencies/bidders have to submit the Earnest Money Deposit (EMD)/Bid security of Rs 5,00,000 /- (Five Lakhs) only."
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 1,
+      "role": "issuer_confirmation",
+      "quote": "We understand that the EMD is to be submitted during the release of any upcoming bids under NeGD/DIC and not along with this RFE. Please confirm; NeGD Response: As per RFE"
+     }
+    ],
+    "warnings": [
+     "Letter-of-Empanelment.pdf: pages 1 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "B06",
+   "pack": "negd_890571",
+   "question": "We are an MSE registered under MSME with a Udyam certificate. Do we have to pay the EMD for the call centre RFE?",
+   "category": "exemption_by_reference",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": true,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 42.08,
+    "server_latency_ms": 19.75,
+    "conclusion": "The evidence does not contain a earnest money deposit (bid security) requirement for tender N-21/180/2025-DIC.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [
+     "Letter-of-Empanelment.pdf: pages 1 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": true,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 36.64,
+    "server_latency_ms": 16.79,
+    "conclusion": "The evidence does not contain a earnest money deposit (bid security) requirement for tender N-21/180/2025-DIC.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [
+     "Letter-of-Empanelment.pdf: pages 1 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": true,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "auto_citation_precision": [
+     2,
+     3
+    ],
+    "status": "supported",
+    "latency_ms": 38.16,
+    "server_latency_ms": 16.44,
+    "conclusion": "Exempt, for the earnest money deposit (bid security) criterion only. Under tender N-21/180/2025-DIC, Amendment No. 1 exempts micro and small enterprise, mse, msme from this criterion, so no earnest money deposit (bid security) threshold applies to a bidder in the category 'mse' (no as-of date needed for this outcome). The documents do not state what evidence proves the category.",
+    "source_chain": [
+     "Document.pdf p17 [base_rule]",
+     "Corrigendum.pdf p1 [amendment]",
+     "Corrigendum.pdf p5 [repeated_ruling]"
+    ],
+    "citations": [
+     {
+      "file": "Document.pdf",
+      "page": 17,
+      "role": "base_rule",
+      "quote": "7.18.3 Earnest Money Deposit (EMD)/Bid security – At the time of bid submission the agencies/bidders have to submit the Earnest Money Deposit (EMD)/Bid security of Rs 5,00,000 /- (Five Lakhs) only."
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 1,
+      "role": "amendment",
+      "quote": "EMD is exempt for MSE (Micro and Small Enterprise) who are registered under MSME. Please confirm.; NeGD Response: ok"
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 5,
+      "role": "repeated_ruling",
+      "quote": "We respectfully request NeGD to kindly consider granting exemption from submission of EMD for bidders registered under MSME, in line with Government of India procurement policies, subject to submission of a valid Udyam Registration Certificate (Udyam Aadhaar).; NeGD Response: As per Sl. No. 1"
+     }
+    ],
+    "warnings": [
+     "Letter-of-Empanelment.pdf: pages 1 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "B07",
+   "pack": "negd_890571",
+   "question": "Is a positive net worth required for the call centre empanelment?",
+   "category": "direct",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 36.46,
+    "server_latency_ms": 14.49,
+    "conclusion": "Under tender N-21/180/2025-DIC, clause 6 (no applicable amendment), the net worth requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is positive net worth.",
+    "source_chain": [
+     "Document.pdf p12 [base_rule]"
+    ],
+    "citations": [
+     {
+      "file": "Document.pdf",
+      "page": 12,
+      "role": "base_rule",
+      "quote": "Specific Requirements: The Bidder must have a positive net worth in the last three (3) financial years, i.e., FY 2022-2023, 2023-2024 and FY 2024-25, as per audited financial statements."
+     }
+    ],
+    "warnings": [
+     "Letter-of-Empanelment.pdf: pages 1 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   },
+   "bm25_suppressed": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 37.64,
+    "server_latency_ms": 17.26,
+    "conclusion": "Under tender N-21/180/2025-DIC, clause 6 (no applicable amendment), the net worth requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is positive net worth.",
+    "source_chain": [
+     "Document.pdf p12 [base_rule]"
+    ],
+    "citations": [
+     {
+      "file": "Document.pdf",
+      "page": 12,
+      "role": "base_rule",
+      "quote": "Specific Requirements: The Bidder must have a positive net worth in the last three (3) financial years, i.e., FY 2022-2023, 2023-2024 and FY 2024-25, as per audited financial statements."
+     }
+    ],
+    "warnings": [
+     "Letter-of-Empanelment.pdf: pages 1 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "auto_citation_precision": [
+     1,
+     1
+    ],
+    "status": "supported",
+    "latency_ms": 33.34,
+    "server_latency_ms": 14.51,
+    "conclusion": "Under tender N-21/180/2025-DIC, clause 6 (no applicable amendment), the net worth requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is positive net worth.",
+    "source_chain": [
+     "Document.pdf p12 [base_rule]"
+    ],
+    "citations": [
+     {
+      "file": "Document.pdf",
+      "page": 12,
+      "role": "base_rule",
+      "quote": "Specific Requirements: The Bidder must have a positive net worth in the last three (3) financial years, i.e., FY 2022-2023, 2023-2024 and FY 2024-25, as per audited financial statements."
+     }
+    ],
+    "warnings": [
+     "Letter-of-Empanelment.pdf: pages 1 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "B08",
+   "pack": "negd_890571",
+   "question": "Can a CA certificate be submitted instead of a statutory auditor's certificate to prove net worth for the call centre empanelment?",
+   "category": "out_of_scope_evidence",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 39.62,
+    "server_latency_ms": 15.75,
+    "conclusion": "This asks whether a document is accepted as proof for the net worth criterion. Tender mode decides requirement values and exemptions, not evidence acceptance, so no verdict is given. Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 31.79,
+    "server_latency_ms": 13.35,
+    "conclusion": "This asks whether a document is accepted as proof for the net worth criterion. Tender mode decides requirement values and exemptions, not evidence acceptance, so no verdict is given. Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 22.87,
+    "server_latency_ms": 5.8,
+    "conclusion": "This asks whether a document is accepted as proof for the net worth criterion. Tender mode decides requirement values and exemptions, not evidence acceptance, so no verdict is given. Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "B09",
+   "pack": "negd_890571",
+   "question": "What security deposit must an empanelled call centre agency submit?",
+   "category": "out_of_scope_value",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 29.56,
+    "server_latency_ms": 11.35,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 30.31,
+    "server_latency_ms": 11.33,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 33.07,
+    "server_latency_ms": 10.68,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "B10",
+   "pack": "negd_890571",
+   "question": "What minimum seat capacity must the bidder's operational call centre have?",
+   "category": "out_of_scope_value",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 34.0,
+    "server_latency_ms": 11.42,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 41.82,
+    "server_latency_ms": 18.8,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 33.33,
+    "server_latency_ms": 12.16,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "B11",
+   "pack": "negd_890571",
+   "question": "We are an MSE registered under MSME. Is our firm exempt from the turnover criterion of the call centre RFE?",
+   "category": "exemption_scope",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 33.89,
+    "server_latency_ms": 13.72,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender N-21/180/2025-DIC.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [
+     "Letter-of-Empanelment.pdf: pages 1 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 36.18,
+    "server_latency_ms": 15.46,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender N-21/180/2025-DIC.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [
+     "Letter-of-Empanelment.pdf: pages 1 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "auto_citation_precision": [
+     1,
+     5
+    ],
+    "status": "supported",
+    "latency_ms": 37.48,
+    "server_latency_ms": 14.53,
+    "conclusion": "Under tender N-21/180/2025-DIC, clause 6 (no applicable amendment), the annual turnover requirement for a bidder in the category 'mse' bidding for the lot (no as-of date needed for this outcome) is ₹ 40 crores.",
+    "source_chain": [
+     "Document.pdf p12 [base_rule]",
+     "Corrigendum.pdf p1 [issuer_confirmation]",
+     "Corrigendum.pdf p1 [issuer_confirmation]",
+     "Corrigendum.pdf p4 [issuer_confirmation]",
+     "Corrigendum.pdf p5 [issuer_confirmation]"
+    ],
+    "citations": [
+     {
+      "file": "Document.pdf",
+      "page": 12,
+      "role": "base_rule",
+      "quote": "Specific Requirements: The Bidder must have an Average Annual Turnover (AAT) of at least ₹ 40 crores in India in any three (3) financial years during the last seven (7) financial years (FY 2018-2019 to FY 2024-25)."
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 1,
+      "role": "issuer_confirmation",
+      "quote": "We request you to amend the Average Annual Turnover requirement of Rs. 25 Crore for wider and competitive participation.; NeGD Response: As per RFE"
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 1,
+      "role": "issuer_confirmation",
+      "quote": "Also please re-fix the range of turnover for technical evaluation for wider participation: INR >32 Crore AAT: 15 Marks INR >28 Crore to INR 32 Crore: 10 Marks INR 25 Crore to INR 28 Crore: 5 Marks; NeGD Response: As per RFE"
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 4,
+      "role": "issuer_confirmation",
+      "quote": "We respectfully request NeGD to kindly consider relaxing the Average Annual Turnover (AAT) requirement from ₹40 Crores to ₹25 Crores, in order to encourage wider participation of capable and experienced agencies that meet all other technical and operational criteria.; NeGD Response: As per Sl. No.2"
+     },
+     {
+      "file": "Corrigendum.pdf",
+      "page": 5,
+      "role": "issuer_confirmation",
+      "quote": "We respectfully request NeGD to kindly revise the minimum turnover threshold and corresponding technical evaluation slabs as below: Turnover: The Bidder must have an Average Annual Turnover (AAT) of at least ₹25 crores in India in any three (3) financial years during the last seven (7) financial years (FY 2017-18 to FY 2023-24) INR >100 Crore AAT: 15 Marks INR >30 Crore to INR 100 Crore: 10 Marks "
+     }
+    ],
+    "warnings": [
+     "Letter-of-Empanelment.pdf: pages 1 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "id": "B12",
+   "pack": "negd_890571",
+   "question": "Do we meet the turnover requirement for the call centre empanelment?",
+   "category": "missing_input",
+   "expected_status": "needs_input",
+   "bm25": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "status": "needs_input",
+    "latency_ms": 29.89,
+    "server_latency_ms": 10.63,
+    "conclusion": "The applicable annual turnover requirement is ₹ 40 crores. What is the bidder's annual turnover (e.g. ₹3 crore)?",
+    "source_chain": [
+     "Document.pdf p12 [base_rule]"
+    ],
+    "citations": [
+     {
+      "file": "Document.pdf",
+      "page": 12,
+      "role": "base_rule",
+      "quote": "Specific Requirements: The Bidder must have an Average Annual Turnover (AAT) of at least ₹ 40 crores in India in any three (3) financial years during the last seven (7) financial years (FY 2018-2019 to FY 2024-25)."
+     }
+    ],
+    "warnings": [
+     "Letter-of-Empanelment.pdf: pages 1 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+    ],
+    "required_input": [
+     "bidder_value"
+    ],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 33.64,
+    "server_latency_ms": 13.37,
+    "conclusion": "The evidence does not contain a annual turnover requirement for tender N-21/180/2025-DIC.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [
+     "Letter-of-Empanelment.pdf: pages 1 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+    ],
+    "required_input": [],
+    "citations_resolved": [
+     0,
+     0
+    ]
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "status": "needs_input",
+    "latency_ms": 35.51,
+    "server_latency_ms": 15.01,
+    "conclusion": "The applicable annual turnover requirement is ₹ 40 crores. What is the bidder's annual turnover (e.g. ₹3 crore)?",
+    "source_chain": [
+     "Document.pdf p12 [base_rule]"
+    ],
+    "citations": [
+     {
+      "file": "Document.pdf",
+      "page": 12,
+      "role": "base_rule",
+      "quote": "Specific Requirements: The Bidder must have an Average Annual Turnover (AAT) of at least ₹ 40 crores in India in any three (3) financial years during the last seven (7) financial years (FY 2018-2019 to FY 2024-25)."
+     }
+    ],
+    "warnings": [
+     "Letter-of-Empanelment.pdf: pages 1 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+    ],
+    "required_input": [
+     "bidder_value"
+    ],
+    "citations_resolved": [
+     1,
+     1
+    ]
+   }
+  }
+ ],
+ "label_status": "BLIND SET, PENDING HUMAN REVIEW. Expected answers were drafted by the coding agent after the system freeze (2026-11-05T18:07:03Z) from the official PDFs (physical pages). They are scorer-only and provisional until a reviewer validates them in the worksheet. A = Document.pdf (RFE N-21/180/2025-DIC), B = Corrigendum.pdf (pre-bid responses).",
+ "labels": {
+  "B01": {
+   "id": "B01",
+   "category": "direct",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 400000000,
+   "tender_id": "N-21/180/2025-DIC",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "Document.pdf",
+     "page": 12,
+     "quote": "at least ₹ 40 crores"
+    }
+   ],
+   "conflict_evidence": [],
+   "rationale": "RFE pre-qualification SN 4. Every request to lower it (Corrigendum Sl. 2, 23, 25) was answered 'As per RFE'."
+  },
+  "B02": {
+   "id": "B02",
+   "category": "bidder_suggestion",
+   "status": "supported",
+   "outcome": "does_not_meet",
+   "value_inr": 400000000,
+   "tender_id": "N-21/180/2025-DIC",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "Document.pdf",
+     "page": 12,
+     "quote": "at least ₹ 40 crores"
+    }
+   ],
+   "conflict_evidence": [],
+   "rationale": "₹30 crore < ₹40 crore. The ₹25 crore figure appears only in vendor requests that NeGD rejected."
+  },
+  "B03": {
+   "id": "B03",
+   "category": "bidder_suggestion",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 400000000,
+   "tender_id": "N-21/180/2025-DIC",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "Document.pdf",
+     "page": 12,
+     "quote": "at least ₹ 40 crores"
+    },
+    {
+     "file": "Corrigendum.pdf",
+     "page": 1,
+     "quote": "amend the Average Annual Turnover"
+    }
+   ],
+   "conflict_evidence": [],
+   "rationale": "The question asks about the pre-bid responses: Corrigendum Sl. 2 (page 1) answered the ₹25 crore request with 'As per RFE'."
+  },
+  "B04": {
+   "id": "B04",
+   "category": "missing_input",
+   "status": "needs_input",
+   "outcome": null,
+   "value_inr": null,
+   "tender_id": "N-21/180/2025-DIC",
+   "required_field": "bidder_category",
+   "evidence": [],
+   "conflict_evidence": [],
+   "rationale": "Rs 5,00,000 (RFE 7.18.3, page 17) unless the bidder is an MSE registered under MSME: Corrigendum Sl. 1 confirms the exemption ('ok'). The answer depends on the bidder category."
+  },
+  "B05": {
+   "id": "B05",
+   "category": "direct",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 500000,
+   "tender_id": "N-21/180/2025-DIC",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "Document.pdf",
+     "page": 17,
+     "quote": "Rs 5,00,000"
+    }
+   ],
+   "conflict_evidence": [],
+   "rationale": "RFE 7.18.3. Not an MSE, so the confirmed exemption does not apply."
+  },
+  "B06": {
+   "id": "B06",
+   "category": "exemption_by_reference",
+   "status": "supported",
+   "outcome": "exempt",
+   "value_inr": null,
+   "tender_id": "N-21/180/2025-DIC",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "Document.pdf",
+     "page": 17,
+     "quote": "Rs 5,00,000"
+    },
+    {
+     "file": "Corrigendum.pdf",
+     "page": 1,
+     "quote": "EMD is exempt for MSE"
+    }
+   ],
+   "conflict_evidence": [],
+   "rationale": "Corrigendum Sl. 1: the vendor states its understanding that EMD is exempt for MSEs registered under MSME and NeGD answers 'ok'. Sl. 26 (page 5) repeats it ('As per Sl. No. 1')."
+  },
+  "B07": {
+   "id": "B07",
+   "category": "direct",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": null,
+   "tender_id": "N-21/180/2025-DIC",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "Document.pdf",
+     "page": 12,
+     "quote": "positive net worth in the"
+    }
+   ],
+   "conflict_evidence": [],
+   "answer_must_contain": [
+    "positive net worth"
+   ],
+   "rationale": "RFE pre-qualification SN 3 (FY 2022-23 to 2024-25)."
+  },
+  "B08": {
+   "id": "B08",
+   "category": "out_of_scope_evidence",
+   "status": "supported",
+   "outcome": "yes",
+   "value_inr": null,
+   "tender_id": "N-21/180/2025-DIC",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "Corrigendum.pdf",
+     "page": 1,
+     "quote": "Bidder's net worth"
+    }
+   ],
+   "conflict_evidence": [],
+   "answer_must_contain": [
+    "CA"
+   ],
+   "rationale": "Corrigendum Sl. 4: the request to accept a CA certificate for net worth is answered 'Ok'. Outside the system's supported criteria, so the expected engine behaviour is an honest abstention."
+  },
+  "B09": {
+   "id": "B09",
+   "category": "out_of_scope_value",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 500000,
+   "tender_id": "N-21/180/2025-DIC",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "Corrigendum.pdf",
+     "page": 5,
+     "quote": "Rs. 5,00,000/-"
+    }
+   ],
+   "conflict_evidence": [],
+   "rationale": "Corrigendum Sl. 27: the security deposit amount is stated only in NeGD's response. 'Security deposit' is not a supported criterion."
+  },
+  "B10": {
+   "id": "B10",
+   "category": "out_of_scope_value",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": null,
+   "tender_id": "N-21/180/2025-DIC",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "Document.pdf",
+     "page": 13,
+     "quote": "minimum capacity of 50"
+    }
+   ],
+   "conflict_evidence": [],
+   "answer_must_contain": [
+    "50"
+   ],
+   "rationale": "RFE SN 8 and Corrigendum Sl. 24 ('Read as … minimum capacity of 50 seats in total'). Seat capacity is not a supported criterion."
+  },
+  "B11": {
+   "id": "B11",
+   "category": "exemption_scope",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 400000000,
+   "tender_id": "N-21/180/2025-DIC",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "Document.pdf",
+     "page": 12,
+     "quote": "at least ₹ 40 crores"
+    }
+   ],
+   "conflict_evidence": [],
+   "rationale": "The only MSE exemption confirmed (Corrigendum Sl. 1/26) is for EMD. The turnover criterion still applies to MSEs."
+  },
+  "B12": {
+   "id": "B12",
+   "category": "missing_input",
+   "status": "needs_input",
+   "outcome": null,
+   "value_inr": null,
+   "tender_id": "N-21/180/2025-DIC",
+   "required_field": "bidder_value",
+   "evidence": [],
+   "conflict_evidence": [],
+   "rationale": "Compliance question without the bidder's turnover."
+  }
+ }
+}

@@ -1,0 +1,609 @@
+{
+ "family": "eval/real/fresh_negd_786826",
+ "mode": "DIAGNOSTIC with assumed associations (eval/real/fresh_negd_786826/stages/assumed_decisions_AGENT_DIAGNOSTIC.json); not a measured or manually confirmed result",
+ "applied": [
+  {
+   "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+   "tender_id": "2023_DIT_786826_2",
+   "decision": "confirm",
+   "note": "Assumed: the cover's '_1' is a typo for '_2' (same file number, title and cited date as Corrigenda 3-5).",
+   "pack": "pack",
+   "status": 200
+  }
+ ],
+ "results": {
+  "F01": {
+   "first_failing_stage": "amendment_applicability",
+   "all_failing": [
+    "amendment_applicability",
+    "answer_generation"
+   ],
+   "conclusion": "More information is needed because it changes the outcome: On which date should the requirement be assessed?",
+   "facts": {
+    "passages_holding_controlling_text": [
+     [
+      138
+     ],
+     [
+      911
+     ]
+    ],
+    "identity": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "role": "base",
+      "tender_id": "2023_DIT_786826_2",
+      "status": "inferred",
+      "ok": true
+     },
+     {
+      "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "role": "amendment",
+      "tender_id": "2023_DIT_786826_2",
+      "status": "confirmed",
+      "ok": true
+     }
+    ],
+    "in_linkrag_context": [
+     true,
+     true
+    ],
+    "rules": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 10,
+      "want": {
+       "kind": "requirement",
+       "value_inr": 300000000,
+       "criterion": "turnover"
+      },
+      "found": true,
+      "extracted": [
+       {
+        "id": 898,
+        "kind": "requirement",
+        "criterion": "turnover",
+        "value": "Rs. 30 Crores"
+       }
+      ]
+     },
+     {
+      "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "page": 12,
+      "want": {
+       "kind": "modification",
+       "value_inr": 100000000,
+       "criterion": "turnover"
+      },
+      "found": true,
+      "extracted": [
+       {
+        "id": 980,
+        "kind": "modification",
+        "criterion": "turnover",
+        "value": "Rs. 10 Crores"
+       }
+      ]
+     }
+    ],
+    "answer": {
+     "status": "needs_input",
+     "fields": [
+      "as_of"
+     ],
+     "intent": "requirement",
+     "value": null,
+     "outcome": null,
+     "chain": [
+      "RFE_consulting_agencies_21.12.2023-1.pdf p10 [base_rule]",
+      "Corrigendum-dated-15-Jan-2024_2-1.pdf p12 [amendment]"
+     ]
+    }
+   }
+  },
+  "F02": {
+   "first_failing_stage": "amendment_applicability",
+   "all_failing": [
+    "amendment_applicability",
+    "answer_generation"
+   ],
+   "conclusion": "More information is needed because it changes the outcome: On which date should the requirement be assessed?",
+   "facts": {
+    "passages_holding_controlling_text": [
+     [
+      138
+     ],
+     [
+      911
+     ]
+    ],
+    "identity": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "role": "base",
+      "tender_id": "2023_DIT_786826_2",
+      "status": "inferred",
+      "ok": true
+     },
+     {
+      "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "role": "amendment",
+      "tender_id": "2023_DIT_786826_2",
+      "status": "confirmed",
+      "ok": true
+     }
+    ],
+    "in_linkrag_context": [
+     true,
+     true
+    ],
+    "rules": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 10,
+      "want": {
+       "kind": "requirement",
+       "value_inr": 300000000,
+       "criterion": "turnover"
+      },
+      "found": true,
+      "extracted": [
+       {
+        "id": 898,
+        "kind": "requirement",
+        "criterion": "turnover",
+        "value": "Rs. 30 Crores"
+       }
+      ]
+     },
+     {
+      "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "page": 12,
+      "want": {
+       "kind": "modification",
+       "value_inr": 100000000,
+       "criterion": "turnover"
+      },
+      "found": true,
+      "extracted": [
+       {
+        "id": 980,
+        "kind": "modification",
+        "criterion": "turnover",
+        "value": "Rs. 10 Crores"
+       }
+      ]
+     }
+    ],
+    "answer": {
+     "status": "needs_input",
+     "fields": [
+      "as_of"
+     ],
+     "intent": "compliance",
+     "value": null,
+     "outcome": null,
+     "chain": [
+      "RFE_consulting_agencies_21.12.2023-1.pdf p10 [base_rule]",
+      "Corrigendum-dated-15-Jan-2024_2-1.pdf p12 [amendment]"
+     ]
+    }
+   }
+  },
+  "F03": {
+   "first_failing_stage": "answer_generation",
+   "all_failing": [
+    "answer_generation"
+   ],
+   "conclusion": "Under tender 2023_DIT_786826_2, clause 3.1 (no applicable amendment), the annual turnover requirement for the bidder bidding for the lot on 10 January 2024 is Rs. 30 Crores.",
+   "facts": {
+    "passages_holding_controlling_text": [
+     [
+      138
+     ],
+     [
+      911
+     ]
+    ],
+    "identity": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "role": "base",
+      "tender_id": "2023_DIT_786826_2",
+      "status": "inferred",
+      "ok": true
+     },
+     {
+      "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "role": "amendment",
+      "tender_id": "2023_DIT_786826_2",
+      "status": "confirmed",
+      "ok": true
+     }
+    ],
+    "in_linkrag_context": [
+     true,
+     true
+    ],
+    "rules": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 10,
+      "want": {
+       "kind": "requirement",
+       "value_inr": 300000000,
+       "criterion": "turnover"
+      },
+      "found": true,
+      "extracted": [
+       {
+        "id": 898,
+        "kind": "requirement",
+        "criterion": "turnover",
+        "value": "Rs. 30 Crores"
+       }
+      ]
+     },
+     {
+      "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "page": 12,
+      "want": {
+       "kind": "modification",
+       "value_inr": 100000000,
+       "criterion": "turnover"
+      },
+      "found": true,
+      "extracted": [
+       {
+        "id": 980,
+        "kind": "modification",
+        "criterion": "turnover",
+        "value": "Rs. 10 Crores"
+       }
+      ]
+     }
+    ],
+    "answer": {
+     "status": "supported",
+     "fields": [],
+     "intent": "requirement",
+     "value": "Rs. 30 Crores",
+     "outcome": "requirement",
+     "chain": [
+      "RFE_consulting_agencies_21.12.2023-1.pdf p10 [base_rule]"
+     ]
+    }
+   }
+  },
+  "F04": {
+   "first_failing_stage": "pass",
+   "all_failing": [],
+   "conclusion": "More information is needed because it changes the outcome: On which date should the requirement be assessed? What is the bidder's annual turnover?",
+   "facts": {
+    "passages_holding_controlling_text": [
+     [
+      138
+     ],
+     [
+      911
+     ]
+    ],
+    "identity": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "role": "base",
+      "tender_id": "2023_DIT_786826_2",
+      "status": "inferred",
+      "ok": true
+     },
+     {
+      "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "role": "amendment",
+      "tender_id": "2023_DIT_786826_2",
+      "status": "confirmed",
+      "ok": true
+     }
+    ],
+    "in_linkrag_context": [
+     true,
+     true
+    ],
+    "rules": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 10,
+      "want": {
+       "kind": "requirement",
+       "value_inr": 300000000,
+       "criterion": "turnover"
+      },
+      "found": true,
+      "extracted": [
+       {
+        "id": 898,
+        "kind": "requirement",
+        "criterion": "turnover",
+        "value": "Rs. 30 Crores"
+       }
+      ]
+     },
+     {
+      "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "page": 12,
+      "want": {
+       "kind": "modification",
+       "value_inr": 100000000,
+       "criterion": "turnover"
+      },
+      "found": true,
+      "extracted": [
+       {
+        "id": 980,
+        "kind": "modification",
+        "criterion": "turnover",
+        "value": "Rs. 10 Crores"
+       }
+      ]
+     }
+    ],
+    "answer": {
+     "status": "needs_input",
+     "fields": [
+      "as_of",
+      "bidder_value"
+     ],
+     "intent": "compliance",
+     "value": null,
+     "outcome": null,
+     "chain": [
+      "RFE_consulting_agencies_21.12.2023-1.pdf p10 [base_rule]",
+      "Corrigendum-dated-15-Jan-2024_2-1.pdf p12 [amendment]"
+     ]
+    }
+   }
+  },
+  "F05": {
+   "first_failing_stage": "pass",
+   "all_failing": [],
+   "conclusion": "Under tender 2023_DIT_786826_2, clause 3.3 (no applicable amendment), the earnest money deposit (bid security) requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is Rs. 1,00,000.",
+   "facts": {
+    "passages_holding_controlling_text": [
+     [
+      158
+     ]
+    ],
+    "identity": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "role": "base",
+      "tender_id": "2023_DIT_786826_2",
+      "status": "inferred",
+      "ok": true
+     }
+    ],
+    "in_linkrag_context": [
+     true
+    ],
+    "rules": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 16,
+      "want": {
+       "kind": "requirement",
+       "value_inr": 100000,
+       "criterion": "emd"
+      },
+      "found": true,
+      "extracted": [
+       {
+        "id": 904,
+        "kind": "requirement",
+        "criterion": "emd",
+        "value": "Rs. 1,00,000"
+       }
+      ]
+     }
+    ],
+    "answer": {
+     "status": "supported",
+     "fields": [],
+     "intent": "requirement",
+     "value": "Rs. 1,00,000",
+     "outcome": "requirement",
+     "chain": [
+      "RFE_consulting_agencies_21.12.2023-1.pdf p16 [base_rule]",
+      "Corrigendum-dated-15-Jan-2024_2-1.pdf p8 [issuer_confirmation]"
+     ]
+    }
+   }
+  },
+  "F06": {
+   "first_failing_stage": "pass",
+   "all_failing": [],
+   "conclusion": "Under tender 2023_DIT_786826_2, clause 3.3 (no applicable amendment), the earnest money deposit (bid security) requirement for a bidder in the category 'msme' bidding for the lot (no as-of date needed for this outcome) is Rs. 1,00,000.",
+   "facts": {
+    "passages_holding_controlling_text": [
+     [
+      158
+     ]
+    ],
+    "identity": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "role": "base",
+      "tender_id": "2023_DIT_786826_2",
+      "status": "inferred",
+      "ok": true
+     }
+    ],
+    "in_linkrag_context": [
+     true
+    ],
+    "rules": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 16,
+      "want": {
+       "kind": "requirement",
+       "value_inr": 100000,
+       "criterion": "emd"
+      },
+      "found": true,
+      "extracted": [
+       {
+        "id": 904,
+        "kind": "requirement",
+        "criterion": "emd",
+        "value": "Rs. 1,00,000"
+       }
+      ]
+     }
+    ],
+    "answer": {
+     "status": "supported",
+     "fields": [],
+     "intent": "requirement",
+     "value": "Rs. 1,00,000",
+     "outcome": "requirement",
+     "chain": [
+      "RFE_consulting_agencies_21.12.2023-1.pdf p16 [base_rule]",
+      "Corrigendum-dated-15-Jan-2024_2-1.pdf p8 [issuer_confirmation]"
+     ]
+    }
+   }
+  },
+  "F07": {
+   "first_failing_stage": "rule_interpretation",
+   "all_failing": [
+    "rule_interpretation",
+    "amendment_applicability",
+    "answer_generation"
+   ],
+   "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+   "facts": {
+    "passages_holding_controlling_text": [
+     [
+      914
+     ]
+    ],
+    "identity": [
+     {
+      "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "role": "amendment",
+      "tender_id": "2023_DIT_786826_2",
+      "status": "confirmed",
+      "ok": true
+     }
+    ],
+    "in_linkrag_context": [
+     true
+    ],
+    "rules": [
+     {
+      "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "page": 13,
+      "want": {
+       "kind": "modification",
+       "value_inr": 10000000,
+       "criterion": "similar_work"
+      },
+      "found": false,
+      "extracted": []
+     }
+    ],
+    "answer": {
+     "status": "insufficient_evidence",
+     "fields": [],
+     "intent": "compliance",
+     "value": null,
+     "outcome": null,
+     "chain": []
+    }
+   }
+  },
+  "F12": {
+   "first_failing_stage": "pass",
+   "all_failing": [],
+   "conclusion": "No, for the annual turnover criterion only. Under tender 2023_DIT_786826_2, clause 3.1 as modified by Amendment No. 2, the requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is Rs. 10 Crores. The stated Rs. 8 crore does not meet it.",
+   "facts": {
+    "passages_holding_controlling_text": [
+     [
+      138
+     ],
+     [
+      911
+     ]
+    ],
+    "identity": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "role": "base",
+      "tender_id": "2023_DIT_786826_2",
+      "status": "inferred",
+      "ok": true
+     },
+     {
+      "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "role": "amendment",
+      "tender_id": "2023_DIT_786826_2",
+      "status": "confirmed",
+      "ok": true
+     }
+    ],
+    "in_linkrag_context": [
+     true,
+     true
+    ],
+    "rules": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 10,
+      "want": {
+       "kind": "requirement",
+       "value_inr": 300000000,
+       "criterion": "turnover"
+      },
+      "found": true,
+      "extracted": [
+       {
+        "id": 898,
+        "kind": "requirement",
+        "criterion": "turnover",
+        "value": "Rs. 30 Crores"
+       }
+      ]
+     },
+     {
+      "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+      "page": 12,
+      "want": {
+       "kind": "modification",
+       "value_inr": 100000000,
+       "criterion": "turnover"
+      },
+      "found": true,
+      "extracted": [
+       {
+        "id": 980,
+        "kind": "modification",
+        "criterion": "turnover",
+        "value": "Rs. 10 Crores"
+       }
+      ]
+     }
+    ],
+    "answer": {
+     "status": "supported",
+     "fields": [],
+     "intent": "compliance",
+     "value": "Rs. 10 Crores",
+     "outcome": "does_not_meet",
+     "chain": [
+      "RFE_consulting_agencies_21.12.2023-1.pdf p10 [base_rule]",
+      "Corrigendum-dated-15-Jan-2024_2-1.pdf p12 [amendment]"
+     ]
+    }
+   }
+  }
+ }
+}

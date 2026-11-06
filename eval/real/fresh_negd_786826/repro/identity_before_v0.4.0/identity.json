@@ -1,0 +1,176 @@
+{
+ "manifest": "eval/real/fresh_negd_786826/manifest.json",
+ "code": "snapshots/v0.4.0_pre_fresh",
+ "backend": "C:\\Users\\Dell\\OneDrive\\Desktop\\real\\snapshots\\v0.4.0_pre_fresh\\backend\\api.py",
+ "documents": [
+  {
+   "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+   "state": "ready",
+   "role": "base",
+   "tender_id": null,
+   "amendment_no": null,
+   "issue_date": "2023-12-21",
+   "tender_id_source": null,
+   "association": null
+  },
+  {
+   "file": "Corr-1_Notification-reg-bid-submission-date-1.pdf",
+   "state": "ready",
+   "role": "base",
+   "tender_id": null,
+   "amendment_no": null,
+   "issue_date": "2024-01-12",
+   "tender_id_source": null,
+   "association": null
+  },
+  {
+   "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+   "state": "partial",
+   "role": "annexure",
+   "tender_id": null,
+   "amendment_no": null,
+   "issue_date": null,
+   "tender_id_source": null,
+   "association": null
+  },
+  {
+   "file": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+   "state": "ready",
+   "role": "amendment",
+   "tender_id": "2023_DIT_786826_2",
+   "amendment_no": 3,
+   "issue_date": "2024-01-25",
+   "tender_id_source": null,
+   "association": null
+  },
+  {
+   "file": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+   "state": "ready",
+   "role": "amendment",
+   "tender_id": "2023_DIT_786826_2",
+   "amendment_no": 4,
+   "issue_date": "2024-01-29",
+   "tender_id_source": null,
+   "association": null
+  },
+  {
+   "file": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+   "state": "ready",
+   "role": "amendment",
+   "tender_id": "2023_DIT_786826_2",
+   "amendment_no": 5,
+   "issue_date": "2024-02-13",
+   "tender_id_source": null,
+   "association": null
+  },
+  {
+   "file": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+   "state": "partial",
+   "role": "annexure",
+   "tender_id": null,
+   "amendment_no": null,
+   "issue_date": null,
+   "tender_id_source": null,
+   "association": null
+  },
+  {
+   "file": "Office-Order_Revision-of-Rates-CPI_2026-1.pdf",
+   "state": "partial",
+   "role": null,
+   "tender_id": null,
+   "amendment_no": null,
+   "issue_date": null,
+   "tender_id_source": null,
+   "association": null
+  },
+  {
+   "file": "Office-Order_Revision-of-Rates.pdf",
+   "state": "partial",
+   "role": null,
+   "tender_id": null,
+   "amendment_no": null,
+   "issue_date": null,
+   "tender_id_source": null,
+   "association": null
+  }
+ ],
+ "criterion_rules": [
+  {
+   "id": 849,
+   "kind": "requirement",
+   "criterion": "turnover",
+   "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+   "page": 10,
+   "tender_id": null,
+   "value": "Rs. 30 Crores",
+   "value_inr": 300000000.0,
+   "quote": "Pre-qualification criteria and supporting documentary proof: The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020-21, 2021-22 and 2022-23."
+  },
+  {
+   "id": 855,
+   "kind": "requirement",
+   "criterion": "emd",
+   "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+   "page": 16,
+   "tender_id": null,
+   "value": "Rs. 1,00,000",
+   "value_inr": 100000.0,
+   "quote": "i) The bidder is required to submit EMD of Rs. 1,00,000 (Rs."
+  },
+  {
+   "id": 877,
+   "kind": "requirement",
+   "criterion": "turnover",
+   "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+   "page": 42,
+   "tender_id": null,
+   "value": "Rs. 30 Crores",
+   "value_inr": 300000000.0,
+   "quote": "Pre-qualification criteria and supporting documentary proof: The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020- 21, 2021-22 and 2022-23."
+  },
+  {
+   "id": 912,
+   "kind": "requirement",
+   "criterion": "turnover",
+   "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+   "page": 5,
+   "tender_id": null,
+   "value": "Rs. 1 Crore",
+   "value_inr": 10000000.0,
+   "quote": "of value more than Rs. 1 Crore, in the last Years ___: The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020-21, 2021-22 and 2022- 23."
+  },
+  {
+   "id": 916,
+   "kind": "requirement",
+   "criterion": "turnover",
+   "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+   "page": 5,
+   "tender_id": null,
+   "value": "Rs. 1 Crore",
+   "value_inr": 10000000.0,
+   "quote": "of value more than Rs. 1 Crore, in the last Years ___: Bidder’s Turnover (In Rs."
+  },
+  {
+   "id": 932,
+   "kind": "requirement",
+   "criterion": "emd",
+   "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+   "page": 8,
+   "tender_id": null,
+   "value": "Rs. 1,00,000",
+   "value_inr": 100000.0,
+   "quote": "Column 4: The bidder is required to submit EMD of Rs. 1,00,000 (Rs."
+  },
+  {
+   "id": 940,
+   "kind": "requirement",
+   "criterion": "turnover",
+   "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+   "page": 12,
+   "tender_id": null,
+   "value": "Rs. 10 Crores",
+   "value_inr": 100000000.0,
+   "quote": "Pre-qualification criteria and supporting documentary proof: The bidder’s total turnover in India in IT consulting / advisory services should be an average of Rs. 10 Crores over the last 3 years viz. 2020-21, 2021- 22 and 2022-23."
+  }
+ ]
+}

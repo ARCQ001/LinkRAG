@@ -1,0 +1,17 @@
+{
+ "note": "Two separate questions per case. product_supported: does the current product claim to handle this kind of question (supported criteria: annual turnover, net worth, similar-work value, EMD/bid security)? Fixed by the product, not by the gold labels. document_answerability: drafted by the coding agent and PENDING the consultant's Part A, which replaces it once submitted.",
+ "cases": {
+  "B01": {"product_supported": true,  "criterion": "turnover",      "document_answerability_draft": "yes"},
+  "B02": {"product_supported": true,  "criterion": "turnover",      "document_answerability_draft": "yes"},
+  "B03": {"product_supported": true,  "criterion": "turnover",      "document_answerability_draft": "yes"},
+  "B04": {"product_supported": true,  "criterion": "emd",           "document_answerability_draft": "partly: depends on whether the bidder is an MSE"},
+  "B05": {"product_supported": true,  "criterion": "emd",           "document_answerability_draft": "yes"},
+  "B06": {"product_supported": true,  "criterion": "emd",           "document_answerability_draft": "yes"},
+  "B07": {"product_supported": true,  "criterion": "net_worth",     "document_answerability_draft": "yes"},
+  "B08": {"product_supported": false, "criterion": "evidence acceptance (CA certificate)", "document_answerability_draft": "yes"},
+  "B09": {"product_supported": false, "criterion": "security deposit", "document_answerability_draft": "yes"},
+  "B10": {"product_supported": false, "criterion": "call centre seat capacity", "document_answerability_draft": "yes"},
+  "B11": {"product_supported": true,  "criterion": "turnover",      "document_answerability_draft": "yes"},
+  "B12": {"product_supported": true,  "criterion": "turnover",      "document_answerability_draft": "partly: needs the bidder's turnover"}
+ }
+}

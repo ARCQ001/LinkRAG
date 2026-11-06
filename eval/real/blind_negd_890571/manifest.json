@@ -1,0 +1,8 @@
+{
+ "suite": "blind_negd_890571",
+ "packs": {"negd_890571": ["external/negd_890571/A_document/Document.pdf",
+                           "external/negd_890571/B_corrigendum/Corrigendum.pdf",
+                           "external/negd_890571/C_letter_of_empanelment/Letter-of-Empanelment.pdf"]},
+ "questions": "eval/real/blind_negd_890571/questions.json",
+ "labels": "eval/real/blind_negd_890571/labels.json"
+}

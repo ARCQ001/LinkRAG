@@ -1,0 +1,404 @@
+{
+ "tender_id": "C-DAC/GPU/01/2026",
+ "issuer": "Centre for Development of Advanced Computing (C-DAC)",
+ "title": "Request for Empanelment (RFE) of AI Service Providers (ASP) for Provisioning of AI Compute Capacity",
+ "inspected_at_utc": "2026-11-06T05:12:57+00:00",
+ "documents": [
+  {
+   "id": "A_rfe",
+   "url": "https://www.cdac.in/index.aspx?id=tenders_ASP-RFE",
+   "found_via": "eoi_list",
+   "listed_file": "title link",
+   "archive_post_date": null,
+   "final_url": "https://www.cdac.in/index.aspx?id=tenders_ASP-RFE",
+   "status": 200,
+   "downloaded_at_utc": "2026-11-06T05:12:22+00:00",
+   "sha256": "db12eb92ff9dbca857c1aa65956554fadf42d9221ec5f68ca35fcbce25253cc1",
+   "size_bytes": 1049759,
+   "last_modified": null,
+   "file": "A_rfe/index.aspx_id_tenders_ASP-RFE.pdf",
+   "error": null,
+   "page_count": 47,
+   "text_pages": 47,
+   "image_only_pages": [],
+   "pdf_creation": "",
+   "pdf_mod": "D:20261012060251Z",
+   "producer": "iLovePDF",
+   "mentions_tender_id": true,
+   "mentions_corrigendum": true,
+   "date_lines": [
+    "Date: 07 Oct 2026",
+    "Date: 07th October 2026",
+    "Date: 29 Oct 2026",
+    "Date: 29th October 2026",
+    "dated 12.10.2023",
+    "dated 19th July 2024",
+    "dated 23.02.2023",
+    "dated 28.02.2020"
+   ],
+   "pages": [
+    {
+     "page": 1,
+     "chars": 362,
+     "images": 1,
+     "first_line": "CENTRE FOR DEVELOPMENT OF ADVANCED COMPUTING,"
+    },
+    {
+     "page": 2,
+     "chars": 2062,
+     "images": 2,
+     "first_line": "eProcurement System Government of India"
+    },
+    {
+     "page": 3,
+     "chars": 1866,
+     "images": 0,
+     "first_line": "Critical Dates"
+    },
+    {
+     "page": 4,
+     "chars": 360,
+     "images": 0,
+     "first_line": "Name"
+    },
+    {
+     "page": 5,
+     "chars": 435,
+     "images": 0,
+     "first_line": "1"
+    },
+    {
+     "page": 6,
+     "chars": 1406,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 7,
+     "chars": 1281,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 8,
+     "chars": 2723,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 9,
+     "chars": 2519,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 10,
+     "chars": 3393,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 11,
+     "chars": 3551,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 12,
+     "chars": 2073,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 13,
+     "chars": 2414,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 14,
+     "chars": 2431,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 15,
+     "chars": 2688,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 16,
+     "chars": 2629,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 17,
+     "chars": 2648,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 18,
+     "chars": 2644,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 19,
+     "chars": 1711,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 20,
+     "chars": 2090,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 21,
+     "chars": 549,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 22,
+     "chars": 2706,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 23,
+     "chars": 3047,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 24,
+     "chars": 3218,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 25,
+     "chars": 2869,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 26,
+     "chars": 2903,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 27,
+     "chars": 3499,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 28,
+     "chars": 2724,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 29,
+     "chars": 406,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 30,
+     "chars": 2613,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 31,
+     "chars": 1677,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 32,
+     "chars": 1091,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 33,
+     "chars": 1529,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 34,
+     "chars": 936,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 35,
+     "chars": 1224,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 36,
+     "chars": 1564,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 37,
+     "chars": 2929,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 38,
+     "chars": 1947,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 39,
+     "chars": 3091,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 40,
+     "chars": 2906,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 41,
+     "chars": 2112,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 42,
+     "chars": 3061,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 43,
+     "chars": 3904,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 44,
+     "chars": 3694,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 45,
+     "chars": 3018,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 46,
+     "chars": 3967,
+     "images": 0,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    },
+    {
+     "page": 47,
+     "chars": 2218,
+     "images": 1,
+     "first_line": "Request for Empanelment of ASP for provisioning AI Compute"
+    }
+   ]
+  },
+  {
+   "id": "B_corrigendum",
+   "url": "https://www.cdac.in/index.aspx?id=tenders_Date_Change_Corrigendum",
+   "found_via": "eoi_list",
+   "listed_file": "Corrigendum",
+   "archive_post_date": null,
+   "final_url": "https://www.cdac.in/index.aspx?id=tenders_Date_Change_Corrigendum",
+   "status": 200,
+   "downloaded_at_utc": "2026-11-06T05:12:22+00:00",
+   "sha256": "b26309fc0c273c7a0cc7a2b65e947513b2a477d1191c74acee88db86b97cc3ea",
+   "size_bytes": 555918,
+   "last_modified": null,
+   "file": "B_corrigendum/index.aspx_id_tenders_Date_Change_Corrigendum.pdf",
+   "error": null,
+   "page_count": 2,
+   "text_pages": 2,
+   "image_only_pages": [],
+   "pdf_creation": "",
+   "pdf_mod": "D:20261013101427Z",
+   "producer": "iLovePDF",
+   "mentions_tender_id": true,
+   "mentions_corrigendum": true,
+   "date_lines": [],
+   "pages": [
+    {
+     "page": 1,
+     "chars": 1158,
+     "images": 1,
+     "first_line": "Centre for Development of Advanced Computing (C-DAC)"
+    },
+    {
+     "page": 2,
+     "chars": 1487,
+     "images": 3,
+     "first_line": "eProcurement System Government of India"
+    }
+   ]
+  },
+  {
+   "id": "C_corrigendum_2",
+   "url": "https://www.cdac.in/index.aspx?id=tenders_Date-change-corrigendum_13.11.2026",
+   "found_via": "eoi_list",
+   "listed_file": "Corrigendum 2",
+   "archive_post_date": null,
+   "final_url": "https://www.cdac.in/index.aspx?id=tenders_Date-change-corrigendum_13.11.2026",
+   "status": 200,
+   "downloaded_at_utc": "2026-11-06T05:12:22+00:00",
+   "sha256": "b79afc0b58160dbf58b1c58d79e0565bd19d0941520737282d8a6247e5da7068",
+   "size_bytes": 568977,
+   "last_modified": null,
+   "file": "C_corrigendum_2/index.aspx_id_tenders_Date-change-corrigendum_13.11.2026.pdf",
+   "error": null,
+   "page_count": 2,
+   "text_pages": 2,
+   "image_only_pages": [],
+   "pdf_creation": "",
+   "pdf_mod": "D:20261027093611Z",
+   "producer": "iLovePDF",
+   "mentions_tender_id": true,
+   "mentions_corrigendum": true,
+   "date_lines": [],
+   "pages": [
+    {
+     "page": 1,
+     "chars": 1005,
+     "images": 1,
+     "first_line": "Centre for Development of Advanced Computing (C-DAC)"
+    },
+    {
+     "page": 2,
+     "chars": 2112,
+     "images": 3,
+     "first_line": "eProcurement System Government of India"
+    }
+   ]
+  }
+ ],
+ "exact_duplicates": [],
+ "near_duplicate_pages": [],
+ "pages_found_in_other_documents": {}
+}

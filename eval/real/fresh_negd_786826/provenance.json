@@ -1,0 +1,1163 @@
+{
+ "tender_id": "2023_DIT_786826_2",
+ "issuer": "National e-Governance Division (NeGD), Ministry of Electronics and Information Technology, Government of India",
+ "title": "Empanelment of Consulting Organisations for Implementing Initiatives under Digital India Program",
+ "inspected_at_utc": "2026-11-05T19:27:30+00:00",
+ "documents": [
+  {
+   "id": "A_rfe",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/RFE_consulting_agencies_21.12.2023-1.pdf",
+   "found_via": "empanelment_page",
+   "listed_file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+   "archive_post_date": null,
+   "final_url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/RFE_consulting_agencies_21.12.2023-1.pdf",
+   "status": 200,
+   "downloaded_at_utc": "2026-11-05T19:27:08+00:00",
+   "sha256": "317fe4c4cf2dddef874a1d856480b248a30bcc2f20994d27c27850168190c96e",
+   "size_bytes": 1533421,
+   "last_modified": "Mon, 02 Feb 2026 14:19:03 GMT",
+   "file": "A_rfe/RFE_consulting_agencies_21.12.2023-1.pdf",
+   "error": null,
+   "page_count": 107,
+   "text_pages": 107,
+   "image_only_pages": [],
+   "pdf_creation": "D:20231221152912+05'30'",
+   "pdf_mod": "D:20231221152912+05'30'",
+   "producer": "Microsoft® Word for Microsoft 365",
+   "mentions_tender_id": false,
+   "mentions_corrigendum": true,
+   "date_lines": [
+    "Dated: 21.12.2023"
+   ],
+   "pages": [
+    {
+     "page": 1,
+     "chars": 276,
+     "images": 1,
+     "first_line": "National e-Governance Division"
+    },
+    {
+     "page": 2,
+     "chars": 2135,
+     "images": 0,
+     "first_line": "2"
+    },
+    {
+     "page": 3,
+     "chars": 1066,
+     "images": 0,
+     "first_line": "3"
+    },
+    {
+     "page": 4,
+     "chars": 4569,
+     "images": 0,
+     "first_line": "4"
+    },
+    {
+     "page": 5,
+     "chars": 4008,
+     "images": 0,
+     "first_line": "5"
+    },
+    {
+     "page": 6,
+     "chars": 2756,
+     "images": 0,
+     "first_line": "6"
+    },
+    {
+     "page": 7,
+     "chars": 1991,
+     "images": 0,
+     "first_line": "7"
+    },
+    {
+     "page": 8,
+     "chars": 1617,
+     "images": 0,
+     "first_line": "8"
+    },
+    {
+     "page": 9,
+     "chars": 1688,
+     "images": 0,
+     "first_line": "9"
+    },
+    {
+     "page": 10,
+     "chars": 1863,
+     "images": 0,
+     "first_line": "10"
+    },
+    {
+     "page": 11,
+     "chars": 1844,
+     "images": 0,
+     "first_line": "11"
+    },
+    {
+     "page": 12,
+     "chars": 1821,
+     "images": 0,
+     "first_line": "12"
+    },
+    {
+     "page": 13,
+     "chars": 1624,
+     "images": 0,
+     "first_line": "13"
+    },
+    {
+     "page": 14,
+     "chars": 1617,
+     "images": 0,
+     "first_line": "14"
+    },
+    {
+     "page": 15,
+     "chars": 906,
+     "images": 0,
+     "first_line": "15"
+    },
+    {
+     "page": 16,
+     "chars": 1610,
+     "images": 0,
+     "first_line": "16"
+    },
+    {
+     "page": 17,
+     "chars": 1398,
+     "images": 0,
+     "first_line": "17"
+    },
+    {
+     "page": 18,
+     "chars": 2070,
+     "images": 0,
+     "first_line": "18"
+    },
+    {
+     "page": 19,
+     "chars": 2263,
+     "images": 0,
+     "first_line": "19"
+    },
+    {
+     "page": 20,
+     "chars": 2190,
+     "images": 0,
+     "first_line": "20"
+    },
+    {
+     "page": 21,
+     "chars": 1789,
+     "images": 0,
+     "first_line": "21"
+    },
+    {
+     "page": 22,
+     "chars": 1856,
+     "images": 0,
+     "first_line": "22"
+    },
+    {
+     "page": 23,
+     "chars": 2047,
+     "images": 0,
+     "first_line": "23"
+    },
+    {
+     "page": 24,
+     "chars": 2184,
+     "images": 0,
+     "first_line": "24"
+    },
+    {
+     "page": 25,
+     "chars": 2206,
+     "images": 0,
+     "first_line": "25"
+    },
+    {
+     "page": 26,
+     "chars": 2291,
+     "images": 0,
+     "first_line": "26"
+    },
+    {
+     "page": 27,
+     "chars": 2159,
+     "images": 0,
+     "first_line": "27"
+    },
+    {
+     "page": 28,
+     "chars": 1983,
+     "images": 0,
+     "first_line": "28"
+    },
+    {
+     "page": 29,
+     "chars": 2341,
+     "images": 0,
+     "first_line": "29"
+    },
+    {
+     "page": 30,
+     "chars": 2692,
+     "images": 0,
+     "first_line": "30"
+    },
+    {
+     "page": 31,
+     "chars": 2370,
+     "images": 0,
+     "first_line": "31"
+    },
+    {
+     "page": 32,
+     "chars": 2170,
+     "images": 0,
+     "first_line": "32"
+    },
+    {
+     "page": 33,
+     "chars": 2539,
+     "images": 0,
+     "first_line": "33"
+    },
+    {
+     "page": 34,
+     "chars": 2210,
+     "images": 0,
+     "first_line": "34"
+    },
+    {
+     "page": 35,
+     "chars": 2066,
+     "images": 0,
+     "first_line": "35"
+    },
+    {
+     "page": 36,
+     "chars": 2169,
+     "images": 0,
+     "first_line": "36"
+    },
+    {
+     "page": 37,
+     "chars": 2202,
+     "images": 0,
+     "first_line": "37"
+    },
+    {
+     "page": 38,
+     "chars": 2520,
+     "images": 0,
+     "first_line": "38"
+    },
+    {
+     "page": 39,
+     "chars": 2447,
+     "images": 0,
+     "first_line": "39"
+    },
+    {
+     "page": 40,
+     "chars": 2068,
+     "images": 0,
+     "first_line": "40"
+    },
+    {
+     "page": 41,
+     "chars": 592,
+     "images": 0,
+     "first_line": "41"
+    },
+    {
+     "page": 42,
+     "chars": 1451,
+     "images": 0,
+     "first_line": "42"
+    },
+    {
+     "page": 43,
+     "chars": 1370,
+     "images": 0,
+     "first_line": "43"
+    },
+    {
+     "page": 44,
+     "chars": 1396,
+     "images": 0,
+     "first_line": "44"
+    },
+    {
+     "page": 45,
+     "chars": 141,
+     "images": 0,
+     "first_line": "45"
+    },
+    {
+     "page": 46,
+     "chars": 1439,
+     "images": 0,
+     "first_line": "46"
+    },
+    {
+     "page": 47,
+     "chars": 942,
+     "images": 0,
+     "first_line": "47"
+    },
+    {
+     "page": 48,
+     "chars": 1080,
+     "images": 0,
+     "first_line": "48"
+    },
+    {
+     "page": 49,
+     "chars": 1010,
+     "images": 0,
+     "first_line": "49"
+    },
+    {
+     "page": 50,
+     "chars": 1249,
+     "images": 0,
+     "first_line": "50"
+    },
+    {
+     "page": 51,
+     "chars": 852,
+     "images": 0,
+     "first_line": "51"
+    },
+    {
+     "page": 52,
+     "chars": 970,
+     "images": 0,
+     "first_line": "52"
+    },
+    {
+     "page": 53,
+     "chars": 933,
+     "images": 0,
+     "first_line": "53"
+    },
+    {
+     "page": 54,
+     "chars": 1305,
+     "images": 0,
+     "first_line": "54"
+    },
+    {
+     "page": 55,
+     "chars": 861,
+     "images": 0,
+     "first_line": "55"
+    },
+    {
+     "page": 56,
+     "chars": 590,
+     "images": 0,
+     "first_line": "56"
+    },
+    {
+     "page": 57,
+     "chars": 2404,
+     "images": 0,
+     "first_line": "57"
+    },
+    {
+     "page": 58,
+     "chars": 1089,
+     "images": 0,
+     "first_line": "58"
+    },
+    {
+     "page": 59,
+     "chars": 2211,
+     "images": 0,
+     "first_line": "59"
+    },
+    {
+     "page": 60,
+     "chars": 470,
+     "images": 0,
+     "first_line": "60"
+    },
+    {
+     "page": 61,
+     "chars": 1640,
+     "images": 0,
+     "first_line": "ANNEXURE-VII: Roles and Rate"
+    },
+    {
+     "page": 62,
+     "chars": 770,
+     "images": 0,
+     "first_line": "Government / Public"
+    },
+    {
+     "page": 63,
+     "chars": 832,
+     "images": 0,
+     "first_line": "Minimum of 2 Years"
+    },
+    {
+     "page": 64,
+     "chars": 1218,
+     "images": 0,
+     "first_line": "4"
+    },
+    {
+     "page": 65,
+     "chars": 857,
+     "images": 0,
+     "first_line": "engineering GPR)"
+    },
+    {
+     "page": 66,
+     "chars": 795,
+     "images": 0,
+     "first_line": "should be able to"
+    },
+    {
+     "page": 67,
+     "chars": 753,
+     "images": 0,
+     "first_line": "Strategic Planning,"
+    },
+    {
+     "page": 68,
+     "chars": 978,
+     "images": 0,
+     "first_line": "(Management"
+    },
+    {
+     "page": 69,
+     "chars": 643,
+     "images": 0,
+     "first_line": "10"
+    },
+    {
+     "page": 70,
+     "chars": 2436,
+     "images": 0,
+     "first_line": "Area of work"
+    },
+    {
+     "page": 71,
+     "chars": 1662,
+     "images": 0,
+     "first_line": "delivered at 1 project"
+    },
+    {
+     "page": 72,
+     "chars": 1601,
+     "images": 0,
+     "first_line": "Azure, Docker Products,"
+    },
+    {
+     "page": 73,
+     "chars": 1546,
+     "images": 0,
+     "first_line": "(BA2)"
+    },
+    {
+     "page": 74,
+     "chars": 1070,
+     "images": 0,
+     "first_line": "projects"
+    },
+    {
+     "page": 75,
+     "chars": 1657,
+     "images": 0,
+     "first_line": "Area of Work"
+    },
+    {
+     "page": 76,
+     "chars": 976,
+     "images": 0,
+     "first_line": "Ability to ensure"
+    },
+    {
+     "page": 77,
+     "chars": 974,
+     "images": 0,
+     "first_line": "support."
+    },
+    {
+     "page": 78,
+     "chars": 1003,
+     "images": 0,
+     "first_line": "Ability to develop and"
+    },
+    {
+     "page": 79,
+     "chars": 864,
+     "images": 0,
+     "first_line": "Ability to conduct in-"
+    },
+    {
+     "page": 80,
+     "chars": 706,
+     "images": 0,
+     "first_line": "a related industry."
+    },
+    {
+     "page": 81,
+     "chars": 1510,
+     "images": 0,
+     "first_line": "Tech Professionals for Emerging tech"
+    },
+    {
+     "page": 82,
+     "chars": 1459,
+     "images": 0,
+     "first_line": "opensource and open"
+    },
+    {
+     "page": 83,
+     "chars": 1499,
+     "images": 0,
+     "first_line": "Should have good"
+    },
+    {
+     "page": 84,
+     "chars": 1635,
+     "images": 0,
+     "first_line": "Should have good"
+    },
+    {
+     "page": 85,
+     "chars": 1375,
+     "images": 0,
+     "first_line": "NFT and DeFi"
+    },
+    {
+     "page": 86,
+     "chars": 1659,
+     "images": 0,
+     "first_line": "stack"
+    },
+    {
+     "page": 87,
+     "chars": 995,
+     "images": 0,
+     "first_line": "environments with"
+    },
+    {
+     "page": 88,
+     "chars": 1314,
+     "images": 0,
+     "first_line": "RAN, and LTE"
+    },
+    {
+     "page": 89,
+     "chars": 1664,
+     "images": 0,
+     "first_line": "____________________"
+    },
+    {
+     "page": 90,
+     "chars": 927,
+     "images": 0,
+     "first_line": "across large"
+    },
+    {
+     "page": 91,
+     "chars": 843,
+     "images": 0,
+     "first_line": "Should be able to"
+    },
+    {
+     "page": 92,
+     "chars": 1244,
+     "images": 0,
+     "first_line": "least 1 project using"
+    },
+    {
+     "page": 93,
+     "chars": 1027,
+     "images": 0,
+     "first_line": "development."
+    },
+    {
+     "page": 94,
+     "chars": 642,
+     "images": 0,
+     "first_line": "pre-created images and"
+    },
+    {
+     "page": 95,
+     "chars": 1424,
+     "images": 0,
+     "first_line": "35"
+    },
+    {
+     "page": 96,
+     "chars": 1387,
+     "images": 0,
+     "first_line": "36"
+    },
+    {
+     "page": 97,
+     "chars": 1422,
+     "images": 0,
+     "first_line": "37"
+    },
+    {
+     "page": 98,
+     "chars": 1408,
+     "images": 0,
+     "first_line": "38"
+    },
+    {
+     "page": 99,
+     "chars": 1398,
+     "images": 0,
+     "first_line": "39"
+    },
+    {
+     "page": 100,
+     "chars": 1414,
+     "images": 0,
+     "first_line": "40"
+    },
+    {
+     "page": 101,
+     "chars": 1278,
+     "images": 0,
+     "first_line": "41"
+    },
+    {
+     "page": 102,
+     "chars": 1120,
+     "images": 0,
+     "first_line": "Experience working"
+    },
+    {
+     "page": 103,
+     "chars": 652,
+     "images": 0,
+     "first_line": "in creating learning"
+    },
+    {
+     "page": 104,
+     "chars": 1042,
+     "images": 0,
+     "first_line": "Should have"
+    },
+    {
+     "page": 105,
+     "chars": 677,
+     "images": 0,
+     "first_line": "levels"
+    },
+    {
+     "page": 106,
+     "chars": 100,
+     "images": 0,
+     "first_line": "opensource and open"
+    },
+    {
+     "page": 107,
+     "chars": 1245,
+     "images": 0,
+     "first_line": "107"
+    }
+   ]
+  },
+  {
+   "id": "B_corr1_bid_date",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/Corr-1_Notification-reg-bid-submission-date-1.pdf",
+   "found_via": "empanelment_page",
+   "listed_file": "Corr-1_Notification-reg-bid-submission-date-1.pdf",
+   "archive_post_date": null,
+   "final_url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/Corr-1_Notification-reg-bid-submission-date-1.pdf",
+   "status": 200,
+   "downloaded_at_utc": "2026-11-05T19:27:08+00:00",
+   "sha256": "a544a419c3ed477f665608731347717dde19b5a25f5b97af4c4fdf9093c5edd6",
+   "size_bytes": 18971,
+   "last_modified": "Mon, 02 Feb 2026 14:19:03 GMT",
+   "file": "B_corr1_bid_date/Corr-1_Notification-reg-bid-submission-date-1.pdf",
+   "error": null,
+   "page_count": 1,
+   "text_pages": 1,
+   "image_only_pages": [],
+   "pdf_creation": "D:20240112191925+05'30'",
+   "pdf_mod": "D:20240112200733+05'30'",
+   "producer": "Qt 4.8.7",
+   "mentions_tender_id": false,
+   "mentions_corrigendum": false,
+   "date_lines": [
+    "Dated: 12 January 2024"
+   ],
+   "pages": [
+    {
+     "page": 1,
+     "chars": 505,
+     "images": 0,
+     "first_line": "F.N. N-22018/33/2022-NeGD"
+    }
+   ]
+  },
+  {
+   "id": "C_corr2_15jan2024",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/Corrigendum-dated-15-Jan-2024_2-1.pdf",
+   "found_via": "empanelment_page",
+   "listed_file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+   "archive_post_date": null,
+   "final_url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/Corrigendum-dated-15-Jan-2024_2-1.pdf",
+   "status": 200,
+   "downloaded_at_utc": "2026-11-05T19:27:08+00:00",
+   "sha256": "bbff25f4ccba29a2a2edaa4f7335005395e5311deb6f3ec591fae26b23d23e22",
+   "size_bytes": 436784,
+   "last_modified": "Mon, 02 Feb 2026 14:19:03 GMT",
+   "file": "C_corr2_15jan2024/Corrigendum-dated-15-Jan-2024_2-1.pdf",
+   "error": null,
+   "page_count": 21,
+   "text_pages": 20,
+   "image_only_pages": [
+    1
+   ],
+   "pdf_creation": "",
+   "pdf_mod": "D:20240115122318Z",
+   "producer": "iLovePDF",
+   "mentions_tender_id": false,
+   "mentions_corrigendum": true,
+   "date_lines": [],
+   "pages": [
+    {
+     "page": 1,
+     "chars": 0,
+     "images": 7,
+     "first_line": ""
+    },
+    {
+     "page": 2,
+     "chars": 1267,
+     "images": 0,
+     "first_line": "Response regarding clarification on the pre-bid queries"
+    },
+    {
+     "page": 3,
+     "chars": 762,
+     "images": 0,
+     "first_line": "as"
+    },
+    {
+     "page": 4,
+     "chars": 1383,
+     "images": 0,
+     "first_line": "deviate from the mean by"
+    },
+    {
+     "page": 5,
+     "chars": 1803,
+     "images": 0,
+     "first_line": "of value more than Rs. 1 Crore, in the"
+    },
+    {
+     "page": 6,
+     "chars": 1754,
+     "images": 0,
+     "first_line": "For year 2020-21, 2021-"
+    },
+    {
+     "page": 7,
+     "chars": 1463,
+     "images": 0,
+     "first_line": "the basic education for"
+    },
+    {
+     "page": 8,
+     "chars": 1555,
+     "images": 0,
+     "first_line": "“Annual increment will"
+    },
+    {
+     "page": 9,
+     "chars": 1421,
+     "images": 0,
+     "first_line": "account of Digital India Corporation –"
+    },
+    {
+     "page": 10,
+     "chars": 287,
+     "images": 0,
+     "first_line": "30"
+    },
+    {
+     "page": 11,
+     "chars": 249,
+     "images": 0,
+     "first_line": "CORRIGENDUM / ADDENDUM"
+    },
+    {
+     "page": 12,
+     "chars": 1740,
+     "images": 0,
+     "first_line": "Annexure-C1(B)"
+    },
+    {
+     "page": 13,
+     "chars": 1977,
+     "images": 0,
+     "first_line": "4"
+    },
+    {
+     "page": 14,
+     "chars": 1676,
+     "images": 0,
+     "first_line": "(2) For Technology management and adoption of Emerging Technologies"
+    },
+    {
+     "page": 15,
+     "chars": 1974,
+     "images": 0,
+     "first_line": "Annexure-C1(C)"
+    },
+    {
+     "page": 16,
+     "chars": 1398,
+     "images": 0,
+     "first_line": "• 5 marks for each successfully completing projects in the last 5 financial years as per format, given in Annexure-IV"
+    },
+    {
+     "page": 17,
+     "chars": 1783,
+     "images": 0,
+     "first_line": "(2) Technology management and adoption of Emerging Technologies"
+    },
+    {
+     "page": 18,
+     "chars": 917,
+     "images": 0,
+     "first_line": "3"
+    },
+    {
+     "page": 19,
+     "chars": 1951,
+     "images": 0,
+     "first_line": "(3) For Domain or cross-domain specific architecture for Digital Ecosystem, Enterprise, and Solutions"
+    },
+    {
+     "page": 20,
+     "chars": 851,
+     "images": 0,
+     "first_line": "•"
+    },
+    {
+     "page": 21,
+     "chars": 1563,
+     "images": 0,
+     "first_line": "Annexure-C1(D)"
+    }
+   ]
+  },
+  {
+   "id": "D_corr3_25jan2024",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+   "found_via": "empanelment_page",
+   "listed_file": "Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+   "archive_post_date": null,
+   "final_url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+   "status": 200,
+   "downloaded_at_utc": "2026-11-05T19:27:09+00:00",
+   "sha256": "8c3e75f8bde8944dde0358dd6d334edbef94611fd6120a394c24045c04449732",
+   "size_bytes": 138876,
+   "last_modified": "Mon, 02 Feb 2026 14:19:03 GMT",
+   "file": "D_corr3_25jan2024/Corringendum-3_RFE_25-Jan-2024_2-1.pdf",
+   "error": null,
+   "page_count": 1,
+   "text_pages": 1,
+   "image_only_pages": [],
+   "pdf_creation": "D:20240126133040+05'30'",
+   "pdf_mod": "D:20240126133040+05'30'",
+   "producer": "Microsoft® Word for Microsoft 365",
+   "mentions_tender_id": true,
+   "mentions_corrigendum": true,
+   "date_lines": [
+    "Dated: 25 January 2024",
+    "dated 22 December 2023"
+   ],
+   "pages": [
+    {
+     "page": 1,
+     "chars": 1765,
+     "images": 0,
+     "first_line": "F.N. N-22018/33/2022-NeGD"
+    }
+   ]
+  },
+  {
+   "id": "E_corr4_29jan2024",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+   "found_via": "empanelment_page",
+   "listed_file": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+   "archive_post_date": null,
+   "final_url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+   "status": 200,
+   "downloaded_at_utc": "2026-11-05T19:27:09+00:00",
+   "sha256": "4a45b88352574de1d8c42d68e48ceb99471713c81361a6f4a0841299949c1ee5",
+   "size_bytes": 125729,
+   "last_modified": "Mon, 02 Feb 2026 14:19:03 GMT",
+   "file": "E_corr4_29jan2024/Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+   "error": null,
+   "page_count": 1,
+   "text_pages": 1,
+   "image_only_pages": [],
+   "pdf_creation": "D:20240130094148+05'30'",
+   "pdf_mod": "D:20240130094148+05'30'",
+   "producer": "Microsoft® Word for Microsoft 365",
+   "mentions_tender_id": true,
+   "mentions_corrigendum": true,
+   "date_lines": [
+    "Dated: 29 January 2024",
+    "dated 22 December 2023"
+   ],
+   "pages": [
+    {
+     "page": 1,
+     "chars": 736,
+     "images": 0,
+     "first_line": "F.N. N-22018/33/2022-NeGD"
+    }
+   ]
+  },
+  {
+   "id": "F_corr5_13feb2024",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/Corringendum-5_RFE_13-Feb-2024-1.pdf",
+   "found_via": "empanelment_page",
+   "listed_file": "Corringendum-5_RFE_13-Feb-2024-1.pdf",
+   "archive_post_date": null,
+   "final_url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/Corringendum-5_RFE_13-Feb-2024-1.pdf",
+   "status": 200,
+   "downloaded_at_utc": "2026-11-05T19:27:09+00:00",
+   "sha256": "6e80f49868a417e42acbd8cb672148848c3ee4dc0dec4a83f3bf70a1241ebc3f",
+   "size_bytes": 137378,
+   "last_modified": "Mon, 02 Feb 2026 14:19:03 GMT",
+   "file": "F_corr5_13feb2024/Corringendum-5_RFE_13-Feb-2024-1.pdf",
+   "error": null,
+   "page_count": 1,
+   "text_pages": 1,
+   "image_only_pages": [],
+   "pdf_creation": "D:20240213133725+05'30'",
+   "pdf_mod": "D:20240213133725+05'30'",
+   "producer": "Microsoft® Word for Microsoft 365",
+   "mentions_tender_id": true,
+   "mentions_corrigendum": true,
+   "date_lines": [
+    "Dated: 13 February 2024",
+    "dated 22 December 2023"
+   ],
+   "pages": [
+    {
+     "page": 1,
+     "chars": 1124,
+     "images": 0,
+     "first_line": "F.N. N-22018/33/2022-NeGD"
+    }
+   ]
+  },
+  {
+   "id": "G_letter_revised_rates",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+   "found_via": "empanelment_page",
+   "listed_file": "NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+   "archive_post_date": null,
+   "final_url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+   "status": 200,
+   "downloaded_at_utc": "2026-11-05T19:27:09+00:00",
+   "sha256": "f1553836fa62e0007e259d16e8b629b551a16a58b9e048104eecffbb9e3061e4",
+   "size_bytes": 3144713,
+   "last_modified": "Wed, 03 Jun 2026 07:23:43 GMT",
+   "file": "G_letter_revised_rates/NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf",
+   "error": null,
+   "page_count": 15,
+   "text_pages": 11,
+   "image_only_pages": [
+    1,
+    2,
+    7,
+    8
+   ],
+   "pdf_creation": "D:20260603124756",
+   "pdf_mod": "",
+   "producer": "PDFium",
+   "mentions_tender_id": false,
+   "mentions_corrigendum": true,
+   "date_lines": [],
+   "pages": [
+    {
+     "page": 1,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 2,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 3,
+     "chars": 1310,
+     "images": 0,
+     "first_line": "Annexure 1"
+    },
+    {
+     "page": 4,
+     "chars": 1425,
+     "images": 0,
+     "first_line": "Company Name Deloitte Touche Tohmatsu India"
+    },
+    {
+     "page": 5,
+     "chars": 1080,
+     "images": 0,
+     "first_line": "Mobile"
+    },
+    {
+     "page": 6,
+     "chars": 661,
+     "images": 0,
+     "first_line": "For any further details on the notification and the RFE, the following officers may be contacted."
+    },
+    {
+     "page": 7,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 8,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    },
+    {
+     "page": 9,
+     "chars": 2393,
+     "images": 0,
+     "first_line": "Annexure 3"
+    },
+    {
+     "page": 10,
+     "chars": 2436,
+     "images": 0,
+     "first_line": "Area"
+    },
+    {
+     "page": 11,
+     "chars": 3133,
+     "images": 0,
+     "first_line": "3. Agencies provisionally shortlisted for empanelment for each category have signed an agreement with"
+    },
+    {
+     "page": 12,
+     "chars": 3343,
+     "images": 0,
+     "first_line": "In case, NeGD does not find the work of the agency up to its satisfaction. NeGD reserves the right to get"
+    },
+    {
+     "page": 13,
+     "chars": 3401,
+     "images": 0,
+     "first_line": "In case the delay is unusually very long (as specified in the work order) and not acceptable to"
+    },
+    {
+     "page": 14,
+     "chars": 3585,
+     "images": 0,
+     "first_line": "If at any time, during the continuance of this contract, the performance in whole or in part by either party"
+    },
+    {
+     "page": 15,
+     "chars": 2040,
+     "images": 1,
+     "first_line": "10. APPLICABLE LAW"
+    }
+   ]
+  },
+  {
+   "id": "H_office_order_cpi_2026",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/Office-Order_Revision-of-Rates-CPI_2026-1.pdf",
+   "found_via": "empanelment_page",
+   "listed_file": "Office-Order_Revision-of-Rates-CPI_2026-1.pdf",
+   "archive_post_date": null,
+   "final_url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/01/Office-Order_Revision-of-Rates-CPI_2026-1.pdf",
+   "status": 200,
+   "downloaded_at_utc": "2026-11-05T19:27:10+00:00",
+   "sha256": "b3f0d5dddbd030a8108d0678a694fa7affeb0e65e2d9b422ba20cca9d539cfaf",
+   "size_bytes": 683233,
+   "last_modified": "Wed, 03 Jun 2026 07:24:06 GMT",
+   "file": "H_office_order_cpi_2026/Office-Order_Revision-of-Rates-CPI_2026-1.pdf",
+   "error": null,
+   "page_count": 1,
+   "text_pages": 0,
+   "image_only_pages": [
+    1
+   ],
+   "pdf_creation": "D:20260603124844",
+   "pdf_mod": "",
+   "producer": "PDFium",
+   "mentions_tender_id": false,
+   "mentions_corrigendum": false,
+   "date_lines": [],
+   "pages": [
+    {
+     "page": 1,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    }
+   ]
+  },
+  {
+   "id": "I_office_order_rates",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/08/Office-Order_Revision-of-Rates.pdf",
+   "found_via": "empanelment_page",
+   "listed_file": "Office-Order_Revision-of-Rates.pdf",
+   "archive_post_date": null,
+   "final_url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2025/08/Office-Order_Revision-of-Rates.pdf",
+   "status": 200,
+   "downloaded_at_utc": "2026-11-05T19:27:11+00:00",
+   "sha256": "1a69fe271c2ad2a85f6b3a40ae4733c6a3a0762e3ae39bd9ce20f9c0a9265113",
+   "size_bytes": 88446,
+   "last_modified": "Mon, 02 Feb 2026 14:27:09 GMT",
+   "file": "I_office_order_rates/Office-Order_Revision-of-Rates.pdf",
+   "error": null,
+   "page_count": 1,
+   "text_pages": 0,
+   "image_only_pages": [
+    1
+   ],
+   "pdf_creation": "D:20250818162159+08'00'",
+   "pdf_mod": "D:20250829093445Z",
+   "producer": "iLovePDF",
+   "mentions_tender_id": false,
+   "mentions_corrigendum": false,
+   "date_lines": [],
+   "pages": [
+    {
+     "page": 1,
+     "chars": 0,
+     "images": 1,
+     "first_line": ""
+    }
+   ]
+  }
+ ],
+ "exact_duplicates": [],
+ "near_duplicate_pages": [],
+ "pages_found_in_other_documents": {}
+}

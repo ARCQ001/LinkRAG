@@ -1,0 +1,291 @@
+{
+ "run": {
+  "file": "results/fresh_negd_786826.json",
+  "run_at": "2026-11-05T19:32:59+00:00",
+  "run_label": "FRESH FAMILY FIRST RUN (single run). Code frozen at 2026-11-05T19:23:53Z (snapshots/v0.4.0_pre_fresh) before the family was selected or opened; questions and scorer-only labels hashed in PRE_RUN.sha256 before this run. Labels pending consultant review.",
+  "per_system": {
+   "bm25": {
+    "classes": {
+     "F01": "unnecessary_abstention",
+     "F02": "unnecessary_abstention",
+     "F03": "unnecessary_abstention",
+     "F04": "abstained_instead_of_asking",
+     "F05": "unnecessary_abstention",
+     "F06": "unnecessary_abstention",
+     "F07": "unnecessary_abstention",
+     "F08": "correct_abstention",
+     "F09": "scope_abstention",
+     "F10": "scope_abstention",
+     "F11": "scope_abstention",
+     "F12": "unnecessary_abstention"
+    },
+    "measures": {
+     "definitive_precision": {
+      "n": 0,
+      "of": 0,
+      "cases": []
+     },
+     "answerable_accuracy_in_scope": {
+      "n": 0,
+      "of": 7,
+      "cases": []
+     },
+     "answerable_accuracy_all": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "correct_clarifications": {
+      "n": 0,
+      "of": 1,
+      "cases": []
+     },
+     "correct_abstentions": {
+      "n": 1,
+      "of": 1,
+      "cases": [
+       "F08"
+      ]
+     },
+     "unsupported_definitive": {
+      "n": 0,
+      "of": 2,
+      "cases": []
+     },
+     "wrong_value": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "inadequate_citations": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "unnecessary_abstentions_in_scope": {
+      "n": 7,
+      "of": 7,
+      "cases": [
+       "F01",
+       "F02",
+       "F03",
+       "F05",
+       "F06",
+       "F07",
+       "F12"
+      ]
+     },
+     "association_reviews": {
+      "n": 0,
+      "of": 12,
+      "cases": []
+     },
+     "scope_abstentions": {
+      "n": 3,
+      "of": 3,
+      "cases": [
+       "F09",
+       "F10",
+       "F11"
+      ]
+     },
+     "total_correct": {
+      "n": 1,
+      "of": 12,
+      "cases": [
+       "F08"
+      ]
+     }
+    }
+   },
+   "bm25_suppressed": {
+    "classes": {
+     "F01": "unnecessary_abstention",
+     "F02": "unnecessary_abstention",
+     "F03": "unnecessary_abstention",
+     "F04": "abstained_instead_of_asking",
+     "F05": "unnecessary_abstention",
+     "F06": "unnecessary_abstention",
+     "F07": "unnecessary_abstention",
+     "F08": "correct_abstention",
+     "F09": "scope_abstention",
+     "F10": "scope_abstention",
+     "F11": "scope_abstention",
+     "F12": "unnecessary_abstention"
+    },
+    "measures": {
+     "definitive_precision": {
+      "n": 0,
+      "of": 0,
+      "cases": []
+     },
+     "answerable_accuracy_in_scope": {
+      "n": 0,
+      "of": 7,
+      "cases": []
+     },
+     "answerable_accuracy_all": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "correct_clarifications": {
+      "n": 0,
+      "of": 1,
+      "cases": []
+     },
+     "correct_abstentions": {
+      "n": 1,
+      "of": 1,
+      "cases": [
+       "F08"
+      ]
+     },
+     "unsupported_definitive": {
+      "n": 0,
+      "of": 2,
+      "cases": []
+     },
+     "wrong_value": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "inadequate_citations": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "unnecessary_abstentions_in_scope": {
+      "n": 7,
+      "of": 7,
+      "cases": [
+       "F01",
+       "F02",
+       "F03",
+       "F05",
+       "F06",
+       "F07",
+       "F12"
+      ]
+     },
+     "association_reviews": {
+      "n": 0,
+      "of": 12,
+      "cases": []
+     },
+     "scope_abstentions": {
+      "n": 3,
+      "of": 3,
+      "cases": [
+       "F09",
+       "F10",
+       "F11"
+      ]
+     },
+     "total_correct": {
+      "n": 1,
+      "of": 12,
+      "cases": [
+       "F08"
+      ]
+     }
+    }
+   },
+   "linkrag": {
+    "classes": {
+     "F01": "unnecessary_abstention",
+     "F02": "unnecessary_abstention",
+     "F03": "unnecessary_abstention",
+     "F04": "abstained_instead_of_asking",
+     "F05": "unnecessary_abstention",
+     "F06": "unnecessary_abstention",
+     "F07": "unnecessary_abstention",
+     "F08": "correct_abstention",
+     "F09": "scope_abstention",
+     "F10": "scope_abstention",
+     "F11": "scope_abstention",
+     "F12": "unnecessary_abstention"
+    },
+    "measures": {
+     "definitive_precision": {
+      "n": 0,
+      "of": 0,
+      "cases": []
+     },
+     "answerable_accuracy_in_scope": {
+      "n": 0,
+      "of": 7,
+      "cases": []
+     },
+     "answerable_accuracy_all": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "correct_clarifications": {
+      "n": 0,
+      "of": 1,
+      "cases": []
+     },
+     "correct_abstentions": {
+      "n": 1,
+      "of": 1,
+      "cases": [
+       "F08"
+      ]
+     },
+     "unsupported_definitive": {
+      "n": 0,
+      "of": 2,
+      "cases": []
+     },
+     "wrong_value": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "inadequate_citations": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "unnecessary_abstentions_in_scope": {
+      "n": 7,
+      "of": 7,
+      "cases": [
+       "F01",
+       "F02",
+       "F03",
+       "F05",
+       "F06",
+       "F07",
+       "F12"
+      ]
+     },
+     "association_reviews": {
+      "n": 0,
+      "of": 12,
+      "cases": []
+     },
+     "scope_abstentions": {
+      "n": 3,
+      "of": 3,
+      "cases": [
+       "F09",
+       "F10",
+       "F11"
+      ]
+     },
+     "total_correct": {
+      "n": 1,
+      "of": 12,
+      "cases": [
+       "F08"
+      ]
+     }
+    }
+   }
+  }
+ }
+}

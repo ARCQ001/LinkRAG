@@ -1,0 +1,836 @@
+{
+ "N1/bm25": {
+  "http": 200,
+  "body": {
+   "status": "supported",
+   "mode": "deterministic",
+   "criterion": {
+    "key": "turnover",
+    "label": "Annual turnover"
+   },
+   "tender_id": "2025_DIT_885957_1",
+   "tender_selection": "only_tender",
+   "inputs": {
+    "bidder_category": "none of the listed categories",
+    "lot": null,
+    "as_of": "2025-12-20",
+    "bidder_value": null,
+    "bidder_value_inr": null,
+    "tender_id": null,
+    "intent": "requirement",
+    "provenance": {
+     "bidder category": "question",
+     "as-of date": "question"
+    }
+   },
+   "conclusion": {
+    "text": "Under tender 2025_DIT_885957_1, clause 5.1.4 (no applicable amendment), the annual turnover requirement for a bidder outside the relaxed categories bidding for the lot on 20 December 2025 is INR 50 Crores.",
+    "outcome": "requirement",
+    "statements": [
+     {
+      "text": "Clause 5.1.4 of tender 2025_DIT_885957_1 requires annual turnover of INR 50 Crores for all lots.",
+      "source_ids": [
+       "S1"
+      ]
+     }
+    ],
+    "applicable_rule": {
+     "value_display": "INR 50 Crores",
+     "value_inr": 500000000.0,
+     "comparator": "min",
+     "lots": [],
+     "categories": [],
+     "effective_date": null,
+     "source_id": "S1"
+    }
+   },
+   "required_input": [],
+   "source_chain": [
+    {
+     "source_id": "S1",
+     "role": "base_rule",
+     "relation": null,
+     "chunk_id": 456,
+     "rule_id": 394,
+     "document_id": "500b6056-9257-461d-9d85-e4c2747319ab",
+     "filename": "Tender-Doc.pdf",
+     "document_label": "the base tender document",
+     "tender_id": "2025_DIT_885957_1",
+     "clause": "5.1.4",
+     "page": 32,
+     "quote": "Minimum Requirement / Criteria: The bidder should have an average annual turnover of at least INR 50 Crores during the last three financial years (FY 2022–23, 2023– 24, 2024–25).",
+     "quote_start": 53,
+     "quote_end": 231,
+     "value_display": "INR 50 Crores",
+     "lots": [],
+     "has_original": true,
+     "passage": "S.No.: 2; Eligibility Parameter: Financial Turnover; Minimum Requirement / Criteria: The bidder should have an average annual turnover of at least INR 50 Crores during the last three financial years (FY 2022–23, 2023– 24, 2024–25). MSMEs and Startups may be considered for exemption at NeGD’s discretion.; Evidence / Documents to be Submitted: Certificate from Statutory Auditor / Chartered Accountant indicating annual turnover from last 3 financial years.",
+     "section": "31",
+     "source_url": "/v1/packs/9c687fc20d17/sources/456",
+     "file_url": "/v1/packs/9c687fc20d17/documents/500b6056-9257-461d-9d85-e4c2747319ab/file",
+     "page_url": "/v1/packs/9c687fc20d17/documents/500b6056-9257-461d-9d85-e4c2747319ab/file#page=32"
+    }
+   ],
+   "links": [],
+   "warnings": [
+    "CB_20251121173949-2.pdf: pages 1, 2, 3, 4 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+   ],
+   "review_required": true,
+   "scope_note": "Assesses one qualification criterion only; it is not a full bid-eligibility decision.",
+   "retrieval": {
+    "system": "bm25",
+    "budget": 10,
+    "seed_count": 10,
+    "chain_reserved": 0,
+    "chain_truncated": false,
+    "context_chunk_ids": [
+     1791,
+     804,
+     1320,
+     1525,
+     456,
+     1875,
+     1577,
+     1839,
+     1052,
+     1050
+    ]
+   },
+   "latency_ms": 68.48
+  }
+ },
+ "N1/linkrag": {
+  "http": 200,
+  "body": {
+   "status": "supported",
+   "mode": "deterministic",
+   "criterion": {
+    "key": "turnover",
+    "label": "Annual turnover"
+   },
+   "tender_id": "2025_DIT_885957_1",
+   "tender_selection": "only_tender",
+   "inputs": {
+    "bidder_category": "none of the listed categories",
+    "lot": null,
+    "as_of": "2025-12-20",
+    "bidder_value": null,
+    "bidder_value_inr": null,
+    "tender_id": null,
+    "intent": "requirement",
+    "provenance": {
+     "bidder category": "question",
+     "as-of date": "question"
+    }
+   },
+   "conclusion": {
+    "text": "Under tender 2025_DIT_885957_1, clause 5.1.4 (no applicable amendment), the annual turnover requirement for a bidder outside the relaxed categories bidding for the lot on 20 December 2025 is INR 50 Crores.",
+    "outcome": "requirement",
+    "statements": [
+     {
+      "text": "Clause 5.1.4 of tender 2025_DIT_885957_1 requires annual turnover of INR 50 Crores for all lots.",
+      "source_ids": [
+       "S1"
+      ]
+     }
+    ],
+    "applicable_rule": {
+     "value_display": "INR 50 Crores",
+     "value_inr": 500000000.0,
+     "comparator": "min",
+     "lots": [],
+     "categories": [],
+     "effective_date": null,
+     "source_id": "S1"
+    }
+   },
+   "required_input": [],
+   "source_chain": [
+    {
+     "source_id": "S1",
+     "role": "base_rule",
+     "relation": null,
+     "chunk_id": 456,
+     "rule_id": 394,
+     "document_id": "500b6056-9257-461d-9d85-e4c2747319ab",
+     "filename": "Tender-Doc.pdf",
+     "document_label": "the base tender document",
+     "tender_id": "2025_DIT_885957_1",
+     "clause": "5.1.4",
+     "page": 32,
+     "quote": "Minimum Requirement / Criteria: The bidder should have an average annual turnover of at least INR 50 Crores during the last three financial years (FY 2022–23, 2023– 24, 2024–25).",
+     "quote_start": 53,
+     "quote_end": 231,
+     "value_display": "INR 50 Crores",
+     "lots": [],
+     "has_original": true,
+     "passage": "S.No.: 2; Eligibility Parameter: Financial Turnover; Minimum Requirement / Criteria: The bidder should have an average annual turnover of at least INR 50 Crores during the last three financial years (FY 2022–23, 2023– 24, 2024–25). MSMEs and Startups may be considered for exemption at NeGD’s discretion.; Evidence / Documents to be Submitted: Certificate from Statutory Auditor / Chartered Accountant indicating annual turnover from last 3 financial years.",
+     "section": "31",
+     "source_url": "/v1/packs/9c687fc20d17/sources/456",
+     "file_url": "/v1/packs/9c687fc20d17/documents/500b6056-9257-461d-9d85-e4c2747319ab/file",
+     "page_url": "/v1/packs/9c687fc20d17/documents/500b6056-9257-461d-9d85-e4c2747319ab/file#page=32"
+    }
+   ],
+   "links": [],
+   "warnings": [
+    "CB_20251121173949-2.pdf: pages 1, 2, 3, 4 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+   ],
+   "review_required": true,
+   "scope_note": "Assesses one qualification criterion only; it is not a full bid-eligibility decision.",
+   "retrieval": {
+    "system": "linkrag",
+    "budget": 10,
+    "seed_count": 20,
+    "chain_reserved": 1,
+    "chain_truncated": false,
+    "context_chunk_ids": [
+     456,
+     1791,
+     804,
+     1320,
+     1525,
+     1875,
+     1577,
+     1839,
+     1052,
+     1050
+    ]
+   },
+   "latency_ms": 8.37
+  }
+ },
+ "N2/bm25": {
+  "http": 200,
+  "body": {
+   "status": "supported",
+   "mode": "deterministic",
+   "criterion": {
+    "key": "turnover",
+    "label": "Annual turnover"
+   },
+   "tender_id": "2025_DIT_885957_1",
+   "tender_selection": "only_tender",
+   "inputs": {
+    "bidder_category": "msme",
+    "lot": null,
+    "as_of": "2025-12-20",
+    "bidder_value": null,
+    "bidder_value_inr": null,
+    "tender_id": null,
+    "intent": "requirement",
+    "provenance": {
+     "bidder category": "question",
+     "as-of date": "question"
+    }
+   },
+   "conclusion": {
+    "text": "Under tender 2025_DIT_885957_1, clause 5.1.4 (no applicable amendment), the annual turnover requirement for a bidder in the category 'msme' bidding for the lot on 20 December 2025 is INR 50 Crores.",
+    "outcome": "requirement",
+    "statements": [
+     {
+      "text": "Clause 5.1.4 of tender 2025_DIT_885957_1 requires annual turnover of INR 50 Crores for all lots.",
+      "source_ids": [
+       "S1"
+      ]
+     }
+    ],
+    "applicable_rule": {
+     "value_display": "INR 50 Crores",
+     "value_inr": 500000000.0,
+     "comparator": "min",
+     "lots": [],
+     "categories": [],
+     "effective_date": null,
+     "source_id": "S1"
+    }
+   },
+   "required_input": [],
+   "source_chain": [
+    {
+     "source_id": "S1",
+     "role": "base_rule",
+     "relation": null,
+     "chunk_id": 456,
+     "rule_id": 394,
+     "document_id": "500b6056-9257-461d-9d85-e4c2747319ab",
+     "filename": "Tender-Doc.pdf",
+     "document_label": "the base tender document",
+     "tender_id": "2025_DIT_885957_1",
+     "clause": "5.1.4",
+     "page": 32,
+     "quote": "Minimum Requirement / Criteria: The bidder should have an average annual turnover of at least INR 50 Crores during the last three financial years (FY 2022–23, 2023– 24, 2024–25).",
+     "quote_start": 53,
+     "quote_end": 231,
+     "value_display": "INR 50 Crores",
+     "lots": [],
+     "has_original": true,
+     "passage": "S.No.: 2; Eligibility Parameter: Financial Turnover; Minimum Requirement / Criteria: The bidder should have an average annual turnover of at least INR 50 Crores during the last three financial years (FY 2022–23, 2023– 24, 2024–25). MSMEs and Startups may be considered for exemption at NeGD’s discretion.; Evidence / Documents to be Submitted: Certificate from Statutory Auditor / Chartered Accountant indicating annual turnover from last 3 financial years.",
+     "section": "31",
+     "source_url": "/v1/packs/9c687fc20d17/sources/456",
+     "file_url": "/v1/packs/9c687fc20d17/documents/500b6056-9257-461d-9d85-e4c2747319ab/file",
+     "page_url": "/v1/packs/9c687fc20d17/documents/500b6056-9257-461d-9d85-e4c2747319ab/file#page=32"
+    }
+   ],
+   "links": [],
+   "warnings": [
+    "Possible related provision not used (issuing authority differs from the base document): document-3.pdf, page 8. Review it.",
+    "Possible related provision not used (issuing authority differs from the base document): document-3.pdf, page 8. Review it.",
+    "CB_20251121173949-2.pdf: pages 1, 2, 3, 4 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+   ],
+   "review_required": true,
+   "scope_note": "Assesses one qualification criterion only; it is not a full bid-eligibility decision.",
+   "retrieval": {
+    "system": "bm25",
+    "budget": 10,
+    "seed_count": 10,
+    "chain_reserved": 0,
+    "chain_truncated": false,
+    "context_chunk_ids": [
+     1051,
+     1791,
+     456,
+     1050,
+     806,
+     1388,
+     1052,
+     1376,
+     1577,
+     1054
+    ]
+   },
+   "latency_ms": 7.52
+  }
+ },
+ "N2/linkrag": {
+  "http": 200,
+  "body": {
+   "status": "supported",
+   "mode": "deterministic",
+   "criterion": {
+    "key": "turnover",
+    "label": "Annual turnover"
+   },
+   "tender_id": "2025_DIT_885957_1",
+   "tender_selection": "only_tender",
+   "inputs": {
+    "bidder_category": "msme",
+    "lot": null,
+    "as_of": "2025-12-20",
+    "bidder_value": null,
+    "bidder_value_inr": null,
+    "tender_id": null,
+    "intent": "requirement",
+    "provenance": {
+     "bidder category": "question",
+     "as-of date": "question"
+    }
+   },
+   "conclusion": {
+    "text": "Under tender 2025_DIT_885957_1, clause 5.1.4 (no applicable amendment), the annual turnover requirement for a bidder in the category 'msme' bidding for the lot on 20 December 2025 is INR 50 Crores.",
+    "outcome": "requirement",
+    "statements": [
+     {
+      "text": "Clause 5.1.4 of tender 2025_DIT_885957_1 requires annual turnover of INR 50 Crores for all lots.",
+      "source_ids": [
+       "S1"
+      ]
+     }
+    ],
+    "applicable_rule": {
+     "value_display": "INR 50 Crores",
+     "value_inr": 500000000.0,
+     "comparator": "min",
+     "lots": [],
+     "categories": [],
+     "effective_date": null,
+     "source_id": "S1"
+    }
+   },
+   "required_input": [],
+   "source_chain": [
+    {
+     "source_id": "S1",
+     "role": "base_rule",
+     "relation": null,
+     "chunk_id": 456,
+     "rule_id": 394,
+     "document_id": "500b6056-9257-461d-9d85-e4c2747319ab",
+     "filename": "Tender-Doc.pdf",
+     "document_label": "the base tender document",
+     "tender_id": "2025_DIT_885957_1",
+     "clause": "5.1.4",
+     "page": 32,
+     "quote": "Minimum Requirement / Criteria: The bidder should have an average annual turnover of at least INR 50 Crores during the last three financial years (FY 2022–23, 2023– 24, 2024–25).",
+     "quote_start": 53,
+     "quote_end": 231,
+     "value_display": "INR 50 Crores",
+     "lots": [],
+     "has_original": true,
+     "passage": "S.No.: 2; Eligibility Parameter: Financial Turnover; Minimum Requirement / Criteria: The bidder should have an average annual turnover of at least INR 50 Crores during the last three financial years (FY 2022–23, 2023– 24, 2024–25). MSMEs and Startups may be considered for exemption at NeGD’s discretion.; Evidence / Documents to be Submitted: Certificate from Statutory Auditor / Chartered Accountant indicating annual turnover from last 3 financial years.",
+     "section": "31",
+     "source_url": "/v1/packs/9c687fc20d17/sources/456",
+     "file_url": "/v1/packs/9c687fc20d17/documents/500b6056-9257-461d-9d85-e4c2747319ab/file",
+     "page_url": "/v1/packs/9c687fc20d17/documents/500b6056-9257-461d-9d85-e4c2747319ab/file#page=32"
+    }
+   ],
+   "links": [],
+   "warnings": [
+    "Possible related provision not used (issuing authority differs from the base document): document-3.pdf, page 8. Review it.",
+    "Possible related provision not used (issuing authority differs from the base document): document-3.pdf, page 8. Review it.",
+    "CB_20251121173949-2.pdf: pages 1, 2, 3, 4 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+   ],
+   "review_required": true,
+   "scope_note": "Assesses one qualification criterion only; it is not a full bid-eligibility decision.",
+   "retrieval": {
+    "system": "linkrag",
+    "budget": 10,
+    "seed_count": 20,
+    "chain_reserved": 1,
+    "chain_truncated": false,
+    "context_chunk_ids": [
+     456,
+     1051,
+     1791,
+     1050,
+     806,
+     1388,
+     1052,
+     1376,
+     1577,
+     1054
+    ]
+   },
+   "latency_ms": 8.06
+  }
+ },
+ "N3/bm25": {
+  "http": 200,
+  "body": {
+   "status": "supported",
+   "mode": "deterministic",
+   "criterion": {
+    "key": "net_worth",
+    "label": "Net worth"
+   },
+   "tender_id": "2025_DIT_885957_1",
+   "tender_selection": "only_tender",
+   "inputs": {
+    "bidder_category": null,
+    "lot": null,
+    "as_of": "2025-12-20",
+    "bidder_value": null,
+    "bidder_value_inr": null,
+    "tender_id": null,
+    "intent": "requirement",
+    "provenance": {
+     "as-of date": "question"
+    }
+   },
+   "conclusion": {
+    "text": "Under tender 2025_DIT_885957_1, clause 5.1.4 (no applicable amendment), the net worth requirement for the bidder bidding for the lot on 20 December 2025 is positive net worth.",
+    "outcome": "requirement",
+    "statements": [
+     {
+      "text": "Clause 5.1.4 of tender 2025_DIT_885957_1 requires a positive net worth for all lots.",
+      "source_ids": [
+       "S1"
+      ]
+     }
+    ],
+    "applicable_rule": {
+     "value_display": "positive net worth",
+     "value_inr": null,
+     "comparator": "positive",
+     "lots": [],
+     "categories": [],
+     "effective_date": null,
+     "source_id": "S1"
+    }
+   },
+   "required_input": [],
+   "source_chain": [
+    {
+     "source_id": "S1",
+     "role": "base_rule",
+     "relation": null,
+     "chunk_id": 457,
+     "rule_id": 395,
+     "document_id": "500b6056-9257-461d-9d85-e4c2747319ab",
+     "filename": "Tender-Doc.pdf",
+     "document_label": "the base tender document",
+     "tender_id": "2025_DIT_885957_1",
+     "clause": "5.1.4",
+     "page": 32,
+     "quote": "Minimum Requirement / Criteria: The Bidder shall have positive net worth for the three consecutive financial years (FY 2021-22, 2022- 23, 2023-24).",
+     "quote_start": 53,
+     "quote_end": 200,
+     "value_display": "positive net worth",
+     "lots": [],
+     "has_original": true,
+     "passage": "S.No.: 3; Eligibility Parameter: Positive Net worth; Minimum Requirement / Criteria: The Bidder shall have positive net worth for the three consecutive financial years (FY 2021-22, 2022- 23, 2023-24).; Evidence / Documents to be Submitted: Relevant net worth certificate signed by Statutory Auditor or Chartered Accountant for three financial years (FY 2021-22, 2022-23, 2023- 24).",
+     "section": "31",
+     "source_url": "/v1/packs/9c687fc20d17/sources/457",
+     "file_url": "/v1/packs/9c687fc20d17/documents/500b6056-9257-461d-9d85-e4c2747319ab/file",
+     "page_url": "/v1/packs/9c687fc20d17/documents/500b6056-9257-461d-9d85-e4c2747319ab/file#page=32"
+    }
+   ],
+   "links": [],
+   "warnings": [
+    "Possible related provision not used (issuing authority differs from the base document): document-3.pdf, page 9. Review it.",
+    "CB_20251121173949-2.pdf: pages 1, 2, 3, 4 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+   ],
+   "review_required": true,
+   "scope_note": "Assesses one qualification criterion only; it is not a full bid-eligibility decision.",
+   "retrieval": {
+    "system": "bm25",
+    "budget": 10,
+    "seed_count": 10,
+    "chain_reserved": 0,
+    "chain_truncated": false,
+    "context_chunk_ids": [
+     457,
+     1055,
+     1456,
+     1321,
+     1013,
+     985,
+     1008,
+     1016,
+     998,
+     1376
+    ]
+   },
+   "latency_ms": 6.09
+  }
+ },
+ "N3/linkrag": {
+  "http": 200,
+  "body": {
+   "status": "supported",
+   "mode": "deterministic",
+   "criterion": {
+    "key": "net_worth",
+    "label": "Net worth"
+   },
+   "tender_id": "2025_DIT_885957_1",
+   "tender_selection": "only_tender",
+   "inputs": {
+    "bidder_category": null,
+    "lot": null,
+    "as_of": "2025-12-20",
+    "bidder_value": null,
+    "bidder_value_inr": null,
+    "tender_id": null,
+    "intent": "requirement",
+    "provenance": {
+     "as-of date": "question"
+    }
+   },
+   "conclusion": {
+    "text": "Under tender 2025_DIT_885957_1, clause 5.1.4 (no applicable amendment), the net worth requirement for the bidder bidding for the lot on 20 December 2025 is positive net worth.",
+    "outcome": "requirement",
+    "statements": [
+     {
+      "text": "Clause 5.1.4 of tender 2025_DIT_885957_1 requires a positive net worth for all lots.",
+      "source_ids": [
+       "S1"
+      ]
+     }
+    ],
+    "applicable_rule": {
+     "value_display": "positive net worth",
+     "value_inr": null,
+     "comparator": "positive",
+     "lots": [],
+     "categories": [],
+     "effective_date": null,
+     "source_id": "S1"
+    }
+   },
+   "required_input": [],
+   "source_chain": [
+    {
+     "source_id": "S1",
+     "role": "base_rule",
+     "relation": null,
+     "chunk_id": 457,
+     "rule_id": 395,
+     "document_id": "500b6056-9257-461d-9d85-e4c2747319ab",
+     "filename": "Tender-Doc.pdf",
+     "document_label": "the base tender document",
+     "tender_id": "2025_DIT_885957_1",
+     "clause": "5.1.4",
+     "page": 32,
+     "quote": "Minimum Requirement / Criteria: The Bidder shall have positive net worth for the three consecutive financial years (FY 2021-22, 2022- 23, 2023-24).",
+     "quote_start": 53,
+     "quote_end": 200,
+     "value_display": "positive net worth",
+     "lots": [],
+     "has_original": true,
+     "passage": "S.No.: 3; Eligibility Parameter: Positive Net worth; Minimum Requirement / Criteria: The Bidder shall have positive net worth for the three consecutive financial years (FY 2021-22, 2022- 23, 2023-24).; Evidence / Documents to be Submitted: Relevant net worth certificate signed by Statutory Auditor or Chartered Accountant for three financial years (FY 2021-22, 2022-23, 2023- 24).",
+     "section": "31",
+     "source_url": "/v1/packs/9c687fc20d17/sources/457",
+     "file_url": "/v1/packs/9c687fc20d17/documents/500b6056-9257-461d-9d85-e4c2747319ab/file",
+     "page_url": "/v1/packs/9c687fc20d17/documents/500b6056-9257-461d-9d85-e4c2747319ab/file#page=32"
+    }
+   ],
+   "links": [],
+   "warnings": [
+    "Possible related provision not used (issuing authority differs from the base document): document-3.pdf, page 9. Review it.",
+    "CB_20251121173949-2.pdf: pages 1, 2, 3, 4 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+   ],
+   "review_required": true,
+   "scope_note": "Assesses one qualification criterion only; it is not a full bid-eligibility decision.",
+   "retrieval": {
+    "system": "linkrag",
+    "budget": 10,
+    "seed_count": 20,
+    "chain_reserved": 1,
+    "chain_truncated": false,
+    "context_chunk_ids": [
+     457,
+     1055,
+     1456,
+     1321,
+     1013,
+     985,
+     1008,
+     1016,
+     998,
+     1376
+    ]
+   },
+   "latency_ms": 5.43
+  }
+ },
+ "N4/bm25": {
+  "http": 200,
+  "body": {
+   "status": "insufficient_evidence",
+   "mode": "deterministic",
+   "criterion": {
+    "key": "turnover",
+    "label": "Annual turnover"
+   },
+   "tender_id": "2025_DIT_885957_1",
+   "tender_selection": "only_tender",
+   "inputs": {
+    "bidder_category": "msme",
+    "lot": null,
+    "as_of": "2025-12-20",
+    "bidder_value": null,
+    "bidder_value_inr": null,
+    "tender_id": null,
+    "intent": "requirement",
+    "provenance": {
+     "bidder category": "question",
+     "as-of date": "question"
+    }
+   },
+   "conclusion": {
+    "text": "The evidence does not contain a annual turnover requirement for tender 2025_DIT_885957_1.",
+    "statements": []
+   },
+   "required_input": [],
+   "source_chain": [],
+   "links": [],
+   "warnings": [
+    "CB_20251121173949-2.pdf: pages 1, 2, 3, 4 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+   ],
+   "review_required": true,
+   "scope_note": "Assesses one qualification criterion only; it is not a full bid-eligibility decision.",
+   "related_passages": [
+    {
+     "chunk_id": 310,
+     "filename": "Tender-Doc.pdf",
+     "page": 16,
+     "text": "• The pre-bid meeting will be held virtually on 25 November 2025, open to all interested bidders. • Bidders should email their queries by 21 November 2025 (17:00 IST) in the specified format. • Consolidated responses to queries will be issued by NeGD on 1st December 2025 as an official corrigendum. • No individual clarifications will be issued beyond this date.",
+     "source_url": "/v1/packs/9c687fc20d17/sources/310"
+    },
+    {
+     "chunk_id": 1001,
+     "filename": "document-3.pdf",
+     "page": 2,
+     "text": "Revised Covenants: Pre-bid meeting (virtual) | 3rd December 2025 | Meeting link to be shared on NeGD website",
+     "source_url": "/v1/packs/9c687fc20d17/sources/1001"
+    },
+    {
+     "chunk_id": 998,
+     "filename": "document-3.pdf",
+     "page": 2,
+     "text": "S. No: 1.; Column 2: 15; Particulars: 1.1 Important Dates; Existing Covenants: Activity Date/Deadline Remarks Release of RFE 18 November Published on 2025 NeGD and CPP portals Last date for 24 November Email: submission 2025 director.pm@di of queries gitalindia.gov.in Pre-bid meeting 28 November Meeting link to (virtual) 2025 be shared on NeGD website Issue of 3rd December Posted on clarifications / 2025 NeGD Website Corrigendum Corrigendum and CPP issued dated 21st portals November 2025 - New date : 10 December 2025 Proposal 15 December Online submission 2025 submission via deadline (15:00 IS",
+     "source_url": "/v1/packs/9c687fc20d17/sources/998"
+    },
+    {
+     "chunk_id": 636,
+     "filename": "Tender-Doc.pdf",
+     "page": 54,
+     "text": "a. NeGD may, at its discretion, organize a pre-bid conference to clarify queries received from potential bidders. b. The date, time, and venue (or virtual link) for the pre-bid conference shall be indicated in",
+     "source_url": "/v1/packs/9c687fc20d17/sources/636"
+    },
+    {
+     "chunk_id": 1377,
+     "filename": "document-3.pdf",
+     "page": 94,
+     "text": "S.NO.: 83; Section No.: 5.2 Eligibility Criteria; Query by Bidder: Kindly confirm whether MSME/startup relaxation applies to both turnover and operational years.; Column 7: Please refer corrigendum.",
+     "source_url": "/v1/packs/9c687fc20d17/sources/1377"
+    },
+    {
+     "chunk_id": 1385,
+     "filename": "document-3.pdf",
+     "page": 95,
+     "text": "S.NO.: 88; Section No.: Section 2.2 - Pre- Bid Queries; Query by Bidder: Should pre-bid queries be submitted to both ai-meity@negd.gov.in and director.pm@digitalindia.gov.in?; Column 7: Please refer corrigendum.",
+     "source_url": "/v1/packs/9c687fc20d17/sources/1385"
+    },
+    {
+     "chunk_id": 783,
+     "filename": "Tender-Doc.pdf",
+     "page": 68,
+     "text": "Bidder shall submit all pre-bid queries in the following format.",
+     "source_url": "/v1/packs/9c687fc20d17/sources/783"
+    },
+    {
+     "chunk_id": 1013,
+     "filename": "document-3.pdf",
+     "page": 3,
+     "text": "Existing Covenants: Opening of Pre- Qualification Bids | 17 December 2025 Corrigendum issued dated 21st November 2025 - New date : 26th December 2025 (16:00 IST) | Conducted online via CPP",
+     "source_url": "/v1/packs/9c687fc20d17/sources/1013"
+    },
+    {
+     "chunk_id": 1384,
+     "filename": "document-3.pdf",
+     "page": 95,
+     "text": "S.NO.: 87; Section No.: Section 2.2 - Pre- Bid Queries; Query by Bidder: The PDF shows a corrupted email ID ('aimeitynegd.gov.in'). Kindly confirm the correct email ID for submitting pre-bid queries.; Column 7: Please refer corrigendum.",
+     "source_url": "/v1/packs/9c687fc20d17/sources/1384"
+    },
+    {
+     "chunk_id": 638,
+     "filename": "Tender-Doc.pdf",
+     "page": 54,
+     "text": "modification in the RFE arising out of the pre-bid conference shall be deemed part of the RFE. e. Bidders may submit their Pre bid queries in the format prescribed at Annexure II of the RFE. 7.3 Amendment of RFE Document",
+     "source_url": "/v1/packs/9c687fc20d17/sources/638"
+    }
+   ],
+   "retrieval": {
+    "system": "bm25",
+    "budget": 10,
+    "seed_count": 10,
+    "chain_reserved": 0,
+    "chain_truncated": false,
+    "context_chunk_ids": [
+     310,
+     1001,
+     998,
+     636,
+     1377,
+     1385,
+     783,
+     1013,
+     1384,
+     638
+    ]
+   },
+   "latency_ms": 5.3
+  }
+ },
+ "N4/linkrag": {
+  "http": 200,
+  "body": {
+   "status": "supported",
+   "mode": "deterministic",
+   "criterion": {
+    "key": "turnover",
+    "label": "Annual turnover"
+   },
+   "tender_id": "2025_DIT_885957_1",
+   "tender_selection": "only_tender",
+   "inputs": {
+    "bidder_category": "msme",
+    "lot": null,
+    "as_of": "2025-12-20",
+    "bidder_value": null,
+    "bidder_value_inr": null,
+    "tender_id": null,
+    "intent": "requirement",
+    "provenance": {
+     "bidder category": "question",
+     "as-of date": "question"
+    }
+   },
+   "conclusion": {
+    "text": "Under tender 2025_DIT_885957_1, clause 5.1.4 (no applicable amendment), the annual turnover requirement for a bidder in the category 'msme' bidding for the lot on 20 December 2025 is INR 50 Crores.",
+    "outcome": "requirement",
+    "statements": [
+     {
+      "text": "Clause 5.1.4 of tender 2025_DIT_885957_1 requires annual turnover of INR 50 Crores for all lots.",
+      "source_ids": [
+       "S1"
+      ]
+     }
+    ],
+    "applicable_rule": {
+     "value_display": "INR 50 Crores",
+     "value_inr": 500000000.0,
+     "comparator": "min",
+     "lots": [],
+     "categories": [],
+     "effective_date": null,
+     "source_id": "S1"
+    }
+   },
+   "required_input": [],
+   "source_chain": [
+    {
+     "source_id": "S1",
+     "role": "base_rule",
+     "relation": null,
+     "chunk_id": 456,
+     "rule_id": 394,
+     "document_id": "500b6056-9257-461d-9d85-e4c2747319ab",
+     "filename": "Tender-Doc.pdf",
+     "document_label": "the base tender document",
+     "tender_id": "2025_DIT_885957_1",
+     "clause": "5.1.4",
+     "page": 32,
+     "quote": "Minimum Requirement / Criteria: The bidder should have an average annual turnover of at least INR 50 Crores during the last three financial years (FY 2022–23, 2023– 24, 2024–25).",
+     "quote_start": 53,
+     "quote_end": 231,
+     "value_display": "INR 50 Crores",
+     "lots": [],
+     "has_original": true,
+     "passage": "S.No.: 2; Eligibility Parameter: Financial Turnover; Minimum Requirement / Criteria: The bidder should have an average annual turnover of at least INR 50 Crores during the last three financial years (FY 2022–23, 2023– 24, 2024–25). MSMEs and Startups may be considered for exemption at NeGD’s discretion.; Evidence / Documents to be Submitted: Certificate from Statutory Auditor / Chartered Accountant indicating annual turnover from last 3 financial years.",
+     "section": "31",
+     "source_url": "/v1/packs/9c687fc20d17/sources/456",
+     "file_url": "/v1/packs/9c687fc20d17/documents/500b6056-9257-461d-9d85-e4c2747319ab/file",
+     "page_url": "/v1/packs/9c687fc20d17/documents/500b6056-9257-461d-9d85-e4c2747319ab/file#page=32"
+    }
+   ],
+   "links": [],
+   "warnings": [
+    "CB_20251121173949-2.pdf: pages 1, 2, 3, 4 have no text layer and could hold controlling evidence. Review them before relying on this answer."
+   ],
+   "review_required": true,
+   "scope_note": "Assesses one qualification criterion only; it is not a full bid-eligibility decision.",
+   "retrieval": {
+    "system": "linkrag",
+    "budget": 10,
+    "seed_count": 20,
+    "chain_reserved": 1,
+    "chain_truncated": false,
+    "context_chunk_ids": [
+     456,
+     310,
+     1001,
+     998,
+     636,
+     1377,
+     1385,
+     783,
+     1013,
+     1384
+    ]
+   },
+   "latency_ms": 5.6
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "note": "Disclosed regression set (2026-11-06). The five LinkRAG answers that were wrong definitive decisions in the blind run, with the controlling passages a correct answer needs. Drafted by the coding agent; pending consultant review like the labels.",
+ "tender_id": "N-21/180/2025-DIC",
+ "cases": {
+  "B01": {"controlling": [{"file": "Document.pdf", "page": 12, "text": "Average Annual Turnover (AAT) of at least ₹ 40 crores in India"}],
+          "expect": {"status": "supported", "outcome": "requirement", "value_inr": 400000000, "intent": "requirement", "bidder_value_inr": null}},
+  "B02": {"controlling": [{"file": "Document.pdf", "page": 12, "text": "Average Annual Turnover (AAT) of at least ₹ 40 crores in India"}],
+          "expect": {"status": "supported", "outcome": "does_not_meet", "value_inr": 400000000, "intent": "compliance", "bidder_value_inr": 300000000}},
+  "B03": {"controlling": [{"file": "Document.pdf", "page": 12, "text": "Average Annual Turnover (AAT) of at least ₹ 40 crores in India"},
+                          {"file": "Corrigendum.pdf", "page": 1, "text": "amend the Average Annual Turnover requirement of Rs. 25 Crore"}],
+          "expect": {"status": "supported", "outcome": "requirement", "value_inr": 400000000, "intent": "requirement", "bidder_value_inr": null}},
+  "B06": {"controlling": [{"file": "Document.pdf", "page": 17, "text": "Bid security of Rs 5,00,000"},
+                          {"file": "Corrigendum.pdf", "page": 1, "text": "EMD is exempt for MSE (Micro and Small Enterprise) who are registered under MSME"}],
+          "expect": {"status": "supported", "outcome": "exempt", "value_inr": null, "intent": "compliance", "bidder_value_inr": null},
+          "authority_rule": {"file": "Corrigendum.pdf", "page": 1, "kind": "exemption"}},
+  "B11": {"controlling": [{"file": "Document.pdf", "page": 12, "text": "Average Annual Turnover (AAT) of at least ₹ 40 crores in India"}],
+          "expect": {"status": "supported", "outcome": "requirement", "value_inr": 400000000, "intent": "requirement", "bidder_value_inr": null}}
+ }
+}

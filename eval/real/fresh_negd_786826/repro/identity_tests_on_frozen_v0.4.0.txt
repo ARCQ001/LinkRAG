@@ -1,0 +1,17 @@
+# tests/test_identity.py run against the frozen snapshots/v0.4.0_pre_fresh backend (2026-11-06)
+# v0.4.0 has no backend/ocr.py or backend/identity.py: stubs were added in the scratch copy (set_engine: no-op;
+# classify_role: raises), so the five role tests fail by construction and the eight end-to-end tests fail on behaviour.
+FAILED tests/test_identity.py::test_spelling_variants_find_the_candidate_and_two_checks_associate_it
+FAILED tests/test_identity.py::test_similar_titles_of_distinct_tenders_are_not_crossed
+FAILED tests/test_identity.py::test_suffixes_1_and_2_linked_by_a_file_number_are_held_for_review
+FAILED tests/test_identity.py::test_unconfirmed_ocr_reading_is_surfaced_and_never_used
+FAILED tests/test_identity.py::test_a_revision_with_no_metadata_is_not_silently_ignored
+FAILED tests/test_identity.py::test_several_amendments_apply_in_document_order_and_other_amounts_stay_out
+FAILED tests/test_identity.py::test_renaming_and_upload_order_do_not_change_outcomes
+FAILED tests/test_identity.py::test_a_pre_bid_table_continuing_without_its_header_keeps_its_columns
+FAILED tests/test_identity.py::test_role_comes_from_the_documents_own_heading[lines0-amendment]
+FAILED tests/test_identity.py::test_role_comes_from_the_documents_own_heading[lines1-amendment]
+FAILED tests/test_identity.py::test_role_comes_from_the_documents_own_heading[lines2-other]
+FAILED tests/test_identity.py::test_role_comes_from_the_documents_own_heading[lines3-annexure]
+FAILED tests/test_identity.py::test_role_comes_from_the_documents_own_heading[lines4-base]
+13 failed, 1 warning in 4.96s

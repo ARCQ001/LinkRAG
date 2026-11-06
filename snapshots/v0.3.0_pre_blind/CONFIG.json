@@ -1,0 +1,17 @@
+{
+ "frozen_at_utc": "2026-11-05T18:07:03+00:00",
+ "purpose": "system code/config frozen BEFORE selecting or reading the blind tender family; no system change after this point counts for the blind result",
+ "RULES_VERSION": 3,
+ "CONTEXT_BUDGET": 10,
+ "SEED_LIMIT": 20,
+ "MAX_LINKS_PER_RULE": 10,
+ "BOILERPLATE": {
+  "min_chars": 30,
+  "jaccard": 0.6,
+  "cluster": 3,
+  "shingles": "word trigrams, digits masked",
+  "minhash": "16 crc32, 8 bands x 2"
+ },
+ "python": "3.12.6",
+ "sqlite": "3.45.3"
+}

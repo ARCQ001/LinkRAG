@@ -1,0 +1,14 @@
+{
+ "tender_id": "2025_DIT_890571_1",
+ "issuer": "National e-Governance Division (NeGD), Ministry of Electronics and Information Technology, Government of India",
+ "title": "Empanelment of Call Centre Agencies for Setup, Operation and Maintenance of Call Centre Services",
+ "archive_pages": [
+  "https://negd.gov.in/empanelment-by-negd/ (row 4: 'Call Centre Agencies for Setup, Operation and Maintenance of Call Centre Services', 2025_DIT_890571_1, empanelled 2026-02-12, valid to 2029-02-11, 10 agencies; fetched 2026-11-05)",
+  "https://negd.gov.in/closed-tender/ pages 1-5 (fetched 2026-11-05): no entry for this family"
+ ],
+ "documents": [
+  {"id": "A_document", "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/03/Document.pdf", "found_via": "empanelment_page", "archive_title": "View Document", "archive_post_date": null},
+  {"id": "B_corrigendum", "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/03/Corrigendum.pdf", "found_via": "empanelment_page", "archive_title": "Corrigendum, if any", "archive_post_date": null},
+  {"id": "C_letter_of_empanelment", "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/03/Letter-of-Empanelment.pdf", "found_via": "empanelment_page", "archive_title": "Letter of Empanelment", "archive_post_date": null}
+ ]
+}

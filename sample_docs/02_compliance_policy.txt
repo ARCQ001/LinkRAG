@@ -1,0 +1,6 @@
+LinkRAG Demo: Compliance and Audit
+
+The Atlas Ledger is governed by the Blue Audit Policy.
+The Blue Audit Policy requires 18 month retention.
+
+This document does not mention Orion Gateway, but it shares Atlas Ledger with the architecture document.

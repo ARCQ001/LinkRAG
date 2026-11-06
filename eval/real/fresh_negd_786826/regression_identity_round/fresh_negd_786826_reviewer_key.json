@@ -1,0 +1,65 @@
+{
+ "note": "Do not show this file to the reviewer until the worksheet is complete.",
+ "mapping": {
+  "F01": {
+   "answer_1": "bm25_suppressed",
+   "answer_2": "linkrag",
+   "answer_3": "bm25"
+  },
+  "F02": {
+   "answer_1": "bm25_suppressed",
+   "answer_2": "bm25",
+   "answer_3": "linkrag"
+  },
+  "F03": {
+   "answer_1": "linkrag",
+   "answer_2": "bm25",
+   "answer_3": "bm25_suppressed"
+  },
+  "F04": {
+   "answer_1": "bm25",
+   "answer_2": "linkrag",
+   "answer_3": "bm25_suppressed"
+  },
+  "F05": {
+   "answer_1": "linkrag",
+   "answer_2": "bm25_suppressed",
+   "answer_3": "bm25"
+  },
+  "F06": {
+   "answer_1": "bm25",
+   "answer_2": "bm25_suppressed",
+   "answer_3": "linkrag"
+  },
+  "F07": {
+   "answer_1": "bm25_suppressed",
+   "answer_2": "linkrag",
+   "answer_3": "bm25"
+  },
+  "F08": {
+   "answer_1": "linkrag",
+   "answer_2": "bm25_suppressed",
+   "answer_3": "bm25"
+  },
+  "F09": {
+   "answer_1": "bm25",
+   "answer_2": "linkrag",
+   "answer_3": "bm25_suppressed"
+  },
+  "F10": {
+   "answer_1": "linkrag",
+   "answer_2": "bm25_suppressed",
+   "answer_3": "bm25"
+  },
+  "F11": {
+   "answer_1": "linkrag",
+   "answer_2": "bm25_suppressed",
+   "answer_3": "bm25"
+  },
+  "F12": {
+   "answer_1": "bm25_suppressed",
+   "answer_2": "bm25",
+   "answer_3": "linkrag"
+  }
+ }
+}
