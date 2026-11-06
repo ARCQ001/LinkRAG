@@ -8,13 +8,13 @@ deterministic offline mode (no provider key). Raw per-question output: `eval/res
   checks it. Reviewer-confirmed citation support is **pending** everywhere. No human-adjudicated score exists yet.
 - These are internal baseline comparisons, not evidence of market superiority, and no such claim is made.
 
-## Release round (2026-11-06, release build v0.6.0)
+## Release round (2026-11-06, release build v0.6.0, audited as v0.6.1)
 
 Details, verification and blockers: `RELEASE.md`. C-DAC is disclosed development data from this round.
 
 | Run | BM25 | BM25 + suppression | LinkRAG |
 |---|---|---|---|
-| C-DAC (12), first run → release | 0/12 → 7/12 | 0/12 → 7/12 | 0/12 → 8/12 (in scope 6/6) |
+| C-DAC (12), first run → release | 0/12 → 6/12 | 0/12 → 6/12 | 0/12 → 7/12 (in scope 6/6) |
 | 890571 (12) | 5/12, unchanged | 2/12, unchanged | 9/12, unchanged |
 | 786826 (12) | 0/12, unchanged | 0/12, unchanged | 0/12, unchanged |
 | 885957 (4), against run 6 | 3/4 → 2/4 | 3/4 → 2/4 | 4/4, unchanged |
@@ -27,6 +27,8 @@ There are no wrong values and no unsupported definitive answers anywhere. BM25 B
 **885957 N1, BM25 variants.** The run made the same four uploads after other packs in the same database. Database-wide FTS statistics moved the amendment out of the BM25 top 10. A new guard withholds the base rule while an accepted change to it was not retrieved, so no wrong value was given. Run alone, the variants pass N1.
 
 No fresh family was run on v0.6.0.
+
+**Audit (v0.6.1).** The v0.6.0 claim that G12 is a confirmed absence was unsupported: RFE page 20 says "Previous Similar Experience". Absence checks now also match related wording and report how coverage was established. The BM25 baselines' abstentions (not their verdicts) use the shared pack-wide rule and link index, as described in `RELEASE.md`.
 
 ## Identity and table round (2026-11-06, frozen as v0.5.0)
 

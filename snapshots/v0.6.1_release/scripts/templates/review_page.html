@@ -1,0 +1,361 @@
+<title>Tender 890571 Blind Review</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: one reading column in three locked steps; each case is a sheet. Step 1 hides every system output and draft. */
+:root {
+  --bg: #f2f4f6; --surface: #ffffff; --sunk: #eceff3; --ink: #17202a; --muted: #586474; --line: #d4dae1;
+  --accent: #1c5a83; --accent-ink: #ffffff;
+  --yes: #1e7449; --partly: #8c6100; --no: #ad2a22; --neutral: #586474;
+  --font-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --radius: 10px;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #10151b; --surface: #171f28; --sunk: #1d2732; --ink: #e4e9ef; --muted: #9ba8b6; --line: #2b3744;
+  --accent: #72b4e2; --accent-ink: #0c1620; --yes: #5fc28f; --partly: #e2b453; --no: #f0877f; --neutral: #9ba8b6;
+  color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #10151b; --surface: #171f28; --sunk: #1d2732; --ink: #e4e9ef; --muted: #9ba8b6; --line: #2b3744;
+  --accent: #72b4e2; --accent-ink: #0c1620; --yes: #5fc28f; --partly: #e2b453; --no: #f0877f; --neutral: #9ba8b6;
+  color-scheme: dark }
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--ink); font: 15px/1.55 var(--font-body); }
+.wrap { max-width: 900px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header.top { border-bottom: 1px solid var(--line); background: var(--surface); }
+header.top .wrap { padding-block: 26px 18px; display: grid; gap: 10px; }
+.eyebrow { margin: 0; font: 500 12px/1.3 var(--font-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+h1 { margin: 0; font-size: 28px; line-height: 1.2; font-weight: 700; text-wrap: balance; }
+.lede { margin: 0; color: var(--muted); max-width: 68ch; }
+.steps { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.steps li { font: 500 12px/1.2 var(--font-mono); padding: 6px 10px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+.steps li[data-on="true"] { background: var(--accent); color: var(--accent-ink); border-color: transparent; }
+.steps li[data-done="true"] { color: var(--yes); border-color: var(--yes); }
+.meta { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; }
+.count { font: 500 13px/1.3 var(--font-mono); font-variant-numeric: tabular-nums; }
+.count b { color: var(--accent); }
+.save { font-size: 13px; padding: 3px 10px; border-radius: 999px; background: var(--sunk); color: var(--muted); }
+.save[data-tone="ok"] { color: var(--yes); } .save[data-tone="warn"] { color: var(--partly); } .save[data-tone="bad"] { color: var(--no); }
+main.wrap { padding-block: 22px 64px; display: grid; gap: 20px; }
+.panel { display: grid; gap: 8px; padding: 16px 18px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.panel h2 { margin: 0; font-size: 16px; }
+.panel p { margin: 0; color: var(--muted); font-size: 14px; max-width: 75ch; }
+.panel ol { margin: 0; padding-left: 20px; display: grid; gap: 4px; max-width: 75ch; }
+.sources { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 14px; }
+a { color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; display: grid; gap: 12px; min-width: 0; }
+.card-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.qid { font: 600 13px/1 var(--font-mono); background: var(--ink); color: var(--surface); padding: 5px 8px; border-radius: 6px; }
+.progress { margin-left: auto; font-size: 12px; color: var(--muted); }
+.progress[data-done="true"] { color: var(--yes); }
+.question { margin: 0; font-size: 18px; line-height: 1.4; font-weight: 600; text-wrap: balance; }
+fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 6px; min-width: 0; }
+legend { padding: 0; font-weight: 600; font-size: 14px; margin-bottom: 4px; }
+.choices { display: flex; flex-wrap: wrap; gap: 6px; }
+.choice { position: relative; }
+.choice input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.choice span { display: inline-block; padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px; font-size: 14px; background: var(--surface); cursor: pointer; user-select: none; }
+.choice input:checked + span { background: var(--accent); color: var(--accent-ink); border-color: transparent; }
+.choice[data-v="yes"] input:checked + span { background: var(--yes); }
+.choice[data-v="partly"] input:checked + span { background: var(--partly); }
+.choice[data-v="no"] input:checked + span { background: var(--no); }
+.choice[data-v="na"] input:checked + span { background: var(--neutral); }
+.choice input:disabled + span { cursor: default; opacity: .75; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+.fld { display: grid; gap: 4px; min-width: 0; }
+.fld label, .fld .lbl { font-size: 13px; font-weight: 600; }
+input[type=text], textarea { width: 100%; font: inherit; font-size: 14px; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; }
+input[type=text]:disabled, textarea:disabled { background: var(--sunk); color: var(--ink); }
+textarea { min-height: 60px; resize: vertical; }
+.checks { display: flex; flex-wrap: wrap; gap: 10px; font-size: 14px; }
+.checks label { display: inline-flex; gap: 6px; align-items: center; }
+.mine { background: var(--sunk); border-radius: 8px; padding: 10px 12px; font-size: 14px; display: grid; gap: 2px; }
+.mine .lbl, .label { font: 500 11px/1.3 var(--font-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.answers { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.answer { border: 1px solid var(--line); border-radius: 8px; padding: 12px; display: grid; gap: 8px; align-content: start; min-width: 0; }
+.answer h3 { margin: 0; font-size: 14px; display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.status { font: 500 11px/1.3 var(--font-mono); letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.concl { margin: 0; font-size: 14px; overflow-wrap: anywhere; }
+.cites { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+.cites li { display: grid; gap: 2px; min-width: 0; }
+.ref { font: 500 12px/1.3 var(--font-mono); color: var(--accent); }
+.quote { font-size: 14px; overflow-wrap: anywhere; }
+.none { margin: 0; font-size: 13px; color: var(--muted); }
+.draft { background: var(--sunk); border-radius: 8px; padding: 12px 14px; display: grid; gap: 6px; }
+.draft p { margin: 0; }
+.bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+button { font: 600 14px/1 var(--font-body); color: var(--accent-ink); background: var(--accent); border: 0; border-radius: 8px; padding: 10px 14px; cursor: pointer; }
+button:disabled { opacity: .45; cursor: not-allowed; }
+button.secondary { background: var(--sunk); color: var(--ink); }
+.hint { font-size: 13px; color: var(--muted); }
+#copy-out { min-height: 120px; font: 12px/1.4 var(--font-mono); }
+@media (max-width: 480px) { h1 { font-size: 23px; } .question { font-size: 16px; } .progress { margin-left: 0; width: 100%; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">Reviewer worksheet · NeGD 2025_DIT_890571_1</p>
+    <h1>Tender 890571 blind review</h1>
+    <p class="lede">Call Centre agencies RFE (Tender No. N-21/180/2025-DIC). Twelve cases in three steps. Step 1 shows only the questions; the system outputs and the coding agent's drafts stay hidden until you lock your own answers.</p>
+    <ol class="steps" id="steps">
+      <li id="st-A">1 · Determine the answers</li><li id="st-B">2 · Review citations</li><li id="st-C">3 · Compare with the draft</li>
+    </ol>
+    <div class="meta">
+      <span class="count" id="count"></span>
+      <span class="save" id="save" data-tone="">Connecting…</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="panel" id="howto" aria-labelledby="howto-title"></section>
+  <div id="cards"></div>
+  <section class="panel" id="advance"></section>
+  <section class="panel" aria-labelledby="export-title">
+    <h2 id="export-title">Can't save here?</h2>
+    <p>Saving needs Contributor access in the owner's organization. Reviewers from outside it can still fill everything in, then copy their entries and send them to the owner, or use the printable worksheets and CSVs.</p>
+    <div class="bar"><button type="button" class="secondary" id="copy">Copy my entries</button></div>
+    <textarea id="copy-out" aria-label="Your entries as JSON" hidden readonly></textarea>
+  </section>
+</main>
+
+<script type="application/json" id="data">__DATA__</script>
+<script>
+(() => {
+  const DATA = JSON.parse(document.getElementById("data").textContent);
+  const STATUS = { supported: "Definite answer", needs_input: "Asked a question first", insufficient_evidence: "Abstained",
+                   conflicting_evidence: "Flagged a conflict" };
+  const TYPES = [["threshold_applies", "Threshold or requirement applies"], ["meets", "Bidder meets it"],
+                 ["does_not_meet", "Bidder does not meet it"], ["exempt", "Exempt"], ["not_required", "Not required"],
+                 ["must_ask", "Must ask the bidder first"], ["not_in_documents", "Not in the documents"], ["other", "Other"]];
+  const DOCS = [["rfe", "RFE (Document.pdf)"], ["corrigendum", "Corrigendum 1 (Corrigendum.pdf)"],
+                ["letter", "Letter of Empanelment"], ["other", "Other"]];
+  const state = { schema: 2, stage: "A", lockedA_at: null, lockedB_at: null, partA: {}, partB: {}, partC: {} };
+  let docRef = null, canSave = false, writing = false, again = false, timer = null, confirmArmed = false;
+
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  const A = id => (state.partA[id] ||= { answerable: null, type: null, value: "", must_ask: "", answer: "", docs: [], pages: "", passages: "", notes: "" });
+  const B = (id, slot) => ((state.partB[id] ||= {})[slot] ||= { verdict: null, note: "" });
+  const C = id => (state.partC[id] ||= { agrees: null, note: "" });
+  const aDone = id => { const a = A(id); return Boolean(a.answerable && a.type && (a.answerable === "no" || a.pages.trim())); };
+  const bDone = (id, slot) => Boolean(B(id, slot).verdict);
+  const cDone = id => Boolean(C(id).agrees);
+
+  function radios(name, legendText, options, current, disabled, onPick) {
+    const fs = el("fieldset"); fs.append(el("legend", null, legendText));
+    const row = el("div", "choices");
+    for (const [value, text] of options) {
+      const wrap = el("label", "choice"); wrap.dataset.v = value;
+      const input = document.createElement("input"); input.type = "radio"; input.name = name; input.value = value;
+      input.id = `${name}-${value}`; input.checked = current === value; input.disabled = disabled;
+      input.addEventListener("change", () => onPick(value));
+      wrap.append(input, el("span", null, text)); row.append(wrap);
+    }
+    fs.append(row); return fs;
+  }
+  function textField(id, labelText, value, multiline, disabled, onInput) {
+    const box = el("div", "fld"); const lab = el("label", null, labelText); lab.htmlFor = id;
+    const input = document.createElement(multiline ? "textarea" : "input");
+    if (!multiline) input.type = "text";
+    input.id = id; input.value = value || ""; input.disabled = disabled;
+    input.addEventListener("input", () => onInput(input.value));
+    box.append(lab, input); return box;
+  }
+  function mineSummary(id) {
+    const a = A(id); const box = el("div", "mine");
+    box.append(el("span", "lbl", "Your Step 1 answer (locked)"));
+    const type = (TYPES.find(t => t[0] === a.type) || [null, "—"])[1];
+    box.append(el("span", null, `${type}${a.value ? " · " + a.value : ""} · documents answer it: ${a.answerable || "—"}`));
+    if (a.answer) box.append(el("span", null, a.answer));
+    if (a.pages) box.append(el("span", "hint", `Pages: ${a.pages}`));
+    return box;
+  }
+
+  function renderHowto() {
+    const h = document.getElementById("howto"); h.replaceChildren();
+    const title = el("h2", null, { A: "Step 1 · Determine each answer yourself", B: "Step 2 · Review the anonymous outputs",
+                                   C: "Step 3 · Compare with the coding agent's draft", done: "Review complete" }[state.stage]);
+    title.id = "howto-title"; h.append(title);
+    const ol = el("ol");
+    const steps = {
+      A: ["Open the two official PDFs below.", "For each case, find the answer, the physical page numbers (the PDF viewer's count) and the controlling passages, with SN / Sl. No.", "Say whether the documents answer the question at all. This is about the documents, not about any software.", "When all 12 are done, lock Step 1. Locked answers can't be changed."],
+      B: ["Each case shows three outputs from different systems, in a different order per case; the systems are not named.", "Judge only whether each output's citations support the decision it gives. Use n/a when it gave no decision."],
+      C: ["The coding agent drafted these answers before any review. Record whether each agrees with your locked Step 1 answer."],
+      done: ["Thank you. Your entries are saved; the owner can read them."]
+    }[state.stage];
+    for (const s of steps) ol.append(el("li", null, s));
+    h.append(ol);
+    const src = el("div", "sources");
+    for (const [href, text] of [["https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/03/Document.pdf", "RFE: Document.pdf (47 pages)"],
+                                ["https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/03/Corrigendum.pdf", "Corrigendum 1: Corrigendum.pdf (5 pages)"]]) {
+      const a = el("a", null, text); a.href = href; a.target = "_blank"; a.rel = "noopener"; src.append(a);
+    }
+    h.append(src);
+  }
+
+  function render() {
+    document.getElementById("st-A").dataset.on = String(state.stage === "A");
+    document.getElementById("st-B").dataset.on = String(state.stage === "B");
+    document.getElementById("st-C").dataset.on = String(state.stage === "C");
+    document.getElementById("st-A").dataset.done = String(state.stage !== "A");
+    document.getElementById("st-B").dataset.done = String(state.stage === "C" || state.stage === "done");
+    document.getElementById("st-C").dataset.done = String(state.stage === "done");
+    renderHowto();
+    const host = document.getElementById("cards"); host.replaceChildren();
+    const lockedA = state.stage !== "A";
+    for (const q of DATA.items) {
+      const card = el("article", "card"); card.id = `q-${q.id}`;
+      const head = el("header", "card-head"); const prog = el("span", "progress"); prog.id = `p-${q.id}`;
+      head.append(el("span", "qid", q.id), prog);
+      card.append(head, el("h2", "question", q.question));
+      if (state.stage === "A") {
+        const a = A(q.id);
+        card.append(radios(`ans-${q.id}`, "Can the official documents answer this question?", [["yes", "Yes"], ["partly", "Partly"], ["no", "No"]],
+                           a.answerable, lockedA, v => { a.answerable = v; changed(); }));
+        card.append(radios(`type-${q.id}`, "Answer type", TYPES, a.type, lockedA, v => { a.type = v; changed(); }));
+        const g = el("div", "grid2");
+        g.append(textField(`val-${q.id}`, "Value, if any (e.g. ₹40 crore)", a.value, false, lockedA, v => { a.value = v; changed(); }),
+                 textField(`ask-${q.id}`, "If the bidder must be asked: what?", a.must_ask, false, lockedA, v => { a.must_ask = v; changed(); }),
+                 textField(`pages-${q.id}`, "Physical page number(s)", a.pages, false, lockedA, v => { a.pages = v; changed(); }));
+        card.append(g);
+        const docs = el("fieldset"); docs.append(el("legend", null, "Source document(s)"));
+        const row = el("div", "checks");
+        for (const [v, text] of DOCS) {
+          const lab = el("label"); const cb = document.createElement("input"); cb.type = "checkbox"; cb.id = `doc-${q.id}-${v}`;
+          cb.checked = a.docs.includes(v); cb.disabled = lockedA;
+          cb.addEventListener("change", () => { a.docs = cb.checked ? [...new Set([...a.docs, v])] : a.docs.filter(x => x !== v); changed(); });
+          lab.append(cb, el("span", null, text)); row.append(lab);
+        }
+        docs.append(row); card.append(docs);
+        card.append(textField(`words-${q.id}`, "Your answer in words", a.answer, true, lockedA, v => { a.answer = v; changed(); }),
+                    textField(`pass-${q.id}`, "Controlling passage(s): quote or describe, with SN / Sl. No.", a.passages, true, lockedA, v => { a.passages = v; changed(); }),
+                    textField(`notes-${q.id}`, "Notes", a.notes, true, lockedA, v => { a.notes = v; changed(); }));
+      } else if (state.stage === "B") {
+        card.append(mineSummary(q.id));
+        const answers = el("div", "answers");
+        for (const o of q.outputs) {
+          const b = B(q.id, o.slot); const box = el("section", "answer");
+          const h = el("h3"); h.append(el("span", null, o.slot.replace("answer_", "Output ")), el("span", "status", STATUS[o.status] || o.status));
+          box.append(h, el("p", "concl", o.conclusion || "(no conclusion text)"));
+          if (o.citations.length) {
+            const ul = el("ul", "cites");
+            for (const c of o.citations) { const li = el("li"); li.append(el("span", "ref", `${c.file} · page ${c.page} · ${c.role.replace(/_/g, " ")}`), el("span", "quote", `“${c.quote}”`)); ul.append(li); }
+            box.append(ul);
+          } else box.append(el("p", "none", "No citations: this output gave no decision."));
+          box.append(radios(`b-${q.id}-${o.slot}`, "Do these citations support its decision?", [["yes", "Yes"], ["partly", "Partly"], ["no", "No"], ["na", "n/a"]],
+                            b.verdict, false, v => { b.verdict = v; changed(); }));
+          box.append(textField(`bn-${q.id}-${o.slot}`, "Note", b.note, false, false, v => { b.note = v; changed(); }));
+          answers.append(box);
+        }
+        card.append(answers);
+      } else {
+        card.append(mineSummary(q.id));
+        const d = el("div", "draft");
+        d.append(el("span", "label", `Coding agent's draft · ${q.draft.status.replace(/_/g, " ")}`), el("p", null, q.draft.text));
+        if (q.draft.rationale) d.append(el("p", "hint", q.draft.rationale));
+        for (const e of q.draft.evidence) d.append(el("p", "hint", `${e.file} · page ${e.page}: “${e.quote}”`));
+        card.append(d);
+        const c = C(q.id);
+        card.append(radios(`c-${q.id}`, "Does the draft agree with your Step 1 answer?", [["yes", "Yes"], ["partly", "Partly"], ["no", "No"]],
+                           c.agrees, state.stage === "done", v => { c.agrees = v; changed(); }));
+        card.append(textField(`cn-${q.id}`, "Note", c.note, false, state.stage === "done", v => { c.note = v; changed(); }));
+      }
+      host.append(card);
+    }
+    renderAdvance(); counts();
+  }
+
+  function counts() {
+    let doneA = 0, doneB = 0, doneC = 0;
+    for (const q of DATA.items) {
+      const p = document.getElementById(`p-${q.id}`);
+      const a = aDone(q.id); doneA += a;
+      const nb = q.outputs.filter(o => bDone(q.id, o.slot)).length; doneB += nb;
+      const c = cDone(q.id); doneC += c;
+      if (!p) continue;
+      if (state.stage === "A") { p.textContent = a ? "Answered" : "Not answered yet"; p.dataset.done = String(a); }
+      else if (state.stage === "B") { p.textContent = `${nb}/${q.outputs.length} outputs judged`; p.dataset.done = String(nb === q.outputs.length); }
+      else { p.textContent = c ? "Compared" : "Not compared yet"; p.dataset.done = String(c); }
+    }
+    const slots = DATA.items.reduce((n, q) => n + q.outputs.length, 0);
+    document.getElementById("count").textContent =
+      `Step 1: ${doneA}/${DATA.items.length} answered · Step 2: ${doneB}/${slots} judged · Step 3: ${doneC}/${DATA.items.length} compared`;
+    const btn = document.getElementById("advance-btn");
+    if (btn) btn.disabled = state.stage === "A" ? doneA < DATA.items.length : state.stage === "B" ? doneB < slots : doneC < DATA.items.length;
+    return { doneA, doneB, doneC, slots };
+  }
+
+  function renderAdvance() {
+    const box = document.getElementById("advance"); box.replaceChildren();
+    if (state.stage === "done") { box.append(el("h2", null, "All three steps are complete"), el("p", null, `Step 1 locked ${state.lockedA_at || ""}; Step 2 locked ${state.lockedB_at || ""}.`)); return; }
+    const labels = { A: ["Lock Step 1 and show the outputs", "Locking keeps your own answers exactly as they are now; you can't change them afterwards."],
+                     B: ["Lock Step 2 and show the drafts", "Locking keeps your citation judgments as they are now."],
+                     C: ["Finish the review", "Saves your comparisons and closes the worksheet."] }[state.stage];
+    box.append(el("h2", null, labels[0]), el("p", null, labels[1]));
+    const bar = el("div", "bar");
+    const btn = el("button", null, labels[0]); btn.type = "button"; btn.id = "advance-btn";
+    const hint = el("span", "hint", ""); hint.id = "advance-hint";
+    btn.addEventListener("click", () => {
+      if (!confirmArmed) { confirmArmed = true; btn.textContent = "Click again to confirm"; hint.textContent = "This can't be undone."; return; }
+      confirmArmed = false;
+      const now = new Date().toISOString();
+      if (state.stage === "A") { state.stage = "B"; state.lockedA_at = now; }
+      else if (state.stage === "B") { state.stage = "C"; state.lockedB_at = now; }
+      else { state.stage = "done"; }
+      render(); changed(); window.scrollTo(0, 0);
+    });
+    bar.append(btn, hint); box.append(bar);
+  }
+
+  function saveState(text, tone) { const s = document.getElementById("save"); s.textContent = text; s.dataset.tone = tone || ""; }
+  function changed() { counts(); if (!canSave) return; saveState("Saving…", ""); clearTimeout(timer); timer = setTimeout(flush, 600); }
+  async function flush() {
+    if (!docRef || !canSave) return;
+    if (writing) { again = true; return; }
+    writing = true;
+    try {
+      await docRef.set(JSON.parse(JSON.stringify({ ...state, family: "2025_DIT_890571_1", updatedAt: new Date().toISOString() })));
+      saveState("Saved", "ok");
+    } catch (e) {
+      if (e && e.code === "invalid_argument") { canSave = false; saveState("View only: copy your entries at the bottom", "warn"); }
+      else if (e && e.code === "quota_exceeded") saveState("Storage is full; copy your entries at the bottom", "bad");
+      else saveState("Not saved yet; your next change will retry", "bad");
+    } finally { writing = false; if (again) { again = false; flush(); } }
+  }
+  function adopt(saved) {
+    if (!saved || saved.schema !== 2) return false;
+    for (const k of ["stage", "lockedA_at", "lockedB_at"]) if (saved[k] !== undefined) state[k] = saved[k];
+    for (const part of ["partA", "partB", "partC"]) if (saved[part] && typeof saved[part] === "object") state[part] = JSON.parse(JSON.stringify(saved[part]));
+    if (!["A", "B", "C", "done"].includes(state.stage)) state.stage = "A";
+    return true;
+  }
+
+  document.getElementById("copy").addEventListener("click", async () => {
+    const text = JSON.stringify({ family: "2025_DIT_890571_1", ...state }, null, 1);
+    const out = document.getElementById("copy-out"); out.value = text; out.hidden = false;
+    const btn = document.getElementById("copy");
+    try { await navigator.clipboard.writeText(text); btn.textContent = "Copied"; }
+    catch { out.focus(); out.select(); btn.textContent = "Select the text and copy it"; }
+  });
+
+  render();
+  (async () => {
+    if (!window.claude || !window.claude.use) { saveState("Saving isn't available outside claude.ai; copy your entries at the bottom", "warn"); return; }
+    const [db, user] = await Promise.all([window.claude.use("db"), window.claude.use("user")]);
+    const uid = user ? await user.id() : null;
+    if (!db || !uid) { saveState("Sign in to claude.ai to save; you can still copy your entries", "warn"); return; }
+    docRef = db.doc("reviews/" + uid);
+    const slow = setTimeout(() => saveState("Can't reach your saved entries yet; new entries will save when it connects", "warn"), 10000);
+    try {
+      const snap = await docRef.get(); clearTimeout(slow);
+      const had = snap.exists && adopt(snap.data());
+      canSave = true; if (had) render();
+      saveState(had ? "Saved entries loaded" : "Ready: entries save as you go", "ok");
+    } catch (e) { clearTimeout(slow); canSave = true; saveState("Couldn't load saved entries; new entries will still try to save", "warn"); }
+  })();
+})();
+</script>

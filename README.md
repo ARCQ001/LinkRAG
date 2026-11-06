@@ -168,8 +168,8 @@ Legacy (default pack only, unchanged response shapes): `GET /`, `GET /v1/health`
 - When the question names no tender, the tender with the most documents in the pack is used (stated in a warning);
   ties ask the user.
 - Category matching is lexical (with aliases defined in the pack); it does not reason about category hierarchies.
-- **Release v0.6.0 (2026-11-06):** on the C-DAC family, now disclosed development data, LinkRAG answers 8 of 12
-  correctly (all 6 in-scope answerable questions), with no wrong definitive answer in any family. No fresh family has
+- **Release v0.6.0 (2026-11-06):** on the C-DAC family, now disclosed development data, LinkRAG answers 7 of 12
+  correctly (all 6 in-scope answerable questions; G12 is an uninterpreted absence, see RELEASE.md), with no wrong definitive answer in any family. No fresh family has
   been run on this build yet, and no human review exists (RELEASE.md, "Not met").
 - **Real-document status (2026-11-06, v0.5.0 first run).** On the latest untouched family, C-DAC's AI Service Providers RFE (a
   different issuer, code frozen before selection), the system gave no definitive answer:

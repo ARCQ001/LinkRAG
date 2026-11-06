@@ -140,6 +140,16 @@ def test_a_document_with_only_a_scoring_slab_is_not_reported_as_lacking_turnover
     assert "not a finding that the documents lack it" in held["conclusion"]["text"]
 
 
+def test_related_wording_blocks_a_confirmed_absence(client):
+    pack = pack_of(client, [("rfe.pdf", base_doc(extra_pages=[
+        "<p>8. Technical Evaluation</p><p>6 Previous Similar Experience with Government Departments: 3 or more "
+        "completed projects earn 10 marks.</p>"])), ("corr.pdf", date_corrigendum())])
+    held = ask(client, pack, "What minimum value of similar works must a bidder have completed?")
+    assert held["status"] == "insufficient_evidence" and held["absence"]["kind"] == "not_interpreted"
+    assert any(p["page"] == 3 and p["why"] == "uses related wording" for p in held["absence"]["pages"])
+    assert "not citations" in held["absence"]["pages_provenance"]
+
+
 # ---- absence: blockers before "not in the documents" ----------------------------------------------------------------
 
 def test_confirmed_absence_only_when_no_readable_passage_mentions_the_criterion(client):
@@ -147,6 +157,9 @@ def test_confirmed_absence_only_when_no_readable_passage_mentions_the_criterion(
     held = ask(client, pack, "What minimum net worth must a bidder have?")
     assert held["status"] == "insufficient_evidence" and held["absence"]["kind"] == "confirmed_absence"
     assert held["review_required"] is False and set(held["absence"]["searched_documents"]) == {"rfe.pdf", "corr.pdf"}
+    coverage = held["absence"]["coverage"]
+    assert coverage["passages_searched"] > 0 and "net worth" in coverage["terms"] and "lexical" in coverage["method"]
+    assert "lexical check" in held["conclusion"]["text"]
 
 
 def test_a_requirement_in_an_unassociated_document_is_never_reported_absent(client):

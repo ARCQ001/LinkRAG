@@ -16,14 +16,16 @@
 >
 > | System | Total correct | Answerable in scope |
 > |---|---|---|
-> | LinkRAG | 0/12 → 8/12 | 6/6 |
-> | BM25 | 0/12 → 7/12 | 6/6 |
-> | BM25 + suppression | 0/12 → 7/12 | 6/6 |
+> | LinkRAG | 0/12 → 7/12 | 6/6 |
+> | BM25 | 0/12 → 6/12 | 6/6 |
+> | BM25 + suppression | 0/12 → 6/12 | 6/6 |
 >
 > No system gave a wrong value or an unsupported definitive answer. Every stage passes (`repro/after_release_round/`).
 >
 > G12's first-run abstention is re-scored as `unconfirmed_absence`: the RFE was unassociated, so the absence was
-> never established. It is a confirmed absence now. These are development results on a family the repairs were made
+> never established. The v0.6.0 release called G12 a confirmed absence. That was unsupported, because page 20 says
+> "Previous Similar Experience". In v0.6.1 the answer is `not_interpreted` and lists that page, so G12 is not counted
+> correct; the release-round counts above already reflect it. These are development results on a family the repairs were made
 > for, not a fresh evaluation.
 
 **Status: one run, scored against the coding agent's draft labels; consultant verdicts pending.** No human-adjudicated

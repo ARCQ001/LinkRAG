@@ -315,6 +315,15 @@ DELETE_RE = re.compile(r"\b(?:this|the|said)\s+(?:clause|condition|criterion|req
 REQUIREMENT_CUE_RE = re.compile(r"\b(?:shall|should|must)\s+(?:(?:also|additionally|further|necessarily|mandatorily|"
                                 r"compulsorily|invariably|essentially)\s+){0,2}(?:have|possess|maintain|show|"
                                 r"demonstrate)\b", re.I)
+# Wording related to a criterion that is not one of its terms ("Previous Similar Experience" for similar-work value).
+# A passage using it means the documents may address the criterion, so its absence cannot be confirmed lexically.
+RELATED_TERMS = {
+    "turnover": re.compile(r"\b(?:turnover|revenue)\b", re.I),
+    "net_worth": re.compile(r"\bnet[\s-]*worth\b", re.I),
+    "similar_work": re.compile(r"\bsimilar\s+(?:experience|projects?|assignments?|nature|works?|services)\b|"
+                               r"\bcompleted\s+(?:projects?|works?|assignments?)\b|\bwork\s+experience\b", re.I),
+    "emd": re.compile(r"\bearnest\b|\bbid\s+secur\w+|\bEMD\b"),
+}
 # "minimum ₹120 crore: 10 marks": a band that earns marks is a scoring slab even when it says "minimum".
 MARKS_RE = re.compile(r"\b\d+(?:\.\d+)?\s*marks?\b|\badditional\s+marks?\b", re.I)
 # "In lieu of the Earnest Money Deposit (EMD), the bidder must submit a Bid Securing Declaration": the declaration
@@ -2157,8 +2166,14 @@ class Answerer:
         existing = [r for r in ctx.rules.values() if r["kind"] == "requirement" and r.get("criterion") == criterion
                     and r.get("tender_id") and (tender is None or r["tender_id"] == tender)]
         with_rule = {r["chunk_id"] for r in ctx.rules.values() if r.get("criterion") == criterion}
-        mentions = [c for c in ctx.corpus if c["document_id"] in relevant and c["chunk_id"] not in with_rule
-                    and any(found[0] == criterion for found in find_criteria(c["content"]))]
+        searched = [c for c in ctx.corpus if c["document_id"] in relevant]
+        related = RELATED_TERMS.get(criterion)
+        mentions = [(c, "uses the criterion's terms" if any(f[0] == criterion for f in find_criteria(c["content"]))
+                     else "uses related wording") for c in searched if c["chunk_id"] not in with_rule
+                    and (any(f[0] == criterion for f in find_criteria(c["content"]))
+                         or (related and related.search(c["content"])))]
+        table_warnings = sorted({doc["display_name"] for d, doc in ctx.docs.items() if d in relevant
+                                 and any("table" in w and "ambiguous" in w for w in doc.get("warnings") or [])})
         unreadable = [(doc["display_name"], doc["unreadable_pages"]) for d, doc in ctx.docs.items()
                       if d in relevant and doc.get("unreadable_pages")]
         subject = f"{label.lower()} requirement" + (f" for tender {tender}" if tender else "")
@@ -2180,24 +2195,38 @@ class Answerer:
             text = (f"No supporting passage was retrieved for the {subject}, but the pack holds one (see the pages "
                     "listed). No answer is given from evidence that was not retrieved.")
         elif mentions:
-            kind, pages = "not_interpreted", [where(c["chunk_id"], "mentions the criterion") for c in mentions[:5]]
-            text = (f"No {subject} could be read from the documents, but the pages listed mention "
-                    f"{label.lower()}. The requirement may be stated there in a form this version does not "
-                    "interpret; check those pages. This is not a finding that the documents lack it.")
+            kind, pages = "not_interpreted", [where(c["chunk_id"], why) for c, why in mentions[:5]]
+            text = (f"No {subject} could be read from the documents, but the pages listed use its terms or related "
+                    "wording. The documents may address it in a form this version does not interpret; check those "
+                    "pages. This is not a finding that the documents lack it.")
         elif unreadable:
             kind, pages = "unreadable", []
             text = (f"No {subject} was found in the readable text, but these pages have no text layer and were not "
                     "searched: " + "; ".join(f"{n} pages {', '.join(map(str, p))}" for n, p in unreadable) + ".")
         else:
-            searched = [doc["display_name"] for d, doc in ctx.docs.items() if d in relevant]
+            n = len(relevant)
             kind, pages = "confirmed_absence", []
-            text = (f"The documents do not contain a {subject}: no passage of the {len(searched)} document"
-                    f"{'s' if len(searched) != 1 else ''} searched mentions {label.lower()}, and every page of them "
-                    "has a text layer.")
+            text = (f"No {subject} was found: no stored passage of the {n} document{'s' if n != 1 else ''} searched "
+                    f"uses the {label.lower()} terms or the related wording this version matches, and every page of "
+                    "them has a text layer. This is a lexical check of the extracted text, not a reading of each page."
+                    + (" Tables in " + ", ".join(table_warnings) + " were flagged as ambiguous during extraction; "
+                       "review them before relying on this." if table_warnings else ""))
         out["status"] = "insufficient_evidence"
-        out["review_required"] = kind != "confirmed_absence"
-        out["absence"] = {"kind": kind, "pages": pages,
-                          "searched_documents": sorted(ctx.docs[d]["display_name"] for d in relevant)}
+        out["review_required"] = kind != "confirmed_absence" or bool(table_warnings)
+        out["absence"] = {
+            "kind": kind, "pages": pages,
+            "searched_documents": sorted(ctx.docs[d]["display_name"] for d in relevant),
+            # How coverage was established, so the claim can be checked: what was searched and with what.
+            "coverage": {"method": "lexical match over every stored passage of the searched documents (documents "
+                                   "of this tender and documents with no tender); not semantic",
+                         "terms": sorted(alias for alias, ck in _CRIT_ALIASES if ck == criterion),
+                         "related_wording": related.pattern if related else None,
+                         "passages_searched": len(searched),
+                         "pages_without_text_layer": sum(len(p) for _, p in unreadable),
+                         "documents_with_ambiguous_tables": table_warnings},
+            # The listed pages come from the pack's rule/link index or this scan, not from the retrieved evidence;
+            # they are not citations and no verdict is drawn from them.
+            "pages_provenance": "pack rule and link index or pack-wide text scan; not retrieved evidence, not citations"}
         out["conclusion"] = {"text": text, "statements": []}
         out["related_passages"] = self._related(ctx, context_ids)
         return out
