@@ -409,7 +409,9 @@ b9bbc6e80a8498ec01f996f71ed673104a1d85ffabc5abae18c45d739756a4b9  snapshots/v0.6
 8de616948bdc11bb539daa8ef4a11a836365e264ad40ceeab7761095efd626a4  eval/real/negd_885957/runs/8_v0.6.1_package/located_evidence.json
 0210f05300283029af2a3a8d7299fd5d9e97d4c99ea64191e04530aaded2d30d  eval/real/negd_885957/runs/8_v0.6.1_package/raw_answers.json
 d883d6dd47c5c5d35a3c2d0604651dfaa25aa02100a5802b578f237f839b4ac7  eval/real/negd_885957/runs/8_v0.6.1_package/summary.md
-4c0dde962eafc392b31cf204639eaddcd421b807625c0c9da0aee00f52a5fb18  eval/real/fresh3_selection.md
+# fresh3_selection.md is an append-only selection log: its first version (rule v1 and its outcome) is in commit
+# 1d3e27b; amendment v2 and its outcome were appended on 2026-11-06 with the owner's approval.
+a8f07f7c30f02d8f640f781fb489f6dfde9775132cc8bfa425c402d715d0976d  eval/real/fresh3_selection.md
 5a66982e9296e254cdc6d85bcf4ea95b1e8710aceeec8def88588417a69b4357  eval/real/fresh_cdac_asp/regression_v0.6.1_package/fresh_cdac_asp.json
 2c538184a7a67eb8ffc826948fe8bb5a324736a896523b24d76d19e163ea2c12  eval/real/fresh_cdac_asp/regression_v0.6.1_package/fresh_cdac_asp.md
 19080acc8bfe8cadfc1110e51f343414f4d99b95790a5915c0d4060de730ff98  eval/real/blind_negd_890571/regression_v0.6.1_package/blind_negd_890571.json
