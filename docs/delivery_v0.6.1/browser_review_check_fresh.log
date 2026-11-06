@@ -1,0 +1,9 @@
+PASS ambiguous association listed with a confirm action
+PASS supporting pages linked
+PASS answer asks for the association review instead of answering
+PASS after confirming, the answer is recomputed: Rs. 120 Crore
+PASS answer marked as relying on a human-confirmed association
+PASS citation opens the original at #page=2
+PASS original PDF served for the citation
+PASS rejecting the accepted association removes its rules from the answer
+PASS [fresh] no JavaScript errors ([])

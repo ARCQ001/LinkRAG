@@ -1,0 +1,36 @@
+$ sha256sum $REPO/dist/linkrag_beta_v0.6.1.zip
+  exit 0
+$ unzip -q $REPO/dist/linkrag_beta_v0.6.1.zip
+  exit 0
+$ py -3.12 -m venv .venv
+  exit 0
+$ ./.venv/Scripts/python.exe -m pip install -q -r requirements-tested.txt
+  exit 0
+$ ./.venv/Scripts/python.exe -m pytest -q --no-header -p no:cacheprovider
+  exit 0
+105 passed, 1 warning in 40.39s
+$ ./.venv/Scripts/python.exe -m pip install -q playwright==1.64.1
+  exit 0
+health: {"status":"ok","mode":"offline_demo","tender_mode":"deterministic","model_assist_available":false,"schema_version":5,"interrupted_jobs_on_start":0}
+$ ./.venv/Scripts/python.exe -m scripts.seed_demo --url http://127.0.0.1:8000
+  exit 0
+$ ./.venv/Scripts/python.exe -m scripts.seed_review_demo --url http://127.0.0.1:8000
+  exit 0
+$ ./.venv/Scripts/python.exe -m scripts.browser_check --url http://127.0.0.1:8000
+  exit 0
+$ ./.venv/Scripts/python.exe -m scripts.browser_review_check --url http://127.0.0.1:8000
+  exit 0
+server stopped; restarting on the same data folder
+$ ./.venv/Scripts/python.exe -m scripts.browser_check --url http://127.0.0.1:8000 --reuse Browser check 154628
+  exit 0
+$ ./.venv/Scripts/python.exe -m scripts.browser_review_check --url http://127.0.0.1:8000 --reuse
+  exit 0
+$ ./.venv/Scripts/python.exe -m scripts.evaluate --manifest eval/real/fresh_cdac_asp/manifest.json --url http://127.0.0.1:8001 --compare bm25,bm25_suppressed,linkrag --out $BASE/smoke/fresh_cdac_asp --run-label PACKAGED-BUILD SMOKE RUN of dist/linkrag_beta_v0.6.1.zip (fresh venv), live server 127.0.0.1, automatic associations only; disclosed family
+  exit 0
+$ ./.venv/Scripts/python.exe -m scripts.evaluate --manifest eval/real/blind_negd_890571/manifest.json --url http://127.0.0.1:8001 --compare bm25,bm25_suppressed,linkrag --out $BASE/smoke/blind_negd_890571 --run-label PACKAGED-BUILD SMOKE RUN of dist/linkrag_beta_v0.6.1.zip (fresh venv), live server 127.0.0.1, automatic associations only; disclosed family
+  exit 0
+$ ./.venv/Scripts/python.exe -m scripts.evaluate --manifest eval/real/fresh_negd_786826/manifest.json --url http://127.0.0.1:8001 --compare bm25,bm25_suppressed,linkrag --out $BASE/smoke/fresh_negd_786826 --run-label PACKAGED-BUILD SMOKE RUN of dist/linkrag_beta_v0.6.1.zip (fresh venv), live server 127.0.0.1, automatic associations only; disclosed family
+  exit 0
+$ ./.venv/Scripts/python.exe -m scripts.real_diagnostic --url http://127.0.0.1:8001 --db $BASE/smoke.sqlite3 --spec eval/real/negd_885957/diagnostic.json --gold eval/real/negd_885957/diagnostic_gold.json --out $BASE/smoke/negd_885957 --systems bm25,bm25_suppressed,linkrag --label 8 packaged v0.6.1
+  exit 0
+done

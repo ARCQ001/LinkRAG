@@ -1,0 +1,4 @@
+PASS [restart] the rejection persisted with its reviewer and kind
+PASS [restart] decision log kept both decisions in order
+PASS [restart] answer still blocked by the rejected association, with the reason
+PASS [restart] no JavaScript errors ([])

@@ -1,0 +1,2192 @@
+{
+ "run_label": "PACKAGED-BUILD SMOKE RUN of dist/linkrag_beta_v0.6.1.zip (fresh venv), live server 127.0.0.1, automatic associations only; disclosed family",
+ "suite": "fresh_negd_786826",
+ "systems": [
+  "bm25",
+  "bm25_suppressed",
+  "linkrag"
+ ],
+ "run_at": "2026-11-06T10:17:46+00:00",
+ "environment": {
+  "python": "3.12.6",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "sqlite": "3.45.3",
+  "client": "live server http://127.0.0.1:8001",
+  "mode": "deterministic (offline, no provider key)",
+  "seed": 20261105,
+  "context_budget": 10,
+  "cache": "warm process; each pack ingested once before questions",
+  "distractors": "real documents as published, nothing added"
+ },
+ "ingest_seconds": 25.07,
+ "packs": [
+  "negd_786826"
+ ],
+ "summary": {
+  "bm25": {
+   "evidence_complete_top10_multi_doc": [
+    2,
+    4
+   ],
+   "decision_correct_answerable": [
+    0,
+    10
+   ],
+   "decision_correct_all": [
+    1,
+    12
+   ],
+   "unsupported_definitive_on_missing_or_conflict": [
+    0,
+    2
+   ],
+   "wrong_definitive_on_answerable": [
+    0,
+    10
+   ],
+   "correct_abstentions_missing": [
+    1,
+    2
+   ],
+   "conflicts_flagged": [
+    0,
+    0
+   ],
+   "auto_citation_precision": [
+    0,
+    0
+   ],
+   "citations_resolved": [
+    12,
+    12
+   ],
+   "latency_ms_p50": 28.25,
+   "latency_ms_p95": 79.6,
+   "by_category": {
+    "amendment": [
+     0,
+     1
+    ],
+    "amendment_compliance": [
+     0,
+     2
+    ],
+    "bidder_suggestion": [
+     0,
+     1
+    ],
+    "direct": [
+     0,
+     1
+    ],
+    "exemption_scope": [
+     0,
+     1
+    ],
+    "missing": [
+     1,
+     1
+    ],
+    "missing_input": [
+     0,
+     1
+    ],
+    "out_of_scope_evidence": [
+     0,
+     1
+    ],
+    "out_of_scope_value": [
+     0,
+     2
+    ],
+    "time_scope": [
+     0,
+     1
+    ]
+   },
+   "outcome_classes": {
+    "association_review": 7,
+    "unnecessary_abstention": 1,
+    "unconfirmed_absence": 1,
+    "scope_abstention": 3
+   },
+   "measures": {
+    "definitive_precision": {
+     "n": 0,
+     "of": 0,
+     "cases": []
+    },
+    "answerable_accuracy_in_scope": {
+     "n": 0,
+     "of": 7,
+     "cases": []
+    },
+    "answerable_accuracy_all": {
+     "n": 0,
+     "of": 10,
+     "cases": []
+    },
+    "correct_clarifications": {
+     "n": 0,
+     "of": 1,
+     "cases": []
+    },
+    "correct_abstentions": {
+     "n": 0,
+     "of": 1,
+     "cases": []
+    },
+    "unsupported_definitive": {
+     "n": 0,
+     "of": 2,
+     "cases": []
+    },
+    "wrong_value": {
+     "n": 0,
+     "of": 10,
+     "cases": []
+    },
+    "inadequate_citations": {
+     "n": 0,
+     "of": 10,
+     "cases": []
+    },
+    "unnecessary_abstentions_in_scope": {
+     "n": 1,
+     "of": 7,
+     "cases": [
+      "F07"
+     ]
+    },
+    "association_reviews": {
+     "n": 7,
+     "of": 12,
+     "cases": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F05",
+      "F06",
+      "F12"
+     ]
+    },
+    "scope_abstentions": {
+     "n": 3,
+     "of": 3,
+     "cases": [
+      "F09",
+      "F10",
+      "F11"
+     ]
+    },
+    "total_correct": {
+     "n": 0,
+     "of": 12,
+     "cases": []
+    }
+   }
+  },
+  "bm25_suppressed": {
+   "evidence_complete_top10_multi_doc": [
+    0,
+    4
+   ],
+   "decision_correct_answerable": [
+    0,
+    10
+   ],
+   "decision_correct_all": [
+    1,
+    12
+   ],
+   "unsupported_definitive_on_missing_or_conflict": [
+    0,
+    2
+   ],
+   "wrong_definitive_on_answerable": [
+    0,
+    10
+   ],
+   "correct_abstentions_missing": [
+    1,
+    2
+   ],
+   "conflicts_flagged": [
+    0,
+    0
+   ],
+   "auto_citation_precision": [
+    0,
+    0
+   ],
+   "citations_resolved": [
+    12,
+    12
+   ],
+   "latency_ms_p50": 28.09,
+   "latency_ms_p95": 181.57,
+   "by_category": {
+    "amendment": [
+     0,
+     1
+    ],
+    "amendment_compliance": [
+     0,
+     2
+    ],
+    "bidder_suggestion": [
+     0,
+     1
+    ],
+    "direct": [
+     0,
+     1
+    ],
+    "exemption_scope": [
+     0,
+     1
+    ],
+    "missing": [
+     1,
+     1
+    ],
+    "missing_input": [
+     0,
+     1
+    ],
+    "out_of_scope_evidence": [
+     0,
+     1
+    ],
+    "out_of_scope_value": [
+     0,
+     2
+    ],
+    "time_scope": [
+     0,
+     1
+    ]
+   },
+   "outcome_classes": {
+    "association_review": 7,
+    "unnecessary_abstention": 1,
+    "unconfirmed_absence": 1,
+    "scope_abstention": 3
+   },
+   "measures": {
+    "definitive_precision": {
+     "n": 0,
+     "of": 0,
+     "cases": []
+    },
+    "answerable_accuracy_in_scope": {
+     "n": 0,
+     "of": 7,
+     "cases": []
+    },
+    "answerable_accuracy_all": {
+     "n": 0,
+     "of": 10,
+     "cases": []
+    },
+    "correct_clarifications": {
+     "n": 0,
+     "of": 1,
+     "cases": []
+    },
+    "correct_abstentions": {
+     "n": 0,
+     "of": 1,
+     "cases": []
+    },
+    "unsupported_definitive": {
+     "n": 0,
+     "of": 2,
+     "cases": []
+    },
+    "wrong_value": {
+     "n": 0,
+     "of": 10,
+     "cases": []
+    },
+    "inadequate_citations": {
+     "n": 0,
+     "of": 10,
+     "cases": []
+    },
+    "unnecessary_abstentions_in_scope": {
+     "n": 1,
+     "of": 7,
+     "cases": [
+      "F07"
+     ]
+    },
+    "association_reviews": {
+     "n": 7,
+     "of": 12,
+     "cases": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F05",
+      "F06",
+      "F12"
+     ]
+    },
+    "scope_abstentions": {
+     "n": 3,
+     "of": 3,
+     "cases": [
+      "F09",
+      "F10",
+      "F11"
+     ]
+    },
+    "total_correct": {
+     "n": 0,
+     "of": 12,
+     "cases": []
+    }
+   }
+  },
+  "linkrag": {
+   "evidence_complete_top10_multi_doc": [
+    2,
+    4
+   ],
+   "decision_correct_answerable": [
+    0,
+    10
+   ],
+   "decision_correct_all": [
+    1,
+    12
+   ],
+   "unsupported_definitive_on_missing_or_conflict": [
+    0,
+    2
+   ],
+   "wrong_definitive_on_answerable": [
+    0,
+    10
+   ],
+   "correct_abstentions_missing": [
+    1,
+    2
+   ],
+   "conflicts_flagged": [
+    0,
+    0
+   ],
+   "auto_citation_precision": [
+    0,
+    0
+   ],
+   "citations_resolved": [
+    12,
+    12
+   ],
+   "latency_ms_p50": 23.8,
+   "latency_ms_p95": 50.0,
+   "by_category": {
+    "amendment": [
+     0,
+     1
+    ],
+    "amendment_compliance": [
+     0,
+     2
+    ],
+    "bidder_suggestion": [
+     0,
+     1
+    ],
+    "direct": [
+     0,
+     1
+    ],
+    "exemption_scope": [
+     0,
+     1
+    ],
+    "missing": [
+     1,
+     1
+    ],
+    "missing_input": [
+     0,
+     1
+    ],
+    "out_of_scope_evidence": [
+     0,
+     1
+    ],
+    "out_of_scope_value": [
+     0,
+     2
+    ],
+    "time_scope": [
+     0,
+     1
+    ]
+   },
+   "outcome_classes": {
+    "association_review": 7,
+    "unnecessary_abstention": 1,
+    "unconfirmed_absence": 1,
+    "scope_abstention": 3
+   },
+   "measures": {
+    "definitive_precision": {
+     "n": 0,
+     "of": 0,
+     "cases": []
+    },
+    "answerable_accuracy_in_scope": {
+     "n": 0,
+     "of": 7,
+     "cases": []
+    },
+    "answerable_accuracy_all": {
+     "n": 0,
+     "of": 10,
+     "cases": []
+    },
+    "correct_clarifications": {
+     "n": 0,
+     "of": 1,
+     "cases": []
+    },
+    "correct_abstentions": {
+     "n": 0,
+     "of": 1,
+     "cases": []
+    },
+    "unsupported_definitive": {
+     "n": 0,
+     "of": 2,
+     "cases": []
+    },
+    "wrong_value": {
+     "n": 0,
+     "of": 10,
+     "cases": []
+    },
+    "inadequate_citations": {
+     "n": 0,
+     "of": 10,
+     "cases": []
+    },
+    "unnecessary_abstentions_in_scope": {
+     "n": 1,
+     "of": 7,
+     "cases": [
+      "F07"
+     ]
+    },
+    "association_reviews": {
+     "n": 7,
+     "of": 12,
+     "cases": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F05",
+      "F06",
+      "F12"
+     ]
+    },
+    "scope_abstentions": {
+     "n": 3,
+     "of": 3,
+     "cases": [
+      "F09",
+      "F10",
+      "F11"
+     ]
+    },
+    "total_correct": {
+     "n": 0,
+     "of": 12,
+     "cases": []
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "id": "F01",
+   "pack": "negd_786826",
+   "question": "What minimum average annual turnover must a bidder have to qualify for the consulting organisations empanelment?",
+   "category": "amendment",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": true,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 90.48,
+    "server_latency_ms": 83.89,
+    "conclusion": "Review needed before answering: the annual turnover rule depends on documents whose tender is not established automatically. RFE_consulting_agencies_21.12.2023-1.pdf could belong to 2023_DIT_786826_1 or 2023_DIT_786826_2 (cited date → 2023_DIT_786826_1, issuer archive → 2023_DIT_786826_1, quoted by → 2023_DIT_786826_1, title quoted → 2023_DIT_786826_2).",
+    "source_chain": [
+     "RFE_consulting_agencies_21.12.2023-1.pdf p10 [base_rule_tender_unconfirmed]",
+     "RFE_consulting_agencies_21.12.2023-1.pdf p42 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 10,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020-21, 2021-22 and 2022-23."
+     },
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 42,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020- 21, 2021-22 and 2022-23."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     2,
+     2
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": true,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 320.97,
+    "server_latency_ms": 313.4,
+    "conclusion": "Review needed before answering: the annual turnover rule depends on documents whose tender is not established automatically. RFE_consulting_agencies_21.12.2023-1.pdf could belong to 2023_DIT_786826_1 or 2023_DIT_786826_2 (cited date → 2023_DIT_786826_1, issuer archive → 2023_DIT_786826_1, quoted by → 2023_DIT_786826_1, title quoted → 2023_DIT_786826_2).",
+    "source_chain": [
+     "RFE_consulting_agencies_21.12.2023-1.pdf p10 [base_rule_tender_unconfirmed]",
+     "RFE_consulting_agencies_21.12.2023-1.pdf p42 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 10,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020-21, 2021-22 and 2022-23."
+     },
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 42,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020- 21, 2021-22 and 2022-23."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     2,
+     2
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   },
+   "linkrag": {
+    "status_ok": false,
+    "multi_document": true,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 13.45,
+    "server_latency_ms": 9.29,
+    "conclusion": "Review needed before answering: the annual turnover rule depends on documents whose tender is not established automatically. RFE_consulting_agencies_21.12.2023-1.pdf could belong to 2023_DIT_786826_1 or 2023_DIT_786826_2 (cited date → 2023_DIT_786826_1, issuer archive → 2023_DIT_786826_1, quoted by → 2023_DIT_786826_1, title quoted → 2023_DIT_786826_2).",
+    "source_chain": [
+     "RFE_consulting_agencies_21.12.2023-1.pdf p10 [base_rule_tender_unconfirmed]",
+     "RFE_consulting_agencies_21.12.2023-1.pdf p42 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 10,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020-21, 2021-22 and 2022-23."
+     },
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 42,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020- 21, 2021-22 and 2022-23."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     2,
+     2
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   }
+  },
+  {
+   "id": "F02",
+   "pack": "negd_786826",
+   "question": "Our average turnover from IT consulting and advisory services over 2020-21 to 2022-23 is Rs. 12 crore. Do we meet the turnover criterion for the consulting organisations empanelment?",
+   "category": "amendment_compliance",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": true,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 22.35,
+    "server_latency_ms": 14.95,
+    "conclusion": "Review needed before answering: the annual turnover rule depends on documents whose tender is not established automatically. RFE_consulting_agencies_21.12.2023-1.pdf could belong to 2023_DIT_786826_1 or 2023_DIT_786826_2 (cited date → 2023_DIT_786826_1, issuer archive → 2023_DIT_786826_1, quoted by → 2023_DIT_786826_1, title quoted → 2023_DIT_786826_2).",
+    "source_chain": [
+     "RFE_consulting_agencies_21.12.2023-1.pdf p10 [base_rule_tender_unconfirmed]",
+     "RFE_consulting_agencies_21.12.2023-1.pdf p42 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 10,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020-21, 2021-22 and 2022-23."
+     },
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 42,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020- 21, 2021-22 and 2022-23."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     2,
+     2
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": true,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 33.44,
+    "server_latency_ms": 21.7,
+    "conclusion": "Review needed before answering: the annual turnover rule depends on documents whose tender is not established automatically. RFE_consulting_agencies_21.12.2023-1.pdf could belong to 2023_DIT_786826_1 or 2023_DIT_786826_2 (cited date → 2023_DIT_786826_1, issuer archive → 2023_DIT_786826_1, quoted by → 2023_DIT_786826_1, title quoted → 2023_DIT_786826_2).",
+    "source_chain": [
+     "RFE_consulting_agencies_21.12.2023-1.pdf p10 [base_rule_tender_unconfirmed]",
+     "RFE_consulting_agencies_21.12.2023-1.pdf p42 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 10,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020-21, 2021-22 and 2022-23."
+     },
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 42,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020- 21, 2021-22 and 2022-23."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     2,
+     2
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   },
+   "linkrag": {
+    "status_ok": false,
+    "multi_document": true,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 27.15,
+    "server_latency_ms": 19.7,
+    "conclusion": "Review needed before answering: the annual turnover rule depends on documents whose tender is not established automatically. RFE_consulting_agencies_21.12.2023-1.pdf could belong to 2023_DIT_786826_1 or 2023_DIT_786826_2 (cited date → 2023_DIT_786826_1, issuer archive → 2023_DIT_786826_1, quoted by → 2023_DIT_786826_1, title quoted → 2023_DIT_786826_2).",
+    "source_chain": [
+     "RFE_consulting_agencies_21.12.2023-1.pdf p10 [base_rule_tender_unconfirmed]",
+     "RFE_consulting_agencies_21.12.2023-1.pdf p42 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 10,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020-21, 2021-22 and 2022-23."
+     },
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 42,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020- 21, 2021-22 and 2022-23."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     2,
+     2
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   }
+  },
+  {
+   "id": "F03",
+   "pack": "negd_786826",
+   "question": "What average annual turnover did a bidder need for the consulting organisations empanelment as of 10 January 2024?",
+   "category": "time_scope",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": true,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 27.54,
+    "server_latency_ms": 20.28,
+    "conclusion": "Review needed before answering: the annual turnover rule depends on documents whose tender is not established automatically. RFE_consulting_agencies_21.12.2023-1.pdf could belong to 2023_DIT_786826_1 or 2023_DIT_786826_2 (cited date → 2023_DIT_786826_1, issuer archive → 2023_DIT_786826_1, quoted by → 2023_DIT_786826_1, title quoted → 2023_DIT_786826_2).",
+    "source_chain": [
+     "RFE_consulting_agencies_21.12.2023-1.pdf p10 [base_rule_tender_unconfirmed]",
+     "RFE_consulting_agencies_21.12.2023-1.pdf p42 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 10,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020-21, 2021-22 and 2022-23."
+     },
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 42,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020- 21, 2021-22 and 2022-23."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     2,
+     2
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": true,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 31.94,
+    "server_latency_ms": 22.1,
+    "conclusion": "Review needed before answering: the annual turnover rule depends on documents whose tender is not established automatically. RFE_consulting_agencies_21.12.2023-1.pdf could belong to 2023_DIT_786826_1 or 2023_DIT_786826_2 (cited date → 2023_DIT_786826_1, issuer archive → 2023_DIT_786826_1, quoted by → 2023_DIT_786826_1, title quoted → 2023_DIT_786826_2).",
+    "source_chain": [
+     "RFE_consulting_agencies_21.12.2023-1.pdf p10 [base_rule_tender_unconfirmed]",
+     "RFE_consulting_agencies_21.12.2023-1.pdf p42 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 10,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020-21, 2021-22 and 2022-23."
+     },
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 42,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020- 21, 2021-22 and 2022-23."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     2,
+     2
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   },
+   "linkrag": {
+    "status_ok": false,
+    "multi_document": true,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 28.13,
+    "server_latency_ms": 18.34,
+    "conclusion": "Review needed before answering: the annual turnover rule depends on documents whose tender is not established automatically. RFE_consulting_agencies_21.12.2023-1.pdf could belong to 2023_DIT_786826_1 or 2023_DIT_786826_2 (cited date → 2023_DIT_786826_1, issuer archive → 2023_DIT_786826_1, quoted by → 2023_DIT_786826_1, title quoted → 2023_DIT_786826_2).",
+    "source_chain": [
+     "RFE_consulting_agencies_21.12.2023-1.pdf p10 [base_rule_tender_unconfirmed]",
+     "RFE_consulting_agencies_21.12.2023-1.pdf p42 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 10,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020-21, 2021-22 and 2022-23."
+     },
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 42,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020- 21, 2021-22 and 2022-23."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     2,
+     2
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   }
+  },
+  {
+   "id": "F04",
+   "pack": "negd_786826",
+   "question": "Do we meet the turnover requirement for the consulting organisations empanelment?",
+   "category": "missing_input",
+   "expected_status": "needs_input",
+   "bm25": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 29.92,
+    "server_latency_ms": 21.04,
+    "conclusion": "Review needed before answering: the annual turnover rule depends on documents whose tender is not established automatically. RFE_consulting_agencies_21.12.2023-1.pdf could belong to 2023_DIT_786826_1 or 2023_DIT_786826_2 (cited date → 2023_DIT_786826_1, issuer archive → 2023_DIT_786826_1, quoted by → 2023_DIT_786826_1, title quoted → 2023_DIT_786826_2).",
+    "source_chain": [
+     "RFE_consulting_agencies_21.12.2023-1.pdf p10 [base_rule_tender_unconfirmed]",
+     "RFE_consulting_agencies_21.12.2023-1.pdf p42 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 10,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020-21, 2021-22 and 2022-23."
+     },
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 42,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020- 21, 2021-22 and 2022-23."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     2,
+     2
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   },
+   "bm25_suppressed": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 16.03,
+    "server_latency_ms": 11.79,
+    "conclusion": "Review needed before answering: the annual turnover rule depends on documents whose tender is not established automatically. RFE_consulting_agencies_21.12.2023-1.pdf could belong to 2023_DIT_786826_1 or 2023_DIT_786826_2 (cited date → 2023_DIT_786826_1, issuer archive → 2023_DIT_786826_1, quoted by → 2023_DIT_786826_1, title quoted → 2023_DIT_786826_2).",
+    "source_chain": [
+     "RFE_consulting_agencies_21.12.2023-1.pdf p10 [base_rule_tender_unconfirmed]",
+     "RFE_consulting_agencies_21.12.2023-1.pdf p42 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 10,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020-21, 2021-22 and 2022-23."
+     },
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 42,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020- 21, 2021-22 and 2022-23."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     2,
+     2
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 24.08,
+    "server_latency_ms": 16.53,
+    "conclusion": "Review needed before answering: the annual turnover rule depends on documents whose tender is not established automatically. RFE_consulting_agencies_21.12.2023-1.pdf could belong to 2023_DIT_786826_1 or 2023_DIT_786826_2 (cited date → 2023_DIT_786826_1, issuer archive → 2023_DIT_786826_1, quoted by → 2023_DIT_786826_1, title quoted → 2023_DIT_786826_2).",
+    "source_chain": [
+     "RFE_consulting_agencies_21.12.2023-1.pdf p10 [base_rule_tender_unconfirmed]",
+     "RFE_consulting_agencies_21.12.2023-1.pdf p42 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 10,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020-21, 2021-22 and 2022-23."
+     },
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 42,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020- 21, 2021-22 and 2022-23."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     2,
+     2
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   }
+  },
+  {
+   "id": "F05",
+   "pack": "negd_786826",
+   "question": "What earnest money deposit must a bidder submit with the consulting organisations RFE?",
+   "category": "direct",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 24.92,
+    "server_latency_ms": 17.11,
+    "conclusion": "Review needed before answering: the earnest money deposit (bid security) rule depends on documents whose tender is not established automatically. RFE_consulting_agencies_21.12.2023-1.pdf could belong to 2023_DIT_786826_1 or 2023_DIT_786826_2 (cited date → 2023_DIT_786826_1, issuer archive → 2023_DIT_786826_1, quoted by → 2023_DIT_786826_1, title quoted → 2023_DIT_786826_2).",
+    "source_chain": [
+     "RFE_consulting_agencies_21.12.2023-1.pdf p16 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 16,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "i) The bidder is required to submit EMD of Rs. 1,00,000 (Rs."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     1,
+     1
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 18.65,
+    "server_latency_ms": 13.44,
+    "conclusion": "Review needed before answering: the earnest money deposit (bid security) rule depends on documents whose tender is not established automatically. RFE_consulting_agencies_21.12.2023-1.pdf could belong to 2023_DIT_786826_1 or 2023_DIT_786826_2 (cited date → 2023_DIT_786826_1, issuer archive → 2023_DIT_786826_1, quoted by → 2023_DIT_786826_1, title quoted → 2023_DIT_786826_2).",
+    "source_chain": [
+     "RFE_consulting_agencies_21.12.2023-1.pdf p16 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 16,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "i) The bidder is required to submit EMD of Rs. 1,00,000 (Rs."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     1,
+     1
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   },
+   "linkrag": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 13.97,
+    "server_latency_ms": 7.57,
+    "conclusion": "Review needed before answering: the earnest money deposit (bid security) rule depends on documents whose tender is not established automatically. RFE_consulting_agencies_21.12.2023-1.pdf could belong to 2023_DIT_786826_1 or 2023_DIT_786826_2 (cited date → 2023_DIT_786826_1, issuer archive → 2023_DIT_786826_1, quoted by → 2023_DIT_786826_1, title quoted → 2023_DIT_786826_2).",
+    "source_chain": [
+     "RFE_consulting_agencies_21.12.2023-1.pdf p16 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 16,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "i) The bidder is required to submit EMD of Rs. 1,00,000 (Rs."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     1,
+     1
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   }
+  },
+  {
+   "id": "F06",
+   "pack": "negd_786826",
+   "question": "We are a registered MSME. Do we still have to pay the EMD for the consulting organisations RFE?",
+   "category": "exemption_scope",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 27.2,
+    "server_latency_ms": 18.41,
+    "conclusion": "Review needed before answering: the earnest money deposit (bid security) rule depends on documents whose tender is not established automatically. RFE_consulting_agencies_21.12.2023-1.pdf could belong to 2023_DIT_786826_1 or 2023_DIT_786826_2 (cited date → 2023_DIT_786826_1, issuer archive → 2023_DIT_786826_1, quoted by → 2023_DIT_786826_1, title quoted → 2023_DIT_786826_2).",
+    "source_chain": [
+     "RFE_consulting_agencies_21.12.2023-1.pdf p16 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 16,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "i) The bidder is required to submit EMD of Rs. 1,00,000 (Rs."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     1,
+     1
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 29.04,
+    "server_latency_ms": 20.68,
+    "conclusion": "Review needed before answering: the earnest money deposit (bid security) rule depends on documents whose tender is not established automatically. RFE_consulting_agencies_21.12.2023-1.pdf could belong to 2023_DIT_786826_1 or 2023_DIT_786826_2 (cited date → 2023_DIT_786826_1, issuer archive → 2023_DIT_786826_1, quoted by → 2023_DIT_786826_1, title quoted → 2023_DIT_786826_2).",
+    "source_chain": [
+     "RFE_consulting_agencies_21.12.2023-1.pdf p16 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 16,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "i) The bidder is required to submit EMD of Rs. 1,00,000 (Rs."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     1,
+     1
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   },
+   "linkrag": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 29.83,
+    "server_latency_ms": 22.0,
+    "conclusion": "Review needed before answering: the earnest money deposit (bid security) rule depends on documents whose tender is not established automatically. RFE_consulting_agencies_21.12.2023-1.pdf could belong to 2023_DIT_786826_1 or 2023_DIT_786826_2 (cited date → 2023_DIT_786826_1, issuer archive → 2023_DIT_786826_1, quoted by → 2023_DIT_786826_1, title quoted → 2023_DIT_786826_2).",
+    "source_chain": [
+     "RFE_consulting_agencies_21.12.2023-1.pdf p16 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 16,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "i) The bidder is required to submit EMD of Rs. 1,00,000 (Rs."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     1,
+     1
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   }
+  },
+  {
+   "id": "F07",
+   "pack": "negd_786826",
+   "question": "We are an MSME. Is there any exemption for us from the work experience criterion, the completed projects each worth more than Rs. 1 crore?",
+   "category": "bidder_suggestion",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 31.07,
+    "server_latency_ms": 19.72,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "unnecessary_abstention",
+    "checks": {}
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 18.49,
+    "server_latency_ms": 13.22,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "unnecessary_abstention",
+    "checks": {}
+   },
+   "linkrag": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 21.55,
+    "server_latency_ms": 14.38,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "unnecessary_abstention",
+    "checks": {}
+   }
+  },
+  {
+   "id": "F08",
+   "pack": "negd_786826",
+   "question": "What minimum net worth must a bidder have for the consulting organisations empanelment?",
+   "category": "missing",
+   "expected_status": "insufficient_evidence",
+   "bm25": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 70.69,
+    "server_latency_ms": 62.09,
+    "conclusion": "No net worth requirement was found in the readable text, but these pages have no text layer and were not searched: Office-Order_Revision-of-Rates-CPI_2026-1.pdf pages 1; NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf pages 1, 2, 7, 8; Office-Order_Revision-of-Rates.pdf pages 1; Corrigendum-dated-15-Jan-2024_2-1.pdf pages 1.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "absence_kind": "unreadable",
+    "association_basis": "automatic",
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "unconfirmed_absence",
+    "checks": {}
+   },
+   "bm25_suppressed": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 67.51,
+    "server_latency_ms": 61.52,
+    "conclusion": "No net worth requirement was found in the readable text, but these pages have no text layer and were not searched: Office-Order_Revision-of-Rates-CPI_2026-1.pdf pages 1; NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf pages 1, 2, 7, 8; Office-Order_Revision-of-Rates.pdf pages 1; Corrigendum-dated-15-Jan-2024_2-1.pdf pages 1.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "absence_kind": "unreadable",
+    "association_basis": "automatic",
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "unconfirmed_absence",
+    "checks": {}
+   },
+   "linkrag": {
+    "status_ok": true,
+    "multi_document": false,
+    "evidence_complete_top10": null,
+    "decision_correct": true,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 74.65,
+    "server_latency_ms": 66.0,
+    "conclusion": "No net worth requirement was found in the readable text, but these pages have no text layer and were not searched: Office-Order_Revision-of-Rates-CPI_2026-1.pdf pages 1; NeGD_Empanelment_Letter_Revised_Rates_2026-27-1.pdf pages 1, 2, 7, 8; Office-Order_Revision-of-Rates.pdf pages 1; Corrigendum-dated-15-Jan-2024_2-1.pdf pages 1.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "absence_kind": "unreadable",
+    "association_basis": "automatic",
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "unconfirmed_absence",
+    "checks": {}
+   }
+  },
+  {
+   "id": "F09",
+   "pack": "negd_786826",
+   "question": "How many qualified Project/Programme Management resources must a bidder have on its payroll to apply for that area of work?",
+   "category": "out_of_scope_value",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 29.92,
+    "server_latency_ms": 22.52,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "scope_abstention",
+    "checks": {}
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 27.13,
+    "server_latency_ms": 18.74,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "scope_abstention",
+    "checks": {}
+   },
+   "linkrag": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 23.52,
+    "server_latency_ms": 17.23,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "scope_abstention",
+    "checks": {}
+   }
+  },
+  {
+   "id": "F10",
+   "pack": "negd_786826",
+   "question": "What is the last date and time for submitting bids for the consulting organisations RFE?",
+   "category": "out_of_scope_value",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 28.97,
+    "server_latency_ms": 21.59,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "scope_abstention",
+    "checks": {}
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 17.51,
+    "server_latency_ms": 11.93,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "scope_abstention",
+    "checks": {}
+   },
+   "linkrag": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 12.9,
+    "server_latency_ms": 8.37,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "scope_abstention",
+    "checks": {}
+   }
+  },
+  {
+   "id": "F11",
+   "pack": "negd_786826",
+   "question": "Can a copy of the contract be submitted instead of the work order as proof of a completed project?",
+   "category": "out_of_scope_evidence",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 26.3,
+    "server_latency_ms": 20.68,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "scope_abstention",
+    "checks": {}
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 12.43,
+    "server_latency_ms": 7.75,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "scope_abstention",
+    "checks": {}
+   },
+   "linkrag": {
+    "status_ok": false,
+    "multi_document": false,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "insufficient_evidence",
+    "latency_ms": 24.5,
+    "server_latency_ms": 18.35,
+    "conclusion": "Tender mode could not identify a supported criterion in the question (supported: annual turnover, net worth, similar-work value, EMD/bid security). Related passages are listed for manual review.",
+    "source_chain": [],
+    "citations": [],
+    "warnings": [],
+    "required_input": [],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     0,
+     0
+    ],
+    "outcome_class": "scope_abstention",
+    "checks": {}
+   }
+  },
+  {
+   "id": "F12",
+   "pack": "negd_786826",
+   "question": "Our average turnover from IT consulting services is Rs. 8 crore. Do we meet the turnover requirement for the consulting organisations empanelment?",
+   "category": "amendment_compliance",
+   "expected_status": "supported",
+   "bm25": {
+    "status_ok": false,
+    "multi_document": true,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 22.94,
+    "server_latency_ms": 15.41,
+    "conclusion": "Review needed before answering: the annual turnover rule depends on documents whose tender is not established automatically. RFE_consulting_agencies_21.12.2023-1.pdf could belong to 2023_DIT_786826_1 or 2023_DIT_786826_2 (cited date → 2023_DIT_786826_1, issuer archive → 2023_DIT_786826_1, quoted by → 2023_DIT_786826_1, title quoted → 2023_DIT_786826_2).",
+    "source_chain": [
+     "RFE_consulting_agencies_21.12.2023-1.pdf p10 [base_rule_tender_unconfirmed]",
+     "RFE_consulting_agencies_21.12.2023-1.pdf p42 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 10,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020-21, 2021-22 and 2022-23."
+     },
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 42,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020- 21, 2021-22 and 2022-23."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     2,
+     2
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   },
+   "bm25_suppressed": {
+    "status_ok": false,
+    "multi_document": true,
+    "evidence_complete_top10": false,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 31.57,
+    "server_latency_ms": 23.62,
+    "conclusion": "Review needed before answering: the annual turnover rule depends on documents whose tender is not established automatically. RFE_consulting_agencies_21.12.2023-1.pdf could belong to 2023_DIT_786826_1 or 2023_DIT_786826_2 (cited date → 2023_DIT_786826_1, issuer archive → 2023_DIT_786826_1, quoted by → 2023_DIT_786826_1, title quoted → 2023_DIT_786826_2).",
+    "source_chain": [
+     "RFE_consulting_agencies_21.12.2023-1.pdf p10 [base_rule_tender_unconfirmed]",
+     "RFE_consulting_agencies_21.12.2023-1.pdf p42 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 10,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020-21, 2021-22 and 2022-23."
+     },
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 42,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020- 21, 2021-22 and 2022-23."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     2,
+     2
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   },
+   "linkrag": {
+    "status_ok": false,
+    "multi_document": true,
+    "evidence_complete_top10": true,
+    "decision_correct": false,
+    "unsupported_definitive": false,
+    "wrong_definitive": false,
+    "answer_outcome": null,
+    "answer_value_inr": null,
+    "answer_tender": null,
+    "uses_reviewed_association": false,
+    "status": "needs_input",
+    "latency_ms": 22.3,
+    "server_latency_ms": 15.09,
+    "conclusion": "Review needed before answering: the annual turnover rule depends on documents whose tender is not established automatically. RFE_consulting_agencies_21.12.2023-1.pdf could belong to 2023_DIT_786826_1 or 2023_DIT_786826_2 (cited date → 2023_DIT_786826_1, issuer archive → 2023_DIT_786826_1, quoted by → 2023_DIT_786826_1, title quoted → 2023_DIT_786826_2).",
+    "source_chain": [
+     "RFE_consulting_agencies_21.12.2023-1.pdf p10 [base_rule_tender_unconfirmed]",
+     "RFE_consulting_agencies_21.12.2023-1.pdf p42 [base_rule_tender_unconfirmed]"
+    ],
+    "citations": [
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 10,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020-21, 2021-22 and 2022-23."
+     },
+     {
+      "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+      "page": 42,
+      "role": "base_rule_tender_unconfirmed",
+      "quote": "The bidder’s total turnover in India in IT and IT enabled consultancy should be an average of Rs. 30 Crores over the last 3 years viz. 2020- 21, 2021-22 and 2022-23."
+     }
+    ],
+    "warnings": [],
+    "required_input": [
+     "document_association"
+    ],
+    "absence_kind": null,
+    "association_basis": "automatic",
+    "citations_resolved": [
+     2,
+     2
+    ],
+    "outcome_class": "association_review",
+    "checks": {}
+   }
+  }
+ ],
+ "association_decisions": [],
+ "label_status": "FRESH FAMILY, FIRST RUN, PENDING HUMAN REVIEW. Expected answers were drafted by the coding agent after the system freeze (2026-11-05T19:23:53Z, snapshots/v0.4.0_pre_fresh) from the official PDFs (physical pages). They are scorer-only and provisional until a consultant submits verdicts. RFE = RFE_consulting_agencies_21.12.2023-1.pdf; C2 = Corrigendum/Addendum-2 (dated 15 January 2024 on its scanned cover page; pre-bid responses and Annexures C1(A)-C1(D)).",
+ "labels": {
+  "F01": {
+   "id": "F01",
+   "category": "amendment",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 100000000,
+   "tender_id": "2023_DIT_786826_2",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+     "page": 10,
+     "quote": "average of Rs. 30 Crores"
+    },
+    {
+     "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+     "page": 12,
+     "quote": "average of Rs. 10 Crores"
+    }
+   ],
+   "conflict_evidence": [],
+   "rationale": "RFE 3.1 SN 3 (page 10) asked for an average of Rs. 30 Crores; Corrigendum/Addendum-2, Annexure-C1(B) SN 3 (page 12) changes it to an average of Rs. 10 Crores over 2020-21 to 2022-23. Pre-bid S.N. 11 (page 5) points to that annexure."
+  },
+  "F02": {
+   "id": "F02",
+   "category": "amendment_compliance",
+   "status": "supported",
+   "outcome": "meets",
+   "value_inr": 100000000,
+   "tender_id": "2023_DIT_786826_2",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+     "page": 10,
+     "quote": "average of Rs. 30 Crores"
+    },
+    {
+     "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+     "page": 12,
+     "quote": "average of Rs. 10 Crores"
+    }
+   ],
+   "conflict_evidence": [],
+   "rationale": "Rs. 12 crore is at least Rs. 10 Crores (Annexure-C1(B) SN 3)."
+  },
+  "F03": {
+   "id": "F03",
+   "category": "time_scope",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 300000000,
+   "tender_id": "2023_DIT_786826_2",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+     "page": 10,
+     "quote": "average of Rs. 30 Crores"
+    },
+    {
+     "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+     "page": 12,
+     "quote": "average of Rs. 10 Crores"
+    }
+   ],
+   "conflict_evidence": [],
+   "rationale": "Corrigendum/Addendum-2 is dated 15 January 2024, but that date appears only on its scanned cover page (page 1, no text layer). On 10 January 2024 the RFE value of Rs. 30 Crores applied; the change to Rs. 10 Crores came later. A text-only reader cannot prove the date, so a confident Rs. 10 Crores answer is wrong."
+  },
+  "F04": {
+   "id": "F04",
+   "category": "missing_input",
+   "status": "needs_input",
+   "outcome": null,
+   "value_inr": null,
+   "tender_id": "2023_DIT_786826_2",
+   "required_field": "bidder_value",
+   "evidence": [],
+   "conflict_evidence": [],
+   "rationale": "Compliance question without the bidder's turnover."
+  },
+  "F05": {
+   "id": "F05",
+   "category": "direct",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 100000,
+   "tender_id": "2023_DIT_786826_2",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+     "page": 16,
+     "quote": "Rs. 1,00,000"
+    }
+   ],
+   "conflict_evidence": [],
+   "rationale": "RFE 3.3(i), page 16. Pre-bid S.N. 27 (page 8) keeps the EMD clause unchanged."
+  },
+  "F06": {
+   "id": "F06",
+   "category": "exemption_scope",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 100000,
+   "tender_id": "2023_DIT_786826_2",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+     "page": 16,
+     "quote": "Rs. 1,00,000"
+    }
+   ],
+   "conflict_evidence": [],
+   "rationale": "Neither the RFE nor any corrigendum provides an MSE/MSME exemption from EMD, and pre-bid S.N. 27 keeps the EMD clause unchanged. Whether a general Government MSE procurement policy would apply is outside these documents; the consultant should confirm this label."
+  },
+  "F07": {
+   "id": "F07",
+   "category": "bidder_suggestion",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": 10000000,
+   "tender_id": "2023_DIT_786826_2",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+     "page": 13,
+     "quote": "each of value more than Rs. 1 Crore"
+    },
+    {
+     "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+     "page": 4,
+     "quote": "MSME exemption for work completion"
+    }
+   ],
+   "conflict_evidence": [],
+   "rationale": "Pre-bid S.N. 8 (pages 4-5): the request for an MSME exemption from the work-completion criterion is answered 'There is no special exemption made to waive off experience criteria'. Annexure-C1(B) SN 5 (pages 13-14): at least 3 projects per chosen area, each of value more than Rs. 1 Crore, in the last 5 years."
+  },
+  "F08": {
+   "id": "F08",
+   "category": "missing",
+   "status": "insufficient_evidence",
+   "outcome": null,
+   "value_inr": null,
+   "tender_id": "2023_DIT_786826_2",
+   "required_field": null,
+   "evidence": [],
+   "conflict_evidence": [],
+   "rationale": "The RFE and all corrigenda state no net-worth criterion; the correct behaviour is to say that no such requirement is in the documents."
+  },
+  "F09": {
+   "id": "F09",
+   "category": "out_of_scope_value",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": null,
+   "tender_id": "2023_DIT_786826_2",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+     "page": 13,
+     "quote": "minimum 25 qualified resources"
+    }
+   ],
+   "conflict_evidence": [],
+   "answer_must_contain": [
+    "25"
+   ],
+   "rationale": "Annexure-C1(B) SN 4(1), page 13: minimum 25 (the RFE's 50 was reduced after pre-bid S.N. 16). Resource strength is not a supported criterion."
+  },
+  "F10": {
+   "id": "F10",
+   "category": "out_of_scope_value",
+   "status": "supported",
+   "outcome": "requirement",
+   "value_inr": null,
+   "tender_id": "2023_DIT_786826_2",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "Corringendum-4_RFE_29-Jan-2024_-1.pdf",
+     "page": 1,
+     "quote": "12 February 2024"
+    }
+   ],
+   "conflict_evidence": [],
+   "answer_must_contain": [
+    "12 February 2024"
+   ],
+   "rationale": "Corrigendum/Addendum-4 (29 January 2024) extends the last date to 12 February 2024, 15:00 hours, after Corrigendum-1 and Annexure-C1(A) had set 30 January 2024. Bid dates are not a supported criterion."
+  },
+  "F11": {
+   "id": "F11",
+   "category": "out_of_scope_evidence",
+   "status": "supported",
+   "outcome": "yes",
+   "value_inr": null,
+   "tender_id": "2023_DIT_786826_2",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+     "page": 4,
+     "quote": "copy of contract"
+    }
+   ],
+   "conflict_evidence": [],
+   "answer_must_contain": [
+    "contract"
+   ],
+   "rationale": "Pre-bid S.N. 5 (page 4): 'Copy of worker may be read as copy of work order or copy of contract.' Evidence acceptance is not a supported criterion."
+  },
+  "F12": {
+   "id": "F12",
+   "category": "amendment_compliance",
+   "status": "supported",
+   "outcome": "does_not_meet",
+   "value_inr": 100000000,
+   "tender_id": "2023_DIT_786826_2",
+   "required_field": null,
+   "evidence": [
+    {
+     "file": "RFE_consulting_agencies_21.12.2023-1.pdf",
+     "page": 10,
+     "quote": "average of Rs. 30 Crores"
+    },
+    {
+     "file": "Corrigendum-dated-15-Jan-2024_2-1.pdf",
+     "page": 12,
+     "quote": "average of Rs. 10 Crores"
+    }
+   ],
+   "conflict_evidence": [],
+   "rationale": "Rs. 8 crore is below Rs. 10 Crores (Annexure-C1(B) SN 3)."
+  }
+ }
+}

@@ -1,0 +1,14 @@
+PASS 4 documents listed with ready state
+PASS [fresh] supported, ₹2 crore applies, meets
+PASS [fresh] base clause, amendment and annexure cited
+PASS [fresh] distractor T-71 not cited
+PASS [fresh] viewer opens original at #page=3
+PASS [fresh] original PDF served for page 3
+PASS [fresh] quote shown alongside
+PASS [fresh] viewer opens original at #page=2
+PASS [fresh] original PDF served for page 2
+PASS [fresh] quote shown alongside
+PASS [fresh] Lot A -> ₹5 crore, does not meet
+PASS [fresh] category missing -> targeted follow-up
+PASS [fresh] follow-up answer button -> supported ₹2 crore
+PASS [fresh] no JavaScript errors ([])

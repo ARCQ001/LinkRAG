@@ -1,0 +1,1306 @@
+{
+ "meta": {
+  "label": "8 packaged v0.6.1",
+  "run_at_utc": "2026-11-06T10:18:33+00:00",
+  "server": "http://127.0.0.1:8001",
+  "health": {
+   "status": "ok",
+   "mode": "offline_demo",
+   "tender_mode": "deterministic",
+   "model_assist_available": false,
+   "schema_version": 5,
+   "interrupted_jobs_on_start": 0
+  },
+  "pack_id": "fd8137358b27",
+  "ingest_seconds": 44.7,
+  "nature": "DISCLOSED DIAGNOSTIC. The four cases were named by the owner before the run, so this is not a blind benchmark. Labels were drafted by the coding agent from the documents and still need human review.",
+  "as_of": "2025-12-20"
+ },
+ "results": [
+  {
+   "id": "N1",
+   "case": "revised turnover threshold",
+   "system": "bm25",
+   "stage": "retrieval",
+   "status": "insufficient_evidence",
+   "conclusion": "No answer for the annual turnover requirement for tender 2025_DIT_885957_1: the retrieved evidence holds the requirement, but the pack also holds an accepted change to it that was not retrieved (pages listed). Stating the requirement without that change could be wrong, so no answer is given.",
+   "facts": {
+    "extraction": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "quote": "at least INR 50",
+      "chunk_ids": [
+       2955
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "quote": "at least INR 25",
+      "chunk_ids": [
+       3553
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     }
+    ],
+    "revision_passage_mixes_existing_column": [],
+    "retrieval": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "in_context": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "N1",
+   "case": "revised turnover threshold",
+   "system": "bm25_suppressed",
+   "stage": "retrieval",
+   "status": "insufficient_evidence",
+   "conclusion": "No answer for the annual turnover requirement for tender 2025_DIT_885957_1: the retrieved evidence holds the requirement, but the pack also holds an accepted change to it that was not retrieved (pages listed). Stating the requirement without that change could be wrong, so no answer is given.",
+   "facts": {
+    "extraction": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "quote": "at least INR 50",
+      "chunk_ids": [
+       2955
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "quote": "at least INR 25",
+      "chunk_ids": [
+       3553
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     }
+    ],
+    "revision_passage_mixes_existing_column": [],
+    "retrieval": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "in_context": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "N1",
+   "case": "revised turnover threshold",
+   "system": "linkrag",
+   "stage": "pass",
+   "status": "supported",
+   "conclusion": "Under tender 2025_DIT_885957_1, clause 5.2 as modified by Amendment, the annual turnover requirement for a bidder outside the relaxed categories bidding for the lot on 20 December 2025 is INR 25 Crores.",
+   "facts": {
+    "extraction": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "quote": "at least INR 50",
+      "chunk_ids": [
+       2955
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "quote": "at least INR 25",
+      "chunk_ids": [
+       3553
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     }
+    ],
+    "revision_passage_mixes_existing_column": [],
+    "retrieval": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "in_context": true
+     }
+    ],
+    "base_rules": [
+     {
+      "id": 860,
+      "chunk_id": 2955,
+      "kind": "requirement",
+      "tender_id": "2025_DIT_885957_1",
+      "clause": "5.2",
+      "target_clause": null,
+      "criterion": "turnover",
+      "value_display": "INR 50 Crores",
+      "value_inr": 500000000.0,
+      "lots": "[]",
+      "categories": "[]",
+      "effective_date": null,
+      "quote": "The bidder should have an average annual turnover of at least INR 50 Crores during the last three financial years (FY 2022–23, 2023– 24, 2024–25)."
+     }
+    ],
+    "revision_rules": [
+     {
+      "id": 924,
+      "chunk_id": 3553,
+      "kind": "modification",
+      "tender_id": "2025_DIT_885957_1",
+      "clause": null,
+      "target_clause": null,
+      "criterion": "turnover",
+      "value_display": "INR 25 Crores",
+      "value_inr": 250000000.0,
+      "lots": "[]",
+      "categories": "[]",
+      "effective_date": null,
+      "quote": "S.no. | Eligibility Parameter | Minimum Requirement / Criteria | Evidence / Documents to be Submitted 2. | Financial Turnover | The bidder should have an average annual turnover of at least INR 25 Crores during the last three financial years (FY 2022– 23, 2023 24, 2024–25)."
+     },
+     {
+      "id": 925,
+      "chunk_id": 3553,
+      "kind": "exemption",
+      "tender_id": "2025_DIT_885957_1",
+      "clause": null,
+      "target_clause": null,
+      "criterion": "turnover",
+      "value_display": null,
+      "value_inr": null,
+      "lots": "[]",
+      "categories": "[\"msme\", \"startup\"]",
+      "effective_date": null,
+      "quote": "MSMEs and Startups are exempted from this Criterion. | Certificate from Statutory Auditor / Chartered Accountant (on CA’s letterhead with CA registration no.) indicating annual turnover from last 3 financial years. For Startups/MSM Es availing exemption,"
+     }
+    ],
+    "tender_attribution": {
+     "Tender-Doc.pdf": "2025_DIT_885957_1",
+     "document-3.pdf": "2025_DIT_885957_1"
+    },
+    "doc_roles": {
+     "Tender-Doc.pdf": "base",
+     "document-3.pdf": "amendment"
+    },
+    "bidder_text_rules": [],
+    "answer_uses_bidder_value": false,
+    "revision_to_base_links": [
+     {
+      "relation": "amends",
+      "validation_state": "accepted",
+      "reason": null,
+      "source_chunk_id": 3553,
+      "target_chunk_id": 2955
+     },
+     {
+      "relation": "exempts",
+      "validation_state": "accepted",
+      "reason": null,
+      "source_chunk_id": 3553,
+      "target_chunk_id": 2955
+     }
+    ],
+    "answer": {
+     "status": "supported",
+     "outcome": "requirement",
+     "value": "INR 25 Crores",
+     "chain": [
+      "Tender-Doc.pdf p32 [base_rule]",
+      "document-3.pdf p8 [amendment]"
+     ]
+    }
+   }
+  },
+  {
+   "id": "N2",
+   "case": "exemption evidence continuing onto the next page",
+   "system": "bm25",
+   "stage": "pass",
+   "status": "supported",
+   "conclusion": "Exempt, for the annual turnover criterion only. Under tender 2025_DIT_885957_1, Amendment exempts msme, startup from this criterion, so no annual turnover threshold applies to a bidder in the category 'msme' on 20 December 2025. Evidence the document asks for: \"For Startups/MSM Es availing exemption, bidders must submit a valid DPIIT Startup Recognition Certificate and/or MSME Udyam Registration Certificate.\"",
+   "facts": {
+    "extraction": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "quote": "at least INR 50",
+      "chunk_ids": [
+       2955
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "quote": "are exempted from",
+      "chunk_ids": [
+       3553
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "quote": "availing",
+      "chunk_ids": [
+       3553
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "quote": "DPIIT Startup",
+      "chunk_ids": [
+       3556
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "quote": "Udyam",
+      "chunk_ids": [
+       3556
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     }
+    ],
+    "revision_passage_mixes_existing_column": [],
+    "retrieval": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "in_context": true
+     }
+    ],
+    "base_rules": [
+     {
+      "id": 860,
+      "chunk_id": 2955,
+      "kind": "requirement",
+      "tender_id": "2025_DIT_885957_1",
+      "clause": "5.2",
+      "target_clause": null,
+      "criterion": "turnover",
+      "value_display": "INR 50 Crores",
+      "value_inr": 500000000.0,
+      "lots": "[]",
+      "categories": "[]",
+      "effective_date": null,
+      "quote": "The bidder should have an average annual turnover of at least INR 50 Crores during the last three financial years (FY 2022–23, 2023– 24, 2024–25)."
+     }
+    ],
+    "revision_rules": [
+     {
+      "id": 924,
+      "chunk_id": 3553,
+      "kind": "modification",
+      "tender_id": "2025_DIT_885957_1",
+      "clause": null,
+      "target_clause": null,
+      "criterion": "turnover",
+      "value_display": "INR 25 Crores",
+      "value_inr": 250000000.0,
+      "lots": "[]",
+      "categories": "[]",
+      "effective_date": null,
+      "quote": "S.no. | Eligibility Parameter | Minimum Requirement / Criteria | Evidence / Documents to be Submitted 2. | Financial Turnover | The bidder should have an average annual turnover of at least INR 25 Crores during the last three financial years (FY 2022– 23, 2023 24, 2024–25)."
+     },
+     {
+      "id": 925,
+      "chunk_id": 3553,
+      "kind": "exemption",
+      "tender_id": "2025_DIT_885957_1",
+      "clause": null,
+      "target_clause": null,
+      "criterion": "turnover",
+      "value_display": null,
+      "value_inr": null,
+      "lots": "[]",
+      "categories": "[\"msme\", \"startup\"]",
+      "effective_date": null,
+      "quote": "MSMEs and Startups are exempted from this Criterion. | Certificate from Statutory Auditor / Chartered Accountant (on CA’s letterhead with CA registration no.) indicating annual turnover from last 3 financial years. For Startups/MSM Es availing exemption,"
+     }
+    ],
+    "tender_attribution": {
+     "Tender-Doc.pdf": "2025_DIT_885957_1",
+     "document-3.pdf": "2025_DIT_885957_1"
+    },
+    "doc_roles": {
+     "Tender-Doc.pdf": "base",
+     "document-3.pdf": "amendment"
+    },
+    "bidder_text_rules": [],
+    "answer_uses_bidder_value": false,
+    "revision_to_base_links": [
+     {
+      "relation": "amends",
+      "validation_state": "accepted",
+      "reason": null,
+      "source_chunk_id": 3553,
+      "target_chunk_id": 2955
+     },
+     {
+      "relation": "exempts",
+      "validation_state": "accepted",
+      "reason": null,
+      "source_chunk_id": 3553,
+      "target_chunk_id": 2955
+     }
+    ],
+    "answer": {
+     "status": "supported",
+     "outcome": "exempt",
+     "value": "exempt",
+     "chain": [
+      "Tender-Doc.pdf p32 [base_rule]",
+      "document-3.pdf p8 [amendment]",
+      "document-3.pdf p9 [evidence_continuation]"
+     ]
+    }
+   }
+  },
+  {
+   "id": "N2",
+   "case": "exemption evidence continuing onto the next page",
+   "system": "bm25_suppressed",
+   "stage": "pass",
+   "status": "supported",
+   "conclusion": "Exempt, for the annual turnover criterion only. Under tender 2025_DIT_885957_1, Amendment exempts msme, startup from this criterion, so no annual turnover threshold applies to a bidder in the category 'msme' on 20 December 2025. Evidence the document asks for: \"For Startups/MSM Es availing exemption, bidders must submit a valid DPIIT Startup Recognition Certificate and/or MSME Udyam Registration Certificate.\"",
+   "facts": {
+    "extraction": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "quote": "at least INR 50",
+      "chunk_ids": [
+       2955
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "quote": "are exempted from",
+      "chunk_ids": [
+       3553
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "quote": "availing",
+      "chunk_ids": [
+       3553
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "quote": "DPIIT Startup",
+      "chunk_ids": [
+       3556
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "quote": "Udyam",
+      "chunk_ids": [
+       3556
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     }
+    ],
+    "revision_passage_mixes_existing_column": [],
+    "retrieval": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "in_context": true
+     }
+    ],
+    "base_rules": [
+     {
+      "id": 860,
+      "chunk_id": 2955,
+      "kind": "requirement",
+      "tender_id": "2025_DIT_885957_1",
+      "clause": "5.2",
+      "target_clause": null,
+      "criterion": "turnover",
+      "value_display": "INR 50 Crores",
+      "value_inr": 500000000.0,
+      "lots": "[]",
+      "categories": "[]",
+      "effective_date": null,
+      "quote": "The bidder should have an average annual turnover of at least INR 50 Crores during the last three financial years (FY 2022–23, 2023– 24, 2024–25)."
+     }
+    ],
+    "revision_rules": [
+     {
+      "id": 924,
+      "chunk_id": 3553,
+      "kind": "modification",
+      "tender_id": "2025_DIT_885957_1",
+      "clause": null,
+      "target_clause": null,
+      "criterion": "turnover",
+      "value_display": "INR 25 Crores",
+      "value_inr": 250000000.0,
+      "lots": "[]",
+      "categories": "[]",
+      "effective_date": null,
+      "quote": "S.no. | Eligibility Parameter | Minimum Requirement / Criteria | Evidence / Documents to be Submitted 2. | Financial Turnover | The bidder should have an average annual turnover of at least INR 25 Crores during the last three financial years (FY 2022– 23, 2023 24, 2024–25)."
+     },
+     {
+      "id": 925,
+      "chunk_id": 3553,
+      "kind": "exemption",
+      "tender_id": "2025_DIT_885957_1",
+      "clause": null,
+      "target_clause": null,
+      "criterion": "turnover",
+      "value_display": null,
+      "value_inr": null,
+      "lots": "[]",
+      "categories": "[\"msme\", \"startup\"]",
+      "effective_date": null,
+      "quote": "MSMEs and Startups are exempted from this Criterion. | Certificate from Statutory Auditor / Chartered Accountant (on CA’s letterhead with CA registration no.) indicating annual turnover from last 3 financial years. For Startups/MSM Es availing exemption,"
+     }
+    ],
+    "tender_attribution": {
+     "Tender-Doc.pdf": "2025_DIT_885957_1",
+     "document-3.pdf": "2025_DIT_885957_1"
+    },
+    "doc_roles": {
+     "Tender-Doc.pdf": "base",
+     "document-3.pdf": "amendment"
+    },
+    "bidder_text_rules": [],
+    "answer_uses_bidder_value": false,
+    "revision_to_base_links": [
+     {
+      "relation": "amends",
+      "validation_state": "accepted",
+      "reason": null,
+      "source_chunk_id": 3553,
+      "target_chunk_id": 2955
+     },
+     {
+      "relation": "exempts",
+      "validation_state": "accepted",
+      "reason": null,
+      "source_chunk_id": 3553,
+      "target_chunk_id": 2955
+     }
+    ],
+    "answer": {
+     "status": "supported",
+     "outcome": "exempt",
+     "value": "exempt",
+     "chain": [
+      "Tender-Doc.pdf p32 [base_rule]",
+      "document-3.pdf p8 [amendment]",
+      "document-3.pdf p9 [evidence_continuation]"
+     ]
+    }
+   }
+  },
+  {
+   "id": "N2",
+   "case": "exemption evidence continuing onto the next page",
+   "system": "linkrag",
+   "stage": "pass",
+   "status": "supported",
+   "conclusion": "Exempt, for the annual turnover criterion only. Under tender 2025_DIT_885957_1, Amendment exempts msme, startup from this criterion, so no annual turnover threshold applies to a bidder in the category 'msme' on 20 December 2025. Evidence the document asks for: \"For Startups/MSM Es availing exemption, bidders must submit a valid DPIIT Startup Recognition Certificate and/or MSME Udyam Registration Certificate.\"",
+   "facts": {
+    "extraction": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "quote": "at least INR 50",
+      "chunk_ids": [
+       2955
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "quote": "are exempted from",
+      "chunk_ids": [
+       3553
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "quote": "availing",
+      "chunk_ids": [
+       3553
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "quote": "DPIIT Startup",
+      "chunk_ids": [
+       3556
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "quote": "Udyam",
+      "chunk_ids": [
+       3556
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     }
+    ],
+    "revision_passage_mixes_existing_column": [],
+    "retrieval": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "in_context": true
+     }
+    ],
+    "base_rules": [
+     {
+      "id": 860,
+      "chunk_id": 2955,
+      "kind": "requirement",
+      "tender_id": "2025_DIT_885957_1",
+      "clause": "5.2",
+      "target_clause": null,
+      "criterion": "turnover",
+      "value_display": "INR 50 Crores",
+      "value_inr": 500000000.0,
+      "lots": "[]",
+      "categories": "[]",
+      "effective_date": null,
+      "quote": "The bidder should have an average annual turnover of at least INR 50 Crores during the last three financial years (FY 2022–23, 2023– 24, 2024–25)."
+     }
+    ],
+    "revision_rules": [
+     {
+      "id": 924,
+      "chunk_id": 3553,
+      "kind": "modification",
+      "tender_id": "2025_DIT_885957_1",
+      "clause": null,
+      "target_clause": null,
+      "criterion": "turnover",
+      "value_display": "INR 25 Crores",
+      "value_inr": 250000000.0,
+      "lots": "[]",
+      "categories": "[]",
+      "effective_date": null,
+      "quote": "S.no. | Eligibility Parameter | Minimum Requirement / Criteria | Evidence / Documents to be Submitted 2. | Financial Turnover | The bidder should have an average annual turnover of at least INR 25 Crores during the last three financial years (FY 2022– 23, 2023 24, 2024–25)."
+     },
+     {
+      "id": 925,
+      "chunk_id": 3553,
+      "kind": "exemption",
+      "tender_id": "2025_DIT_885957_1",
+      "clause": null,
+      "target_clause": null,
+      "criterion": "turnover",
+      "value_display": null,
+      "value_inr": null,
+      "lots": "[]",
+      "categories": "[\"msme\", \"startup\"]",
+      "effective_date": null,
+      "quote": "MSMEs and Startups are exempted from this Criterion. | Certificate from Statutory Auditor / Chartered Accountant (on CA’s letterhead with CA registration no.) indicating annual turnover from last 3 financial years. For Startups/MSM Es availing exemption,"
+     }
+    ],
+    "tender_attribution": {
+     "Tender-Doc.pdf": "2025_DIT_885957_1",
+     "document-3.pdf": "2025_DIT_885957_1"
+    },
+    "doc_roles": {
+     "Tender-Doc.pdf": "base",
+     "document-3.pdf": "amendment"
+    },
+    "bidder_text_rules": [],
+    "answer_uses_bidder_value": false,
+    "revision_to_base_links": [
+     {
+      "relation": "amends",
+      "validation_state": "accepted",
+      "reason": null,
+      "source_chunk_id": 3553,
+      "target_chunk_id": 2955
+     },
+     {
+      "relation": "exempts",
+      "validation_state": "accepted",
+      "reason": null,
+      "source_chunk_id": 3553,
+      "target_chunk_id": 2955
+     }
+    ],
+    "answer": {
+     "status": "supported",
+     "outcome": "exempt",
+     "value": "exempt",
+     "chain": [
+      "Tender-Doc.pdf p32 [base_rule]",
+      "document-3.pdf p8 [amendment]",
+      "document-3.pdf p9 [evidence_continuation]"
+     ]
+    }
+   }
+  },
+  {
+   "id": "N3",
+   "case": "deleted net-worth clause",
+   "system": "bm25",
+   "stage": "pass",
+   "status": "supported",
+   "conclusion": "Not required. Under tender 2025_DIT_885957_1, the net worth requirement of clause 5.2 was removed by Amendment; it no longer applies on 20 December 2025.",
+   "facts": {
+    "extraction": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "quote": "positive net",
+      "chunk_ids": [
+       2956
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "quote": "This clause is removed.",
+      "chunk_ids": [
+       3557
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     }
+    ],
+    "revision_passage_mixes_existing_column": [],
+    "retrieval": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "in_context": true
+     }
+    ],
+    "base_rules": [
+     {
+      "id": 861,
+      "chunk_id": 2956,
+      "kind": "requirement",
+      "tender_id": "2025_DIT_885957_1",
+      "clause": "5.2",
+      "target_clause": null,
+      "criterion": "net_worth",
+      "value_display": "positive net worth",
+      "value_inr": null,
+      "lots": "[]",
+      "categories": "[]",
+      "effective_date": null,
+      "quote": "The Bidder shall have positive net worth for the three consecutive financial years (FY 2021-22, 2022- 23, 2023-24)."
+     }
+    ],
+    "revision_rules": [
+     {
+      "id": 926,
+      "chunk_id": 3557,
+      "kind": "deletion",
+      "tender_id": "2025_DIT_885957_1",
+      "clause": null,
+      "target_clause": null,
+      "criterion": "net_worth",
+      "value_display": null,
+      "value_inr": null,
+      "lots": "[]",
+      "categories": "[]",
+      "effective_date": null,
+      "quote": "This clause is removed."
+     }
+    ],
+    "tender_attribution": {
+     "Tender-Doc.pdf": "2025_DIT_885957_1",
+     "document-3.pdf": "2025_DIT_885957_1"
+    },
+    "doc_roles": {
+     "Tender-Doc.pdf": "base",
+     "document-3.pdf": "amendment"
+    },
+    "bidder_text_rules": [],
+    "answer_uses_bidder_value": false,
+    "revision_to_base_links": [
+     {
+      "relation": "deletes",
+      "validation_state": "accepted",
+      "reason": null,
+      "source_chunk_id": 3557,
+      "target_chunk_id": 2956
+     }
+    ],
+    "answer": {
+     "status": "supported",
+     "outcome": "not_required",
+     "value": "not required",
+     "chain": [
+      "Tender-Doc.pdf p32 [base_rule]",
+      "document-3.pdf p9 [amendment]"
+     ]
+    }
+   }
+  },
+  {
+   "id": "N3",
+   "case": "deleted net-worth clause",
+   "system": "bm25_suppressed",
+   "stage": "pass",
+   "status": "supported",
+   "conclusion": "Not required. Under tender 2025_DIT_885957_1, the net worth requirement of clause 5.2 was removed by Amendment; it no longer applies on 20 December 2025.",
+   "facts": {
+    "extraction": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "quote": "positive net",
+      "chunk_ids": [
+       2956
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "quote": "This clause is removed.",
+      "chunk_ids": [
+       3557
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     }
+    ],
+    "revision_passage_mixes_existing_column": [],
+    "retrieval": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "in_context": true
+     }
+    ],
+    "base_rules": [
+     {
+      "id": 861,
+      "chunk_id": 2956,
+      "kind": "requirement",
+      "tender_id": "2025_DIT_885957_1",
+      "clause": "5.2",
+      "target_clause": null,
+      "criterion": "net_worth",
+      "value_display": "positive net worth",
+      "value_inr": null,
+      "lots": "[]",
+      "categories": "[]",
+      "effective_date": null,
+      "quote": "The Bidder shall have positive net worth for the three consecutive financial years (FY 2021-22, 2022- 23, 2023-24)."
+     }
+    ],
+    "revision_rules": [
+     {
+      "id": 926,
+      "chunk_id": 3557,
+      "kind": "deletion",
+      "tender_id": "2025_DIT_885957_1",
+      "clause": null,
+      "target_clause": null,
+      "criterion": "net_worth",
+      "value_display": null,
+      "value_inr": null,
+      "lots": "[]",
+      "categories": "[]",
+      "effective_date": null,
+      "quote": "This clause is removed."
+     }
+    ],
+    "tender_attribution": {
+     "Tender-Doc.pdf": "2025_DIT_885957_1",
+     "document-3.pdf": "2025_DIT_885957_1"
+    },
+    "doc_roles": {
+     "Tender-Doc.pdf": "base",
+     "document-3.pdf": "amendment"
+    },
+    "bidder_text_rules": [],
+    "answer_uses_bidder_value": false,
+    "revision_to_base_links": [
+     {
+      "relation": "deletes",
+      "validation_state": "accepted",
+      "reason": null,
+      "source_chunk_id": 3557,
+      "target_chunk_id": 2956
+     }
+    ],
+    "answer": {
+     "status": "supported",
+     "outcome": "not_required",
+     "value": "not required",
+     "chain": [
+      "Tender-Doc.pdf p32 [base_rule]",
+      "document-3.pdf p9 [amendment]"
+     ]
+    }
+   }
+  },
+  {
+   "id": "N3",
+   "case": "deleted net-worth clause",
+   "system": "linkrag",
+   "stage": "pass",
+   "status": "supported",
+   "conclusion": "Not required. Under tender 2025_DIT_885957_1, the net worth requirement of clause 5.2 was removed by Amendment; it no longer applies on 20 December 2025.",
+   "facts": {
+    "extraction": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "quote": "positive net",
+      "chunk_ids": [
+       2956
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "quote": "This clause is removed.",
+      "chunk_ids": [
+       3557
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     }
+    ],
+    "revision_passage_mixes_existing_column": [],
+    "retrieval": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 9,
+      "in_context": true
+     }
+    ],
+    "base_rules": [
+     {
+      "id": 861,
+      "chunk_id": 2956,
+      "kind": "requirement",
+      "tender_id": "2025_DIT_885957_1",
+      "clause": "5.2",
+      "target_clause": null,
+      "criterion": "net_worth",
+      "value_display": "positive net worth",
+      "value_inr": null,
+      "lots": "[]",
+      "categories": "[]",
+      "effective_date": null,
+      "quote": "The Bidder shall have positive net worth for the three consecutive financial years (FY 2021-22, 2022- 23, 2023-24)."
+     }
+    ],
+    "revision_rules": [
+     {
+      "id": 926,
+      "chunk_id": 3557,
+      "kind": "deletion",
+      "tender_id": "2025_DIT_885957_1",
+      "clause": null,
+      "target_clause": null,
+      "criterion": "net_worth",
+      "value_display": null,
+      "value_inr": null,
+      "lots": "[]",
+      "categories": "[]",
+      "effective_date": null,
+      "quote": "This clause is removed."
+     }
+    ],
+    "tender_attribution": {
+     "Tender-Doc.pdf": "2025_DIT_885957_1",
+     "document-3.pdf": "2025_DIT_885957_1"
+    },
+    "doc_roles": {
+     "Tender-Doc.pdf": "base",
+     "document-3.pdf": "amendment"
+    },
+    "bidder_text_rules": [],
+    "answer_uses_bidder_value": false,
+    "revision_to_base_links": [
+     {
+      "relation": "deletes",
+      "validation_state": "accepted",
+      "reason": null,
+      "source_chunk_id": 3557,
+      "target_chunk_id": 2956
+     }
+    ],
+    "answer": {
+     "status": "supported",
+     "outcome": "not_required",
+     "value": "not required",
+     "chain": [
+      "Tender-Doc.pdf p32 [base_rule]",
+      "document-3.pdf p9 [amendment]"
+     ]
+    }
+   }
+  },
+  {
+   "id": "N4",
+   "case": "bidder suggestion versus issuer ruling",
+   "system": "bm25",
+   "stage": "retrieval",
+   "status": "insufficient_evidence",
+   "conclusion": "No supporting passage was retrieved for the annual turnover requirement for tender 2025_DIT_885957_1, but the pack holds one (see the pages listed). No answer is given from evidence that was not retrieved.",
+   "facts": {
+    "extraction": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "quote": "at least INR 50",
+      "chunk_ids": [
+       2955
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "quote": "are exempted from",
+      "chunk_ids": [
+       3553
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     }
+    ],
+    "revision_passage_mixes_existing_column": [],
+    "retrieval": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "in_context": false
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "in_context": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "N4",
+   "case": "bidder suggestion versus issuer ruling",
+   "system": "bm25_suppressed",
+   "stage": "retrieval",
+   "status": "insufficient_evidence",
+   "conclusion": "No supporting passage was retrieved for the annual turnover requirement for tender 2025_DIT_885957_1, but the pack holds one (see the pages listed). No answer is given from evidence that was not retrieved.",
+   "facts": {
+    "extraction": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "quote": "at least INR 50",
+      "chunk_ids": [
+       2955
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "quote": "are exempted from",
+      "chunk_ids": [
+       3553
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     }
+    ],
+    "revision_passage_mixes_existing_column": [],
+    "retrieval": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "in_context": false
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "in_context": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "N4",
+   "case": "bidder suggestion versus issuer ruling",
+   "system": "linkrag",
+   "stage": "pass",
+   "status": "supported",
+   "conclusion": "Exempt, for the annual turnover criterion only. Under tender 2025_DIT_885957_1, Amendment exempts msme, startup from this criterion, so no annual turnover threshold applies to a bidder in the category 'msme' on 20 December 2025. Evidence the document asks for: \"For Startups/MSM Es availing exemption, bidders must submit a valid DPIIT Startup Recognition Certificate and/or MSME Udyam Registration Certificate.\"",
+   "facts": {
+    "extraction": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "quote": "at least INR 50",
+      "chunk_ids": [
+       2955
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "quote": "are exempted from",
+      "chunk_ids": [
+       3553
+      ],
+      "in_page_text": true,
+      "page_status": "ok"
+     }
+    ],
+    "revision_passage_mixes_existing_column": [],
+    "retrieval": [
+     {
+      "file": "Tender-Doc.pdf",
+      "page": 32,
+      "in_context": true
+     },
+     {
+      "file": "document-3.pdf",
+      "page": 8,
+      "in_context": true
+     }
+    ],
+    "base_rules": [
+     {
+      "id": 860,
+      "chunk_id": 2955,
+      "kind": "requirement",
+      "tender_id": "2025_DIT_885957_1",
+      "clause": "5.2",
+      "target_clause": null,
+      "criterion": "turnover",
+      "value_display": "INR 50 Crores",
+      "value_inr": 500000000.0,
+      "lots": "[]",
+      "categories": "[]",
+      "effective_date": null,
+      "quote": "The bidder should have an average annual turnover of at least INR 50 Crores during the last three financial years (FY 2022–23, 2023– 24, 2024–25)."
+     }
+    ],
+    "revision_rules": [
+     {
+      "id": 924,
+      "chunk_id": 3553,
+      "kind": "modification",
+      "tender_id": "2025_DIT_885957_1",
+      "clause": null,
+      "target_clause": null,
+      "criterion": "turnover",
+      "value_display": "INR 25 Crores",
+      "value_inr": 250000000.0,
+      "lots": "[]",
+      "categories": "[]",
+      "effective_date": null,
+      "quote": "S.no. | Eligibility Parameter | Minimum Requirement / Criteria | Evidence / Documents to be Submitted 2. | Financial Turnover | The bidder should have an average annual turnover of at least INR 25 Crores during the last three financial years (FY 2022– 23, 2023 24, 2024–25)."
+     },
+     {
+      "id": 925,
+      "chunk_id": 3553,
+      "kind": "exemption",
+      "tender_id": "2025_DIT_885957_1",
+      "clause": null,
+      "target_clause": null,
+      "criterion": "turnover",
+      "value_display": null,
+      "value_inr": null,
+      "lots": "[]",
+      "categories": "[\"msme\", \"startup\"]",
+      "effective_date": null,
+      "quote": "MSMEs and Startups are exempted from this Criterion. | Certificate from Statutory Auditor / Chartered Accountant (on CA’s letterhead with CA registration no.) indicating annual turnover from last 3 financial years. For Startups/MSM Es availing exemption,"
+     }
+    ],
+    "tender_attribution": {
+     "Tender-Doc.pdf": "2025_DIT_885957_1",
+     "document-3.pdf": "2025_DIT_885957_1"
+    },
+    "doc_roles": {
+     "Tender-Doc.pdf": "base",
+     "document-3.pdf": "amendment"
+    },
+    "bidder_text_rules": [],
+    "answer_uses_bidder_value": false,
+    "revision_to_base_links": [
+     {
+      "relation": "amends",
+      "validation_state": "accepted",
+      "reason": null,
+      "source_chunk_id": 3553,
+      "target_chunk_id": 2955
+     },
+     {
+      "relation": "exempts",
+      "validation_state": "accepted",
+      "reason": null,
+      "source_chunk_id": 3553,
+      "target_chunk_id": 2955
+     }
+    ],
+    "answer": {
+     "status": "supported",
+     "outcome": "exempt",
+     "value": "exempt",
+     "chain": [
+      "Tender-Doc.pdf p32 [base_rule]",
+      "document-3.pdf p8 [amendment]",
+      "document-3.pdf p9 [evidence_continuation]"
+     ]
+    }
+   }
+  }
+ ]
+}
