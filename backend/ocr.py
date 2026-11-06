@@ -42,6 +42,12 @@ OCR_ID_RE = re.compile(r"(?<![\w/])(?P<y>20\d{2})\s*[ _]\s*(?P<org>[A-Z]{2,12})\
                        r"(?P<n>\d{1,3})(?![\w/])")
 FILE_NO_RE = re.compile(r"\b(?:F\.?\s*(?:N|No)\.?|File\s+No\.?)\s*[:.]?\s*(?P<v>[A-Z]{0,4}-?\s?\d{2,6}(?:\s?/\s?[\w.]+){1,4}"
                         r"(?:\s?-\s?[A-Za-z]+){0,2})", re.I)
+# "RFE Ref No: C-DAC/GPU/01/2026", "Tender Reference Number | …", "Reference Number: …": the issuer's own reference,
+# a file number by another name. The value needs two slashes and a digit, so blank form fields ("Ref No: ____") and
+# words never match.
+REF_NO_RE = re.compile(r"\b(?:(?:RFE|RFP|RFQ|NIT|EOI|Tender)\s+Ref(?:erence)?\.?\s*(?:No\.?|Number)|Reference\s+Number"
+                       r"|(?:RFE|RFP|RFQ|NIT|EOI)\s+No\.?)\s*[:|.]?\s*"
+                       r"(?P<v>[A-Z][A-Za-z0-9&.-]*(?:/[A-Za-z0-9&.-]+){2,5})", re.I)
 OWN_DATE_RE = re.compile(r"^\s*(?:dated?|date)\s*[:.\-]?\s*", re.I)
 REFERENCED_DATE_RE = re.compile(r"\b(?:tender\s+id|vide|floated|rfe|rfp|nit)\b.*?\bdated\s+", re.I)
 
@@ -96,6 +102,9 @@ def readings(text: str) -> list[dict]:
                     "separators_guessed": not exact})
     for m in FILE_NO_RE.finditer(text):
         out.append({"kind": "file_no", "value": normalise_file_no(m["v"]), "raw": m.group(0)})
+    for m in REF_NO_RE.finditer(text):
+        if re.search(r"\d", m["v"]):
+            out.append({"kind": "file_no", "value": normalise_file_no(m["v"]), "raw": m.group(0), "label": "reference"})
     own = OWN_DATE_RE.match(text)
     cited = REFERENCED_DATE_RE.search(text)
     for d, s, e in find_dates(text):

@@ -38,6 +38,9 @@ class AssociationDecision(BaseModel):
     decision: Literal["confirm", "reject", "clear"]
     reviewer: str | None = Field(default=None, max_length=120)
     note: str | None = Field(default=None, max_length=1000)
+    # "simulation": entered by an agent, a script or a test. Answers that rely on it say so and never count as
+    # human-confirmed.
+    actor_kind: Literal["human", "simulation"] = "human"
 
 
 SOURCE_KEYS = ("url", "archive_page", "archive_row", "archive_ids")
@@ -304,7 +307,10 @@ def create_app(db_path: str | Path | None = None, data_dir: str | Path | None = 
                         "conflicts": assoc.get("conflicts", []), "candidates": assoc.get("candidates", []),
                         "unresolved_readings": meta.get("ocr_unresolved", []), "source": d.get("source"),
                         "decisions": [x for x in decisions if x["document_id"] == d["document_id"]]})
-        pending = [a for a in out if a["status"] in ("unresolved", "conflict") or a["unresolved_readings"]]
+        # An unassociated document with candidate tenders needs a decision as much as an unresolved one: answers that
+        # depend on it ask for that review.
+        pending = [a for a in out if a["status"] in ("unresolved", "conflict") or a["unresolved_readings"]
+                   or (a["status"] == "unassociated" and (a["candidates"] or a["conflicts"]))]
         conflicts = next((d["meta"]["suffix_conflicts"] for d in docs if (d.get("meta") or {}).get("suffix_conflicts")),
                          [])
         return {"documents": out, "needs_review": [a["document_id"] for a in pending], "suffix_conflicts": conflicts}
@@ -315,10 +321,21 @@ def create_app(db_path: str | Path | None = None, data_dir: str | Path | None = 
         require_pack(pack_id)
         if not store.membership(pack_id, body.document_id):
             raise HTTPException(404, "Document not found in this pack")
-        rules = store.decide_association(pack_id, body.document_id, body.tender_id,
-                                         None if body.decision == "clear" else body.decision, body.reviewer,
-                                         body.note, ingestor.relink)
-        return {"rules": rules, **pack_associations(pack_id)}
+        before = next((a for a in pack_associations(pack_id)["documents"] if a["document_id"] == body.document_id), {})
+        shown = {k: before.get(k) for k in ("status", "tender_id", "method", "conflicts", "candidates",
+                                            "unresolved_readings")}
+        change = store.decide_association(pack_id, body.document_id, body.tender_id,
+                                          None if body.decision == "clear" else body.decision, body.reviewer,
+                                          body.note, ingestor.relink, body.actor_kind, shown)
+        after = pack_associations(pack_id)
+        return {"rules": change["rules_after"], "change": change | {"pack_revision": store.get_pack(pack_id)["revision"],
+                "answers_invalidated": True}, **after}
+
+    @app.get("/v1/packs/{pack_id}/associations/log")
+    def association_log(pack_id: str):
+        """Every association decision ever made in this pack, in order, with the evidence shown at the time."""
+        require_pack(pack_id)
+        return {"log": store.association_log(pack_id)}
 
     @app.get("/v1/packs/{pack_id}/documents/{document_id}/ocr")
     def document_ocr(pack_id: str, document_id: str):

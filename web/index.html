@@ -24,6 +24,7 @@ ul.list{list-style:none;padding:0;margin:0}ul.list li{padding:8px 0;border-top:1
 .quote{border-left:3px solid var(--a);padding-left:10px;white-space:pre-wrap;overflow-wrap:anywhere}.muted{color:var(--muted)}.error{color:var(--bad)!important}.hidden{display:none}
 .relation{border-left:3px solid var(--a);padding-left:13px;margin:13px 0}
 @media(max-width:980px){.grid,.decision,.viewer{grid-template-columns:1fr}.fields{grid-template-columns:1fr 1fr}iframe{height:480px}}
+.stale{opacity:.45}.stale::before{content:"Stale: associations changed, recomputing…";display:block;font-weight:600}
 </style></head><body><main>
 <header><div><h1>◈ LinkRAG <span style="color:var(--a)">AI</span></h1><p>For this bidder and lot, what rule applies as of this date, and which passages establish it?</p></div><div class="chip" id="mode">Checking engine...</div></header>
 <div class="tabs"><button class="on" id="tabTender">Tender pack</button><button id="tabLegacy">Generic Q&amp;A (starter)</button></div>
@@ -38,7 +39,7 @@ ul.list{list-style:none;padding:0;margin:0}ul.list li{padding:8px 0;border-top:1
   <input type="file" id="files" accept=".pdf,.txt" multiple/><div class="row" style="margin-top:8px"><button id="uploadBtn">Upload &amp; index</button></div>
   <ul class="list" id="queue"></ul></section>
  <section class="card"><h2>3 · Documents in pack</h2><ul class="list" id="docs"><li class="muted">No documents yet</li></ul>
-  <div id="assocBox" class="hidden"><h3>Document associations to review</h3><p class="muted">Which tender a document belongs to is decided from what it states and from checked evidence. These could not be settled automatically; a reviewer's decision is recorded separately from automatic associations.</p><ul class="list" id="assoc"></ul></div></section>
+  <div id="assocBox" class="hidden"><h3>Document associations to review</h3><p class="muted">Which tender a document belongs to is decided from what it states and from checked evidence. These could not be settled automatically; a reviewer's decision is recorded separately from automatic associations.</p><p id="assocStatus" class="muted"></p><ul class="list" id="assoc"></ul></div></section>
 </div><div class="stack">
  <section class="card"><h2>4 · Ask about one criterion</h2>
   <label for="question">Question</label><textarea id="question" maxlength="1500">Our registered micro-enterprise has ₹3 crore turnover and is bidding for Lot B. Do we meet the turnover requirement on 2 July 2026?</textarea>
@@ -79,14 +80,29 @@ async function loadInfo(){const p=await request(`/v1/packs/${PACK}`);const tende
  $('cats').innerHTML=p.categories.map(c=>`<option value="${esc(c)}">`).join('')+'<option value="none of these">';
  const cur=$('fTender').value;$('fTender').innerHTML='<option value="">auto</option>'+tenders.map(([t])=>`<option value="${esc(t)}">${esc(t)}</option>`).join('');$('fTender').value=cur;}
 const ASSOC_LABEL={stated:'stated in the document',inferred:'inferred from evidence',confirmed:'confirmed by a reviewer',conflict:'conflicting identifiers',unresolved:'not established',unassociated:'no tender found'};
-async function loadAssociations(){const a=await request(`/v1/packs/${PACK}/associations`);const pending=a.documents.filter(x=>a.needs_review.includes(x.document_id));
- $('assocBox').classList.toggle('hidden',!pending.length);
- $('assoc').innerHTML=(a.suffix_conflicts||[]).map(c=>`<li class="warn">⚠ ${esc(c.ids.join(' and '))} differ only in their CPPP suffix and are linked (${esc((c.links[0]||{}).type||'')}); they are not merged automatically.</li>`).join('')+pending.map(x=>{const cands=[...new Set([...(x.conflicts||[]),...(x.candidates||[]).map(c=>c.tender_id)])];
-  const ev=(x.candidates||[]).flatMap(c=>c.evidence.slice(0,3).map(e=>`${e.type.replace(/_/g,' ')} → ${e.tender}${e.via?' (via '+e.via+')':''}`));
-  const reads=(x.unresolved_readings||[]).map(r=>`unconfirmed OCR reading on page ${r.page}: ${r.raw}`);
-  return `<li><b>${esc(x.display_name)}</b> <span class="badge">${esc(ASSOC_LABEL[x.status]||x.status)}</span><br><small>${esc([...ev,...reads].join(' · '))}</small><div class="row" style="justify-content:flex-start;margin-top:6px">${cands.map(t=>`<button class="small" data-doc="${esc(x.document_id)}" data-tender="${esc(t)}" data-decision="confirm">Confirm ${esc(t)}</button><button class="small ghost" data-doc="${esc(x.document_id)}" data-tender="${esc(t)}" data-decision="reject">Reject ${esc(t)}</button>`).join('')}</div></li>`;}).join('');}
+const KIND_LABEL={human:'human reviewer',simulation:'SIMULATION (agent or test, not a human decision)'};
+let LAST_ASK=null;
+function pageLink(docId,page,label){return docId&&page?`<a href="/v1/packs/${esc(PACK)}/documents/${esc(docId)}/file#page=${esc(page)}" target="_blank" rel="noopener">${esc(label||'page '+page)} ↗</a>`:'';}
+async function loadAssociations(){const a=await request(`/v1/packs/${PACK}/associations`);const byName={};a.documents.forEach(x=>byName[x.display_name]=x.document_id);
+ const pending=a.documents.filter(x=>a.needs_review.includes(x.document_id));const decided=a.documents.filter(x=>(x.decisions||[]).length&&!a.needs_review.includes(x.document_id));
+ $('assocBox').classList.toggle('hidden',!pending.length&&!decided.length);
+ const evLine=(x,e)=>{const via=e.via?byName[e.via]:x.document_id;const page=e.page||e.page_checked;
+  return `<li>${esc(e.type.replace(/_/g,' '))} <span class="badge">${esc(e.strength)}</span>${e.via?' via '+esc(e.via):' in this document'}${e.value?' · '+esc(e.value):''}${e.quote?' · “'+esc(String(e.quote).slice(0,90))+'”':''}${e.reconstructed?' · <i>rebuilt: '+esc(e.reconstructed)+'</i>':''} ${pageLink(via,page)}</li>`;};
+ const decisionRows=x=>(x.decisions||[]).map(dc=>`<div class="${dc.actor_kind==='simulation'?'warn':''}"><small>${esc(dc.decision==='confirm'?'Confirmed':'Rejected')} ${esc(dc.tender_id)} · ${esc(KIND_LABEL[dc.actor_kind]||dc.actor_kind)}${dc.reviewer?' · '+esc(dc.reviewer):''} · ${esc(dc.decided_at)}</small> <button class="small ghost" data-doc="${esc(x.document_id)}" data-tender="${esc(dc.tender_id)}" data-decision="clear">Clear</button>${dc.decision==='confirm'?` <button class="small ghost" data-doc="${esc(x.document_id)}" data-tender="${esc(dc.tender_id)}" data-decision="reject">Reject instead</button>`:''}</div>`).join('');
+ $('assoc').innerHTML=(a.suffix_conflicts||[]).map(c=>`<li class="warn">⚠ ${esc(c.ids.join(' and '))} differ only in their CPPP suffix and are linked (${esc((c.links[0]||{}).type||'')}); they are not merged automatically.</li>`).join('')
+ +pending.map(x=>{const cands=[...new Set([...(x.conflicts||[]),...(x.candidates||[]).map(c=>c.tender_id)])];
+  const reads=(x.unresolved_readings||[]).map(r=>`<li class="warn">unconfirmed OCR reading on page ${esc(r.page)}: “${esc(r.raw)}” (${esc(r.why||'differs on re-reading')}) ${pageLink(x.document_id,r.page,'page '+r.page)}</li>`).join('');
+  const blocks=(x.candidates||[]).map(c=>`<div class="source"><b>${esc(c.tender_id)}</b> <span class="badge">${c.sufficient?'evidence would suffice':'evidence not sufficient'}</span><ul>${c.evidence.slice(0,6).map(e=>evLine(x,e)).join('')}</ul></div>`).join('');
+  return `<li data-assoc="${esc(x.document_id)}"><b>${esc(x.display_name)}</b> <span class="badge">${esc(ASSOC_LABEL[x.status]||x.status)}</span> ${pageLink(x.document_id,1,'open page 1')}
+  ${(x.conflicts||[]).length>1?`<div class="warn">Conflicting identifiers: ${esc(x.conflicts.join(' vs '))}</div>`:''}${blocks}${reads?'<ul>'+reads+'</ul>':''}${decisionRows(x)}
+  <div class="row" style="justify-content:flex-start;margin-top:6px">${cands.map(t=>`<button class="small" data-doc="${esc(x.document_id)}" data-tender="${esc(t)}" data-decision="confirm">Confirm ${esc(t)}</button><button class="small ghost" data-doc="${esc(x.document_id)}" data-tender="${esc(t)}" data-decision="reject">Reject ${esc(t)}</button>`).join('')}</div></li>`;}).join('')
+ +decided.map(x=>`<li data-assoc="${esc(x.document_id)}"><b>${esc(x.display_name)}</b> <span class="badge">${esc(ASSOC_LABEL[x.status]||x.status)}${x.tender_id?' · '+esc(x.tender_id):''}</span>${decisionRows(x)}</li>`).join('');}
 $('assoc').addEventListener('click',async e=>{const b=e.target.closest('button[data-decision]');if(!b)return;b.disabled=true;
- try{await request(`/v1/packs/${PACK}/associations`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({document_id:b.dataset.doc,tender_id:b.dataset.tender,decision:b.dataset.decision,reviewer:'web reviewer'})});await loadDocs();}catch(err){alert(err.message);b.disabled=false;}});
+ const verb={confirm:'Confirm',reject:'Reject',clear:'Clear the decision on'}[b.dataset.decision];
+ if(!confirm(`${verb} ${b.dataset.tender} for this document? All rules of the pack are re-derived and earlier answers become stale.`)){b.disabled=false;return;}
+ try{const r=await request(`/v1/packs/${PACK}/associations`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({document_id:b.dataset.doc,tender_id:b.dataset.tender,decision:b.dataset.decision,reviewer:'web reviewer',actor_kind:'human'})});
+  $('assocStatus').textContent=`Decision recorded (pack revision ${r.change.pack_revision}; rules ${r.change.rules_before} → ${r.change.rules_after}).`+(LAST_ASK?' The last answer is being recomputed.':'');
+  await loadDocs();await loadInfo();if(LAST_ASK){$('result').classList.add('stale');await ask(true);}}catch(err){alert(err.message);b.disabled=false;}});
 async function loadDocs(){const d=await request(`/v1/packs/${PACK}/documents`);loadAssociations();
  $('docs').innerHTML=d.documents.length?d.documents.map(x=>`<li><b>${esc(x.display_name)}</b> <span class="status st-${esc(x.extraction_state)}">${esc(x.extraction_state)}</span><br>
  <span class="badge">${esc(x.tender_id||'tender ?')}${x.meta&&x.meta.association?' · '+esc(ASSOC_LABEL[x.meta.association.status]||x.meta.association.status):''}</span><span class="badge">${esc(x.doc_role||'role ?')}${x.amendment_no?' '+esc(x.amendment_no):''}</span><span class="badge">${x.page_count} pages</span>${x.issue_date?`<span class="badge">issued ${esc(x.issue_date)}</span>`:''}${x.effective_date?`<span class="badge">effective ${esc(x.effective_date)}</span>`:''}${x.has_original?'':'<span class="badge">no original</span>'}
@@ -106,19 +122,23 @@ $('uploadBtn').onclick=async()=>{const files=[...$('files').files];if(!files.len
  await Promise.all(work);$('uploadBtn').disabled=false;$('files').value='';await loadPacks(pack);};
 
 function highlight(text,start,end){if(start==null||end==null||start<0||end>text.length)return esc(text);return esc(text.slice(0,start))+'<mark>'+esc(text.slice(start,end))+'</mark>'+esc(text.slice(end));}
-async function ask(){$('askBtn').disabled=true;$('askStatus').className='';$('askStatus').textContent='Retrieving, linking and checking applicability…';
+async function ask(recomputed){$('askBtn').disabled=true;$('askStatus').className='';$('askStatus').textContent='Retrieving, linking and checking applicability…';
  const body={question:$('question').value,bidder_category:$('fCat').value||null,lot:$('fLot').value||null,as_of:$('fDate').value||null,bidder_value:$('fValue').value||null,tender_id:$('fTender').value||null};
- try{const d=await request(`/v1/packs/${PACK}/ask`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});$('askStatus').textContent=`${d.mode} mode · ${d.latency_ms} ms`;render(d);}
+ try{const d=await request(`/v1/packs/${PACK}/ask`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});LAST_ASK=body;$('askStatus').textContent=`${d.mode} mode · ${d.latency_ms} ms · pack revision ${d.pack_revision}`+(recomputed===true?' · recomputed after an association decision':'');$('result').classList.remove('stale');render(d);}
  catch(e){$('askStatus').className='error';$('askStatus').textContent=e.message;}finally{$('askBtn').disabled=false;}}
-$('askBtn').onclick=ask;
+$('askBtn').onclick=()=>ask();
 const FIELD={bidder_category:'fCat',lot:'fLot',as_of:'fDate',bidder_value:'fValue',tender_id:'fTender'};
+const BASIS={automatic:'automatic associations only',human_review:'relies on a human-confirmed association',simulated_review:'relies on a SIMULATED review (not a human decision)'};
+const ABSENCE={confirmed_absence:'Confirmed absence: no readable passage of the pack mentions it',not_retrieved:'Not retrieved: the pack holds a requirement that was not in the retrieved evidence',not_interpreted:'Not interpreted: pages mention the criterion but no rule could be read',unreadable:'Unreadable pages were not searched'};
 function render(d){const c=d.conclusion||{};const r=$('result');r.classList.remove('hidden');
  const sid={};(d.source_chain||[]).forEach(s=>sid[s.source_id]=s);
+ (d.absence&&d.absence.pages||[]).forEach((p,i)=>sid['P'+(i+1)]={source_id:'P'+(i+1),filename:p.filename,page:p.page,page_url:p.page_url,chunk_id:p.chunk_id,source_url:p.source_url,quote:p.text,passage:p.text});
  let html=`<div class="decision"><div><div class="status st-${esc(d.status)}">${esc(d.status.replace(/_/g,' '))}${d.criterion?' · '+esc(d.criterion.label):''}${d.tender_id?' · tender '+esc(d.tender_id):''}</div>
- <p class="conclusion">${esc(c.text)}</p><p><small>${esc(d.scope_note)}</small></p>`;
+ <p class="conclusion">${esc(c.text)}</p><p><small>${esc(d.scope_note)}</small></p>${d.association_basis?`<p><span class="badge ${d.association_basis.basis==='simulated_review'?'warn':''}">${esc(BASIS[d.association_basis.basis]||d.association_basis.basis)}</span></p>`:''}`;
+ if(d.absence){html+=`<h3>Why there is no answer</h3><p><b>${esc(ABSENCE[d.absence.kind]||d.absence.kind)}</b></p>`+(d.absence.pages||[]).map((p,i)=>`<p><small>${esc(p.filename)} · page ${esc(p.page)} · ${esc(p.why)}</small> <button class="small ghost" data-open="P${i+1}">Open page ${esc(p.page)}</button></p>`).join('')+`<p><small>Searched: ${esc((d.absence.searched_documents||[]).join(', '))}</small></p>`;}
  if(c.statements&&c.statements.length)html+='<h3>Why</h3><ul>'+c.statements.map(st=>`<li>${esc(st.text)} ${st.source_ids.map(x=>`<button class="small ghost" data-open="${esc(x)}">${esc(x)}</button>`).join(' ')}</li>`).join('')+'</ul>';
  html+='</div><div class="side">';
- if(d.required_input&&d.required_input.length){html+='<h3 style="margin-top:0">Needed to decide</h3>'+d.required_input.map(q=>`<p style="color:var(--text)">${esc(q.question)}</p><p><small>${esc(q.why)}</small></p>`+(q.options||[]).map(o=>`<button class="small" data-field="${esc(q.field)}" data-value="${esc(o)}" style="margin:2px">${esc(o)}</button>`).join('')+(q.options&&q.options.length?'':`<input data-free="${esc(q.field)}" placeholder="enter value"/><button class="small" data-freego="${esc(q.field)}" style="margin-top:4px">Use</button>`)).join('');}
+ if(d.required_input&&d.required_input.length){html+='<h3 style="margin-top:0">Needed to decide</h3>'+d.required_input.map(q=>`<p style="color:var(--text)">${esc(q.question)}</p><p><small>${esc(q.why)}</small></p>`+(q.field==='document_association'?`<button class="small" data-goassoc="1">Review the association</button>`:(q.options||[]).map(o=>`<button class="small" data-field="${esc(q.field)}" data-value="${esc(o)}" style="margin:2px">${esc(o)}</button>`).join(''))+(q.options&&q.options.length||q.field==='document_association'?'':`<input data-free="${esc(q.field)}" placeholder="enter value"/><button class="small" data-freego="${esc(q.field)}" style="margin-top:4px">Use</button>`)).join('');}
  const inp=d.inputs||{};html+=`<h3 ${d.required_input&&d.required_input.length?'':'style="margin-top:0"'}>Inputs used</h3><p><small>category: ${esc(inp.bidder_category||'—')}<br>lot: ${esc(inp.lot||'—')}<br>as of: ${esc(inp.as_of||'—')}<br>bidder value: ${esc(inp.bidder_value||'—')}<br>tender: ${esc(d.tender_id||'—')} (${esc(d.tender_selection||'')})</small></p>`;
  if(d.review_required)html+='<div class="warn"><b>Review required.</b></div>';
  html+=(d.warnings||[]).map(w=>`<div class="warn">⚠ ${esc(w)}</div>`).join('');
@@ -131,7 +151,8 @@ function render(d){const c=d.conclusion||{};const r=$('result');r.classList.remo
  if(d.model_candidates&&d.model_candidates.length)html+='<h3>Model-proposed links (review only)</h3>'+d.model_candidates.map(m=>`<p><small>${esc(m.relation)}: passage ${m.source_chunk_id} → ${m.target_chunk_id} · quotes found: ${m.quotes_found}</small></p>`).join('');
  r.innerHTML=html;
  r.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>openSource(sid[b.dataset.open]));
- r.querySelectorAll('[data-field]').forEach(b=>b.onclick=()=>{$(FIELD[b.dataset.field]).value=b.dataset.value;ask();});
+ r.querySelectorAll('[data-field]').forEach(b=>b.onclick=()=>{if(FIELD[b.dataset.field]){$(FIELD[b.dataset.field]).value=b.dataset.value;ask();}});
+ r.querySelectorAll('[data-goassoc]').forEach(b=>b.onclick=()=>$('assocBox').scrollIntoView({behavior:'smooth',block:'start'}));
  r.querySelectorAll('[data-freego]').forEach(b=>b.onclick=()=>{const v=r.querySelector(`[data-free="${b.dataset.freego}"]`).value;if(v){$(FIELD[b.dataset.freego]).value=v;ask();}});}
 async function openSource(s){if(!s)return;const card=$('viewerCard');card.classList.remove('hidden');$('viewerTitle').textContent=`${s.source_id} · ${s.filename} · physical page ${s.page}`;
  $('viewerQuote').textContent=s.quote;$('viewerPassage').innerHTML=highlight(s.passage||s.quote,s.quote_start,s.quote_end);

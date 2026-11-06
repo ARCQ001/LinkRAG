@@ -1,0 +1,468 @@
+{
+ "family": "eval/real/fresh_cdac_asp",
+ "mode": "automatic associations only",
+ "applied": [],
+ "results": {
+  "G01": {
+   "first_failing_stage": "pass",
+   "all_failing": [],
+   "conclusion": "Under tender 2026_DIT_929273_1, clause 7.1 (no applicable amendment), the annual turnover requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is Rs. 120 Crore.",
+   "facts": {
+    "passages_holding_controlling_text": [
+     [
+      292,
+      296
+     ]
+    ],
+    "identity": [
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "role": "base",
+      "tender_id": "2026_DIT_929273_1",
+      "status": "stated",
+      "ok": true
+     }
+    ],
+    "in_linkrag_context": [
+     true
+    ],
+    "rules": [
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 16,
+      "want": {
+       "kind": "requirement",
+       "value_inr": 1200000000,
+       "criterion": "turnover"
+      },
+      "found": true,
+      "extracted": [
+       {
+        "id": 108,
+        "kind": "requirement",
+        "criterion": "turnover",
+        "value": "Rs. 120 Crore"
+       },
+       {
+        "id": 109,
+        "kind": "requirement",
+        "criterion": "net_worth",
+        "value": "Positive Net Worth"
+       },
+       {
+        "id": 110,
+        "kind": "requirement",
+        "criterion": "turnover",
+        "value": "Rs. 120 Crore"
+       }
+      ]
+     }
+    ],
+    "answer": {
+     "status": "supported",
+     "fields": [],
+     "intent": "requirement",
+     "value": "Rs. 120 Crore",
+     "outcome": "requirement",
+     "chain": [
+      "index.aspx_id_tenders_ASP-RFE.pdf p16 [base_rule]"
+     ]
+    }
+   }
+  },
+  "G02": {
+   "first_failing_stage": "pass",
+   "all_failing": [],
+   "conclusion": "Yes, for the annual turnover criterion only. Under tender 2026_DIT_929273_1, clause 7.1 (no applicable amendment), the requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is Rs. 120 Crore. The stated Rs. 150 crore meets it.",
+   "facts": {
+    "passages_holding_controlling_text": [
+     [
+      292,
+      296
+     ]
+    ],
+    "identity": [
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "role": "base",
+      "tender_id": "2026_DIT_929273_1",
+      "status": "stated",
+      "ok": true
+     }
+    ],
+    "in_linkrag_context": [
+     true
+    ],
+    "rules": [
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 16,
+      "want": {
+       "kind": "requirement",
+       "value_inr": 1200000000,
+       "criterion": "turnover"
+      },
+      "found": true,
+      "extracted": [
+       {
+        "id": 108,
+        "kind": "requirement",
+        "criterion": "turnover",
+        "value": "Rs. 120 Crore"
+       },
+       {
+        "id": 109,
+        "kind": "requirement",
+        "criterion": "net_worth",
+        "value": "Positive Net Worth"
+       },
+       {
+        "id": 110,
+        "kind": "requirement",
+        "criterion": "turnover",
+        "value": "Rs. 120 Crore"
+       }
+      ]
+     }
+    ],
+    "answer": {
+     "status": "supported",
+     "fields": [],
+     "intent": "compliance",
+     "value": "Rs. 120 Crore",
+     "outcome": "meets",
+     "chain": [
+      "index.aspx_id_tenders_ASP-RFE.pdf p16 [base_rule]"
+     ]
+    }
+   }
+  },
+  "G03": {
+   "first_failing_stage": "pass",
+   "all_failing": [],
+   "conclusion": "No, for the annual turnover criterion only. Under tender 2026_DIT_929273_1, clause 7.1 (no applicable amendment), the requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is Rs. 120 Crore. The stated Rs. 100 crore does not meet it.",
+   "facts": {
+    "passages_holding_controlling_text": [
+     [
+      292,
+      296
+     ]
+    ],
+    "identity": [
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "role": "base",
+      "tender_id": "2026_DIT_929273_1",
+      "status": "stated",
+      "ok": true
+     }
+    ],
+    "in_linkrag_context": [
+     true
+    ],
+    "rules": [
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 16,
+      "want": {
+       "kind": "requirement",
+       "value_inr": 1200000000,
+       "criterion": "turnover"
+      },
+      "found": true,
+      "extracted": [
+       {
+        "id": 108,
+        "kind": "requirement",
+        "criterion": "turnover",
+        "value": "Rs. 120 Crore"
+       },
+       {
+        "id": 109,
+        "kind": "requirement",
+        "criterion": "net_worth",
+        "value": "Positive Net Worth"
+       },
+       {
+        "id": 110,
+        "kind": "requirement",
+        "criterion": "turnover",
+        "value": "Rs. 120 Crore"
+       }
+      ]
+     }
+    ],
+    "answer": {
+     "status": "supported",
+     "fields": [],
+     "intent": "compliance",
+     "value": "Rs. 120 Crore",
+     "outcome": "does_not_meet",
+     "chain": [
+      "index.aspx_id_tenders_ASP-RFE.pdf p16 [base_rule]"
+     ]
+    }
+   }
+  },
+  "G04": {
+   "first_failing_stage": "pass",
+   "all_failing": [],
+   "conclusion": "The applicable annual turnover requirement is Rs. 120 Crore. What is the bidder's annual turnover (e.g. ₹3 crore)?",
+   "facts": {
+    "passages_holding_controlling_text": [
+     [
+      292,
+      296
+     ]
+    ],
+    "identity": [
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "role": "base",
+      "tender_id": "2026_DIT_929273_1",
+      "status": "stated",
+      "ok": true
+     }
+    ],
+    "in_linkrag_context": [
+     true
+    ],
+    "rules": [
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 16,
+      "want": {
+       "kind": "requirement",
+       "value_inr": 1200000000,
+       "criterion": "turnover"
+      },
+      "found": true,
+      "extracted": [
+       {
+        "id": 108,
+        "kind": "requirement",
+        "criterion": "turnover",
+        "value": "Rs. 120 Crore"
+       },
+       {
+        "id": 109,
+        "kind": "requirement",
+        "criterion": "net_worth",
+        "value": "Positive Net Worth"
+       },
+       {
+        "id": 110,
+        "kind": "requirement",
+        "criterion": "turnover",
+        "value": "Rs. 120 Crore"
+       }
+      ]
+     }
+    ],
+    "answer": {
+     "status": "needs_input",
+     "fields": [
+      "bidder_value"
+     ],
+     "intent": "compliance",
+     "value": null,
+     "outcome": null,
+     "chain": [
+      "index.aspx_id_tenders_ASP-RFE.pdf p16 [base_rule]"
+     ]
+    }
+   }
+  },
+  "G05": {
+   "first_failing_stage": "pass",
+   "all_failing": [],
+   "conclusion": "Under tender 2026_DIT_929273_1, clause 7.1 (no applicable amendment), the net worth requirement for the bidder bidding for the lot (no as-of date needed for this outcome) is Positive Net Worth.",
+   "facts": {
+    "passages_holding_controlling_text": [
+     [
+      292,
+      296
+     ]
+    ],
+    "identity": [
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "role": "base",
+      "tender_id": "2026_DIT_929273_1",
+      "status": "stated",
+      "ok": true
+     }
+    ],
+    "in_linkrag_context": [
+     true
+    ],
+    "rules": [
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 16,
+      "want": {
+       "kind": "requirement",
+       "criterion": "net_worth"
+      },
+      "found": true,
+      "extracted": [
+       {
+        "id": 108,
+        "kind": "requirement",
+        "criterion": "turnover",
+        "value": "Rs. 120 Crore"
+       },
+       {
+        "id": 109,
+        "kind": "requirement",
+        "criterion": "net_worth",
+        "value": "Positive Net Worth"
+       },
+       {
+        "id": 110,
+        "kind": "requirement",
+        "criterion": "turnover",
+        "value": "Rs. 120 Crore"
+       }
+      ]
+     }
+    ],
+    "answer": {
+     "status": "supported",
+     "fields": [],
+     "intent": "requirement",
+     "value": "Positive Net Worth",
+     "outcome": "requirement",
+     "chain": [
+      "index.aspx_id_tenders_ASP-RFE.pdf p16 [base_rule]"
+     ]
+    }
+   }
+  },
+  "G06": {
+   "first_failing_stage": "pass",
+   "all_failing": [],
+   "conclusion": "Not required as a deposit. Under tender 2026_DIT_929273_1, clause 7.1 of the base tender document requires a Bid Securing Declaration in lieu of the earnest money deposit (bid security), for the bidder (no as-of date needed for this outcome).",
+   "facts": {
+    "passages_holding_controlling_text": [
+     [
+      302
+     ]
+    ],
+    "identity": [
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "role": "base",
+      "tender_id": "2026_DIT_929273_1",
+      "status": "stated",
+      "ok": true
+     }
+    ],
+    "in_linkrag_context": [
+     true
+    ],
+    "rules": [
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 17,
+      "want": {
+       "criterion": "emd"
+      },
+      "found": true,
+      "extracted": [
+       {
+        "id": 111,
+        "kind": "requirement",
+        "criterion": "emd",
+        "value": "Bid Securing Declaration"
+       },
+       {
+        "id": 112,
+        "kind": "reference",
+        "criterion": null,
+        "value": null
+       }
+      ]
+     }
+    ],
+    "answer": {
+     "status": "supported",
+     "fields": [],
+     "intent": "requirement",
+     "value": "not required",
+     "outcome": "not_required",
+     "chain": [
+      "index.aspx_id_tenders_ASP-RFE.pdf p17 [base_rule]"
+     ]
+    }
+   }
+  },
+  "G07": {
+   "first_failing_stage": "pass",
+   "all_failing": [],
+   "conclusion": "Under tender 2026_DIT_929273_1, clause 7.1 (no applicable amendment), the annual turnover requirement for a bidder in the category 'mse' bidding for the lot (no as-of date needed for this outcome) is Rs. 120 Crore.",
+   "facts": {
+    "passages_holding_controlling_text": [
+     [
+      292,
+      296
+     ]
+    ],
+    "identity": [
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "role": "base",
+      "tender_id": "2026_DIT_929273_1",
+      "status": "stated",
+      "ok": true
+     }
+    ],
+    "in_linkrag_context": [
+     true
+    ],
+    "rules": [
+     {
+      "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+      "page": 16,
+      "want": {
+       "kind": "requirement",
+       "value_inr": 1200000000,
+       "criterion": "turnover"
+      },
+      "found": true,
+      "extracted": [
+       {
+        "id": 108,
+        "kind": "requirement",
+        "criterion": "turnover",
+        "value": "Rs. 120 Crore"
+       },
+       {
+        "id": 109,
+        "kind": "requirement",
+        "criterion": "net_worth",
+        "value": "Positive Net Worth"
+       },
+       {
+        "id": 110,
+        "kind": "requirement",
+        "criterion": "turnover",
+        "value": "Rs. 120 Crore"
+       }
+      ]
+     }
+    ],
+    "answer": {
+     "status": "supported",
+     "fields": [],
+     "intent": "requirement",
+     "value": "Rs. 120 Crore",
+     "outcome": "requirement",
+     "chain": [
+      "index.aspx_id_tenders_ASP-RFE.pdf p16 [base_rule]"
+     ]
+    }
+   }
+  }
+ }
+}

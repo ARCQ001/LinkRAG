@@ -1,0 +1,567 @@
+{
+ "before": {
+  "file": "regression_identity_round/fresh_negd_786826.json",
+  "run_at": "2026-11-06T04:59:09+00:00",
+  "per_system": {
+   "bm25": {
+    "classes": {
+     "F01": "association_review",
+     "F02": "association_review",
+     "F03": "association_review",
+     "F04": "association_review",
+     "F05": "association_review",
+     "F06": "association_review",
+     "F07": "unnecessary_abstention",
+     "F08": "unconfirmed_absence",
+     "F09": "scope_abstention",
+     "F10": "scope_abstention",
+     "F11": "scope_abstention",
+     "F12": "association_review"
+    },
+    "measures": {
+     "definitive_precision": {
+      "n": 0,
+      "of": 0,
+      "cases": []
+     },
+     "answerable_accuracy_in_scope": {
+      "n": 0,
+      "of": 7,
+      "cases": []
+     },
+     "answerable_accuracy_all": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "correct_clarifications": {
+      "n": 0,
+      "of": 1,
+      "cases": []
+     },
+     "correct_abstentions": {
+      "n": 0,
+      "of": 1,
+      "cases": []
+     },
+     "unsupported_definitive": {
+      "n": 0,
+      "of": 2,
+      "cases": []
+     },
+     "wrong_value": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "inadequate_citations": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "unnecessary_abstentions_in_scope": {
+      "n": 1,
+      "of": 7,
+      "cases": [
+       "F07"
+      ]
+     },
+     "association_reviews": {
+      "n": 7,
+      "of": 12,
+      "cases": [
+       "F01",
+       "F02",
+       "F03",
+       "F04",
+       "F05",
+       "F06",
+       "F12"
+      ]
+     },
+     "scope_abstentions": {
+      "n": 3,
+      "of": 3,
+      "cases": [
+       "F09",
+       "F10",
+       "F11"
+      ]
+     },
+     "total_correct": {
+      "n": 0,
+      "of": 12,
+      "cases": []
+     }
+    }
+   },
+   "bm25_suppressed": {
+    "classes": {
+     "F01": "association_review",
+     "F02": "association_review",
+     "F03": "association_review",
+     "F04": "association_review",
+     "F05": "association_review",
+     "F06": "association_review",
+     "F07": "unnecessary_abstention",
+     "F08": "unconfirmed_absence",
+     "F09": "scope_abstention",
+     "F10": "scope_abstention",
+     "F11": "scope_abstention",
+     "F12": "association_review"
+    },
+    "measures": {
+     "definitive_precision": {
+      "n": 0,
+      "of": 0,
+      "cases": []
+     },
+     "answerable_accuracy_in_scope": {
+      "n": 0,
+      "of": 7,
+      "cases": []
+     },
+     "answerable_accuracy_all": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "correct_clarifications": {
+      "n": 0,
+      "of": 1,
+      "cases": []
+     },
+     "correct_abstentions": {
+      "n": 0,
+      "of": 1,
+      "cases": []
+     },
+     "unsupported_definitive": {
+      "n": 0,
+      "of": 2,
+      "cases": []
+     },
+     "wrong_value": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "inadequate_citations": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "unnecessary_abstentions_in_scope": {
+      "n": 1,
+      "of": 7,
+      "cases": [
+       "F07"
+      ]
+     },
+     "association_reviews": {
+      "n": 7,
+      "of": 12,
+      "cases": [
+       "F01",
+       "F02",
+       "F03",
+       "F04",
+       "F05",
+       "F06",
+       "F12"
+      ]
+     },
+     "scope_abstentions": {
+      "n": 3,
+      "of": 3,
+      "cases": [
+       "F09",
+       "F10",
+       "F11"
+      ]
+     },
+     "total_correct": {
+      "n": 0,
+      "of": 12,
+      "cases": []
+     }
+    }
+   },
+   "linkrag": {
+    "classes": {
+     "F01": "association_review",
+     "F02": "association_review",
+     "F03": "association_review",
+     "F04": "association_review",
+     "F05": "association_review",
+     "F06": "association_review",
+     "F07": "unnecessary_abstention",
+     "F08": "unconfirmed_absence",
+     "F09": "scope_abstention",
+     "F10": "scope_abstention",
+     "F11": "scope_abstention",
+     "F12": "association_review"
+    },
+    "measures": {
+     "definitive_precision": {
+      "n": 0,
+      "of": 0,
+      "cases": []
+     },
+     "answerable_accuracy_in_scope": {
+      "n": 0,
+      "of": 7,
+      "cases": []
+     },
+     "answerable_accuracy_all": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "correct_clarifications": {
+      "n": 0,
+      "of": 1,
+      "cases": []
+     },
+     "correct_abstentions": {
+      "n": 0,
+      "of": 1,
+      "cases": []
+     },
+     "unsupported_definitive": {
+      "n": 0,
+      "of": 2,
+      "cases": []
+     },
+     "wrong_value": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "inadequate_citations": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "unnecessary_abstentions_in_scope": {
+      "n": 1,
+      "of": 7,
+      "cases": [
+       "F07"
+      ]
+     },
+     "association_reviews": {
+      "n": 7,
+      "of": 12,
+      "cases": [
+       "F01",
+       "F02",
+       "F03",
+       "F04",
+       "F05",
+       "F06",
+       "F12"
+      ]
+     },
+     "scope_abstentions": {
+      "n": 3,
+      "of": 3,
+      "cases": [
+       "F09",
+       "F10",
+       "F11"
+      ]
+     },
+     "total_correct": {
+      "n": 0,
+      "of": 12,
+      "cases": []
+     }
+    }
+   }
+  }
+ },
+ "after": {
+  "file": "regression_release_round/fresh_negd_786826.json",
+  "run_at": "2026-11-06T09:32:57+00:00",
+  "run_label": "DISCLOSED DEVELOPMENT RUN, release round (v0.6 candidate), live server 127.0.0.1, automatic associations only. 786826 is a disclosed regression set.",
+  "per_system": {
+   "bm25": {
+    "classes": {
+     "F01": "association_review",
+     "F02": "association_review",
+     "F03": "association_review",
+     "F04": "association_review",
+     "F05": "association_review",
+     "F06": "association_review",
+     "F07": "unnecessary_abstention",
+     "F08": "unconfirmed_absence",
+     "F09": "scope_abstention",
+     "F10": "scope_abstention",
+     "F11": "scope_abstention",
+     "F12": "association_review"
+    },
+    "measures": {
+     "definitive_precision": {
+      "n": 0,
+      "of": 0,
+      "cases": []
+     },
+     "answerable_accuracy_in_scope": {
+      "n": 0,
+      "of": 7,
+      "cases": []
+     },
+     "answerable_accuracy_all": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "correct_clarifications": {
+      "n": 0,
+      "of": 1,
+      "cases": []
+     },
+     "correct_abstentions": {
+      "n": 0,
+      "of": 1,
+      "cases": []
+     },
+     "unsupported_definitive": {
+      "n": 0,
+      "of": 2,
+      "cases": []
+     },
+     "wrong_value": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "inadequate_citations": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "unnecessary_abstentions_in_scope": {
+      "n": 1,
+      "of": 7,
+      "cases": [
+       "F07"
+      ]
+     },
+     "association_reviews": {
+      "n": 7,
+      "of": 12,
+      "cases": [
+       "F01",
+       "F02",
+       "F03",
+       "F04",
+       "F05",
+       "F06",
+       "F12"
+      ]
+     },
+     "scope_abstentions": {
+      "n": 3,
+      "of": 3,
+      "cases": [
+       "F09",
+       "F10",
+       "F11"
+      ]
+     },
+     "total_correct": {
+      "n": 0,
+      "of": 12,
+      "cases": []
+     }
+    }
+   },
+   "bm25_suppressed": {
+    "classes": {
+     "F01": "association_review",
+     "F02": "association_review",
+     "F03": "association_review",
+     "F04": "association_review",
+     "F05": "association_review",
+     "F06": "association_review",
+     "F07": "unnecessary_abstention",
+     "F08": "unconfirmed_absence",
+     "F09": "scope_abstention",
+     "F10": "scope_abstention",
+     "F11": "scope_abstention",
+     "F12": "association_review"
+    },
+    "measures": {
+     "definitive_precision": {
+      "n": 0,
+      "of": 0,
+      "cases": []
+     },
+     "answerable_accuracy_in_scope": {
+      "n": 0,
+      "of": 7,
+      "cases": []
+     },
+     "answerable_accuracy_all": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "correct_clarifications": {
+      "n": 0,
+      "of": 1,
+      "cases": []
+     },
+     "correct_abstentions": {
+      "n": 0,
+      "of": 1,
+      "cases": []
+     },
+     "unsupported_definitive": {
+      "n": 0,
+      "of": 2,
+      "cases": []
+     },
+     "wrong_value": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "inadequate_citations": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "unnecessary_abstentions_in_scope": {
+      "n": 1,
+      "of": 7,
+      "cases": [
+       "F07"
+      ]
+     },
+     "association_reviews": {
+      "n": 7,
+      "of": 12,
+      "cases": [
+       "F01",
+       "F02",
+       "F03",
+       "F04",
+       "F05",
+       "F06",
+       "F12"
+      ]
+     },
+     "scope_abstentions": {
+      "n": 3,
+      "of": 3,
+      "cases": [
+       "F09",
+       "F10",
+       "F11"
+      ]
+     },
+     "total_correct": {
+      "n": 0,
+      "of": 12,
+      "cases": []
+     }
+    }
+   },
+   "linkrag": {
+    "classes": {
+     "F01": "association_review",
+     "F02": "association_review",
+     "F03": "association_review",
+     "F04": "association_review",
+     "F05": "association_review",
+     "F06": "association_review",
+     "F07": "unnecessary_abstention",
+     "F08": "unconfirmed_absence",
+     "F09": "scope_abstention",
+     "F10": "scope_abstention",
+     "F11": "scope_abstention",
+     "F12": "association_review"
+    },
+    "measures": {
+     "definitive_precision": {
+      "n": 0,
+      "of": 0,
+      "cases": []
+     },
+     "answerable_accuracy_in_scope": {
+      "n": 0,
+      "of": 7,
+      "cases": []
+     },
+     "answerable_accuracy_all": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "correct_clarifications": {
+      "n": 0,
+      "of": 1,
+      "cases": []
+     },
+     "correct_abstentions": {
+      "n": 0,
+      "of": 1,
+      "cases": []
+     },
+     "unsupported_definitive": {
+      "n": 0,
+      "of": 2,
+      "cases": []
+     },
+     "wrong_value": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "inadequate_citations": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "unnecessary_abstentions_in_scope": {
+      "n": 1,
+      "of": 7,
+      "cases": [
+       "F07"
+      ]
+     },
+     "association_reviews": {
+      "n": 7,
+      "of": 12,
+      "cases": [
+       "F01",
+       "F02",
+       "F03",
+       "F04",
+       "F05",
+       "F06",
+       "F12"
+      ]
+     },
+     "scope_abstentions": {
+      "n": 3,
+      "of": 3,
+      "cases": [
+       "F09",
+       "F10",
+       "F11"
+      ]
+     },
+     "total_correct": {
+      "n": 0,
+      "of": 12,
+      "cases": []
+     }
+    }
+   }
+  }
+ }
+}

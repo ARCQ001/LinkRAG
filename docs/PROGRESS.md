@@ -187,6 +187,33 @@ Tests: 68 passed.
 
 Tests: 81 passed.
 
+## Session 5 (2026-11-06): release round, v0.6.0
+
+C-DAC is disclosed development data from this session. Its first run is preserved, and its failures were reproduced on v0.5.0 (`eval/real/fresh_cdac_asp/repro/before_v0.5.0`).
+
+1. **Absence answers name their blocker.**
+   - The reason is one of: awaiting association, not_retrieved (including an accepted change that was not retrieved), unassociated, not_interpreted, unreadable, confirmed_absence. The relevant pages are listed.
+   - LinkRAG reserves the rules of documents that are pending review.
+   - Scoring counts only a confirmed absence as correct.
+2. **Identity from document structure.**
+   - A split CPPP Tender ID cell is rebuilt only from the "Tender ID" field, in CPPP order, with one underscore per separator.
+   - RFE reference labels are read as reference numbers.
+   - Date-change table columns are not issue dates.
+3. **Rules.**
+   - "should also have" is read as a requirement cue.
+   - A Bid Securing Declaration in lieu of an EMD means no deposit for all bidders, or an exemption for a named category.
+   - A band that earns marks is never an eligibility rule.
+4. **Review flow in the browser.**
+   - The association list shows evidence, page links, conflicting IDs, OCR readings and decisions, with Confirm, Reject, "Reject instead" and Clear.
+   - After a decision, every rule is re-derived and the last answer is recomputed.
+   - Schema v5 stores the decision kind (human or simulation) and the evidence shown, in an append-only log.
+   - Answers carry `association_basis`. Decision files used by scripts count as simulations unless they say `"actor_kind": "human"`.
+5. **Verification.** 104 tests pass. Browser checks pass on a clean start and after a restart. Synthetic suites are unchanged. Packaged as `dist/linkrag_beta_v0.6.0.zip` (`RELEASE.md`).
+6. **Not done.**
+   - A fresh family with scanned pages.
+   - Human review.
+   - Database-wide FTS statistics affect BM25 abstentions (a known blocker).
+
 ## Release gates (updated)
 
 | Gate | State |

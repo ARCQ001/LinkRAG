@@ -16,7 +16,7 @@ from collections import Counter, defaultdict
 from dataclasses import dataclass, field
 from datetime import date, timedelta
 
-RULES_VERSION = 5  # bump whenever extraction/linking changes so stored packs are re-derived on startup
+RULES_VERSION = 6  # bump whenever extraction/linking changes so stored packs are re-derived on startup
 CONTEXT_BUDGET = 10
 REVISION_RELATIONS = ("amends", "exception_to", "exempts", "deletes")
 SEED_LIMIT = 20
@@ -73,6 +73,14 @@ EFFECTIVE_CUE_RE = re.compile(
     r"|\bappl(?:y|ies)\s+(?:from|to\s+bids\s+(?:submitted|received)\s+on\s+or\s+after))\s*[:\-,]?\s*$", re.I)
 ISSUE_CUE_RE = re.compile(r"(?:\bdated?|\bdate\s+of\s+issue|\bissue\s+date|\bissued\s+on|\bdate\s+of\s+publication"
                           r"|\bpublished\s+on)\s*[:\-]?\s*$", re.I)
+# "Existing date: 29-10-2026", "Revised date: 22-10-2026", "Bid submission end date: …": a date the document talks
+# about (a column of a date-change table, a schedule entry), never the date the document itself was issued.
+QUALIFIED_DATE_CUE_RE = re.compile(r"\b(?:existing|revised|new|old|original|extended|closing|opening|due|last|start|"
+                                   r"end|submission|meeting|expiry|validity|bid)\b[^|:;\n]{0,25}\bdate\b\s*"
+                                   r"(?:/\s*time\s*)?(?:in\s+(?:the\s+)?\w+\s*)?[:\-]?\s*$", re.I)
+# A CPPP "Tender ID" table cell whose underscores were laid out after the digits ("2026 DIT 929273 1 _ _ _"). The ID is
+# rebuilt only from that field, with the four parts in CPPP order and exactly one underscore per separator.
+SPLIT_CPPP_ID_RE = re.compile(r"\bTender\s+ID\s*[|:]\s*(20\d{2}) ([A-Z]{2,12}) (\d{4,8}) (\d{1,3}) _ _ _(?=\s*(?:\||$))")
 
 
 def find_dates(text: str) -> list[tuple[date, int, int]]:
@@ -304,7 +312,19 @@ DELETE_RE = re.compile(r"\b(?:this|the|said)\s+(?:clause|condition|criterion|req
                        r"shall\s+stand|has\s+been)\s+(?:hereby\s+)?(?:removed|deleted|omitted|withdrawn|dropped)\b|"
                        r"\b(?:clauses?|points?)\s+[\d.,\s]+(?:and\s+[\d.]+\s+)?(?:is|are|stands?)\s+(?:hereby\s+)?"
                        r"(?:removed|deleted|omitted|withdrawn)\b", re.I)
-REQUIREMENT_CUE_RE = re.compile(r"\b(?:shall|should|must)\s+(?:have|possess|maintain|show|demonstrate)\b", re.I)
+REQUIREMENT_CUE_RE = re.compile(r"\b(?:shall|should|must)\s+(?:(?:also|additionally|further|necessarily|mandatorily|"
+                                r"compulsorily|invariably|essentially)\s+){0,2}(?:have|possess|maintain|show|"
+                                r"demonstrate)\b", re.I)
+# "minimum ₹120 crore: 10 marks": a band that earns marks is a scoring slab even when it says "minimum".
+MARKS_RE = re.compile(r"\b\d+(?:\.\d+)?\s*marks?\b|\badditional\s+marks?\b", re.I)
+# "In lieu of the Earnest Money Deposit (EMD), the bidder must submit a Bid Securing Declaration": the declaration
+# replaces the deposit. Without a bidder category it applies to every bidder; with one it exempts that category.
+IN_LIEU_EMD_RE = re.compile(r"\b(?:in\s+lieu\s+of|instead\s+of|in\s+place\s+of)\s+(?:the\s+|an?\s+)?(?:earnest\s+money"
+                            r"(?:\s+deposit)?|emd|bid\s+security)\b|\b(?:earnest\s+money(?:\s+deposit)?|emd|bid\s+"
+                            r"security)\b[^.]{0,60}\b(?:replaced|substituted)\s+(?:by|with)\b", re.I)
+DECLARATION_RE = re.compile(r"\bbid[\s-]+secur(?:ing|ity)[\s-]+declaration\b", re.I)
+CONDITION_RE = re.compile(r"\b(?:if|where|provided\s+that|in\s+case|subject\s+to|only\s+(?:for|to|if)|applicable\s+"
+                          r"(?:to|for|only))\b[^.;]*", re.I)
 # Technical-evaluation bands ("INR >100 Crore AAT: 15 Marks") score a bid; they are not qualification thresholds.
 SCORING_RE = re.compile(r"\b\d+\s*marks?\b|\bmarks?\s*[:=]|\b(?:scor(?:e|es|ing)|points?)\b", re.I)
 THRESHOLD_CUE_RE = re.compile(r"\b(?:at\s+least|minimum|not\s+less\s+than|shall|must|should|required)\b", re.I)
@@ -621,6 +641,13 @@ def analyze_document(passages: list[dict], id_re: re.Pattern | None, inputs: dic
         if counts:
             stated.append({"tender": counts.most_common(1)[0][0], "source": "text", "page": None,
                            "quote": counts.most_common(1)[0][0]})
+    if not stated:
+        split = next(((p, m) for p in passages for m in SPLIT_CPPP_ID_RE.finditer(p["content"])), None)
+        if split:
+            p, m = split
+            stated.append({"tender": "_".join(m.groups()), "source": "text", "page": p["page_num"],
+                           "quote": m.group(0), "reconstructed": "CPPP Tender ID cell with its underscores laid out "
+                                                                 "after the digits"})
     for pg in ocr_pages:
         for f in pg["fields"]:
             if f["kind"] == "tender_id" and _validated(f) and f["value"] not in {x["tender"] for x in stated}:
@@ -659,7 +686,8 @@ def analyze_document(passages: list[dict], id_re: re.Pattern | None, inputs: dic
             if field_name in meta or (field_name == "issue_date" and p["page_num"] != first_page):
                 continue
             found = [f for f in cued_dates(text, cue)
-                     if not REFERENCING_RE.search(_sentence_around(text, f[1], f[2])[0])]
+                     if not REFERENCING_RE.search(_sentence_around(text, f[1], f[2])[0])
+                     and not (field_name == "issue_date" and QUALIFIED_DATE_CUE_RE.search(text[max(0, f[1] - 60):f[1]]))]
             if found:
                 d, s, e = found[0]
                 quote, qs, qe = _sentence_around(text, s, e)
@@ -823,6 +851,24 @@ def extract_rules(passage: dict, meta: dict, lexicon: Lexicon, id_re, next_passa
     for s in sentences:
         sentence = s["text"]
         tender = s["ids"][0] if s["ids"] else meta.get("tender_id")
+        declaration = DECLARATION_RE.search(sentence)
+        if IN_LIEU_EMD_RE.search(sentence) and declaration:
+            condition = CONDITION_RE.search(sentence)
+            if s["cats"]:
+                rule = _rule_base(passage, "exemption", s["start"], s["end"], tender)
+                # Without a clause reference the exemption is to the deposit of its own clause ("EMD of Rs. 5 lakh.
+                # MSEs may submit a Bid Securing Declaration in lieu of EMD.").
+                rule.update(clause=passage.get("clause"),
+                            target_clause=s["refs"][0] if s["refs"] else passage.get("clause"),
+                            criterion="emd", categories=list(s["cats"]), lots=sorted(s["lots"]))
+            else:
+                rule = _rule_base(passage, "requirement", s["start"], s["end"], tender)
+                rule.update(clause=passage.get("clause"), criterion="emd", value_inr=None, comparator="substitute",
+                            value_display=declaration.group(0), lots=sorted(s["lots"]), categories=[])
+            rule["data"].update(substitute=declaration.group(0),
+                                conditions=" ".join(condition.group(0).split()) if condition else None)
+            rules.append(rule)
+            continue
         if EXEMPT_RE.search(sentence) and s["cats"]:
             criterion = nearest_criterion(find_criteria(sentence), 0) or s["fallback_criterion"]
             evidence = [o for o in sentences if o["start"] > s["start"] and o["cell"] == s["cell"]
@@ -864,7 +910,8 @@ def extract_rules(passage: dict, meta: dict, lexicon: Lexicon, id_re, next_passa
             rules.append(rule)
             continue
         if s["amounts"] and not (s["retain"] and not MOD_CUE_RE.search(sentence)):
-            if scoring_table or (SCORING_RE.search(sentence) and not THRESHOLD_CUE_RE.search(sentence)):
+            if scoring_table or MARKS_RE.search(sentence) or (SCORING_RE.search(sentence)
+                                                              and not THRESHOLD_CUE_RE.search(sentence)):
                 continue
             new = select_new_amount(sentence, s["amounts"])
             if new is None:
@@ -1390,6 +1437,19 @@ def rulings_on(ctx: PackContext, rules: list[dict], relation: str) -> list[dict]
     return out
 
 
+def association_basis(ctx: PackContext, payload: dict) -> dict:
+    """How the cited documents got their tender: automatically, through a human reviewer, or through a simulated
+    review (an agent's or a test's decision). A simulated review never counts as human-confirmed."""
+    kinds = {}
+    for s in payload.get("source_chain") or []:
+        assoc = ((ctx.docs.get(s.get("document_id")) or {}).get("meta") or {}).get("association") or {}
+        if assoc.get("depends_on_review"):
+            kinds[s["document_id"]] = assoc.get("review_kind") or "human"
+    basis = "simulated_review" if "simulation" in kinds.values() else "human_review" if kinds else "automatic"
+    return {"basis": basis, "reviewed_documents": sorted(
+        ctx.docs[d]["display_name"] for d in kinds if d in ctx.docs)}
+
+
 def assemble_linkrag(store, ctx: PackContext, inp: Inputs, tender: str | None, budget: int = CONTEXT_BUDGET):
     """Reserve context slots for the discovered evidence chain, then fill with pack-scoped BM25 seeds."""
     seeds = store.search_pack(ctx.pack_id, inp.question, limit=SEED_LIMIT)
@@ -1416,6 +1476,8 @@ def assemble_linkrag(store, ctx: PackContext, inp: Inputs, tender: str | None, b
             take(((mod["data"] or {}).get("continuation") or {}).get("chunk_id"))
         for ruling in rulings_on(ctx, bases, "unresolved_ruling_on"):  # must be seen: they block a verdict
             take(ruling["chunk_id"])
+        for pending in pending_requirements(ctx, inp.criterion, tender):  # they block a verdict until reviewed
+            take(pending["chunk_id"])
         for rule in bases + mods:  # hop: definitions of terms used by the chain
             for link in ctx.in_links[rule["id"]]:
                 if link["relation"] == "defines" and link["validation_state"] == "accepted":
@@ -1574,6 +1636,8 @@ def evaluate(bases, mods, lot, category, as_of, inp, ctx: PackContext) -> Evalua
         return Evaluation("conflicting_evidence", base=base, conflict=winners,
                           reason="applicable amendments state different values without stated precedence")
     rule = winners[0] if winners else base
+    if rule.get("comparator") == "substitute":  # a declaration replaces the deposit: no amount is required
+        return Evaluation("supported", base=base, applied=winners, rule=rule, outcome="not_required")
     outcome = None
     if inp.intent == "compliance" and inp.bidder_value and rule.get("comparator") in ("min", "max"):
         ok = inp.bidder_value.inr >= rule["value_inr"] if rule["comparator"] == "min" \
@@ -1634,6 +1698,8 @@ class Answerer:
             context_ids, retrieval_info = assemble_linkrag(self.store, ctx, inp, tender)
         payload = self.decide(ctx, inp, tender, how, others, context_ids)
         payload["retrieval"] = retrieval_info | {"context_chunk_ids": context_ids}
+        payload["association_basis"] = association_basis(ctx, payload)
+        payload["pack_revision"] = ctx.revision
         payload["latency_ms"] = round((time.perf_counter() - started) * 1000, 2)
         return payload
 
@@ -1677,10 +1743,7 @@ class Answerer:
                 out["conclusion"] = {"text": "Specify the tender: the pack contains several equally likely tenders.",
                                      "statements": []}
             else:
-                out["status"] = "insufficient_evidence"
-                out["conclusion"] = {"text": f"No {label.lower()} requirement was found in this pack.",
-                                     "statements": []}
-                out["related_passages"] = self._related(ctx, context_ids)
+                return self._absence(out, ctx, inp.criterion, label, None, context_ids)
             return out
         if others:
             warnings.append(f"Tender {tender} was selected because it has the most documents in this pack; "
@@ -1723,14 +1786,25 @@ class Answerer:
                             "not depend on them: " + ", ".join(sorted({ctx.docs.get(r["document_id"], {}).get(
                                 "display_name", "document") for r in pending_bases + pending_mods})) + ".")
         if not bases:
-            out["status"] = "insufficient_evidence"
-            out["conclusion"] = {"text": f"The evidence does not contain a {label.lower()} requirement for tender "
-                                         f"{tender}.", "statements": []}
-            out["related_passages"] = self._related(ctx, context_ids)
-            return out
+            return self._absence(out, ctx, inp.criterion, label, tender, context_ids)
         unresolved = [r for r in rulings_on(ctx, bases, "unresolved_ruling_on") if r["chunk_id"] in allowed]
         if unresolved:
             return self._unresolved(out, ctx, bases[0], unresolved, label)
+        def could_apply(mod):  # scope known from the rule index: lot, category, effective date
+            if inp.lot and mod["lots"] and not _lot_covered(mod["lots"], inp.lot):
+                return False
+            if inp.category and mod["categories"] and category_match(inp.category, mod["categories"],
+                                                                     ctx.lexicon) is False:
+                return False
+            eff = _effective(mod, ctx.docs)
+            return not (inp.as_of and eff and inp.as_of.isoformat() < eff)
+
+        unseen = [ctx.rules[link["source_rule_id"]] for base in bases for link in ctx.in_links[base["id"]]
+                  if link["relation"] in REVISION_RELATIONS and link["validation_state"] == "accepted"
+                  and ctx.rules[link["source_rule_id"]]["chunk_id"] not in allowed
+                  and could_apply(ctx.rules[link["source_rule_id"]])]
+        if unseen:  # never state a base rule as current while an accepted change to it was not retrieved
+            return self._absence(out, ctx, inp.criterion, label, tender, context_ids, unseen_changes=unseen)
         compliance = inp.intent == "compliance"
         mod_rules = [m for m, _ in mods]
         dims = {}
@@ -1747,7 +1821,9 @@ class Answerer:
         else:
             dims["category"] = [inp.category]
         if inp.as_of is None:
-            points = sorted({d for m in mod_rules if (d := _effective(m, ctx.docs))})
+            # A provision in the base document itself takes effect with it, so its date never changes the outcome.
+            base_docs = {b["document_id"] for b in bases}
+            points = sorted({d for m in mod_rules if m["document_id"] not in base_docs and (d := _effective(m, ctx.docs))})
             values = []
             for p in points:
                 pd = date.fromisoformat(p)
@@ -2001,7 +2077,15 @@ class Answerer:
                     f"{', '.join(ctx.lexicon.label(c) for c in rule['categories'])} from this criterion, so no "
                     f"{label.lower()} threshold applies to {who} {when}."
                     + (f" Evidence the document asks for: \"{evidence}\"" if evidence else
-                       " The documents do not state what evidence proves the category."))
+                       " The documents do not state what evidence proves the category.")
+                    + (f" Instead of the deposit, the document requires a {rule['data']['substitute']}."
+                       if rule["data"].get("substitute") else ""))
+        elif ev.outcome == "not_required" and rule.get("comparator") == "substitute":
+            condition = rule["data"].get("conditions")
+            text = (f"Not required as a deposit. Under tender {tender}, clause {rule.get('clause') or '?'} of "
+                    f"{_doc_label(ctx.docs.get(rule['document_id'], {}))} requires a "
+                    f"{rule['data'].get('substitute')} in lieu of the {label.lower()}, for {who} {when}."
+                    + (f" The document states a condition: \"{condition}\"." if condition else ""))
         elif ev.outcome == "not_required":
             text = (f"Not required. Under tender {tender}, the {label.lower()} requirement of clause "
                     f"{base.get('clause') or '?'} was removed by {doc_names}; it no longer applies {when}.")
@@ -2047,6 +2131,76 @@ class Answerer:
                                      + f". {why} Review both excerpts.",
                              "statements": [{"text": p, "source_ids": [sid]} for p, sid in zip(parts, sids)]}
         return self._finalize_chain(ctx, out, chain)
+
+    def _absence(self, out, ctx: PackContext, criterion: str, label: str, tender: str | None, context_ids: list[int],
+                 unseen_changes: list[dict] | None = None):
+        """No requirement in the evidence: name the actual blocker instead of claiming the documents lack one.
+
+        Kinds, checked in this order: awaiting_association (a requirement sits in a document whose tender is not
+        established), not_retrieved (the pack has the requirement but the retrieved evidence does not), not_interpreted
+        (a passage mentions the criterion but no rule could be read from it), unreadable (pages without a text layer
+        were not searched), confirmed_absence (none of these: no readable passage of the pack mentions it)."""
+        pending = pending_requirements(ctx, criterion, tender)
+        if pending:
+            return self._association_request(out, ctx, pending[:3], label, sorted(
+                {t for r in pending for t in r["data"]["candidate_tenders"]}))
+        allowed = set(context_ids)
+        relevant = {d for d, doc in ctx.docs.items() if tender is None or doc.get("tender_id") in (tender, None)}
+        page = {c["chunk_id"]: c for c in ctx.corpus}
+
+        def where(chunk_id, why):
+            c = page.get(chunk_id) or {}
+            return {"chunk_id": chunk_id, "filename": c.get("display_name"), "page": c.get("page_num"), "why": why,
+                    "text": (c.get("content") or "")[:400], "source_url": f"/v1/packs/{ctx.pack_id}/sources/{chunk_id}",
+                    "page_url": f"/v1/packs/{ctx.pack_id}/documents/{c.get('document_id')}/file#page={c.get('page_num')}"}
+
+        existing = [r for r in ctx.rules.values() if r["kind"] == "requirement" and r.get("criterion") == criterion
+                    and r.get("tender_id") and (tender is None or r["tender_id"] == tender)]
+        with_rule = {r["chunk_id"] for r in ctx.rules.values() if r.get("criterion") == criterion}
+        mentions = [c for c in ctx.corpus if c["document_id"] in relevant and c["chunk_id"] not in with_rule
+                    and any(found[0] == criterion for found in find_criteria(c["content"]))]
+        unreadable = [(doc["display_name"], doc["unreadable_pages"]) for d, doc in ctx.docs.items()
+                      if d in relevant and doc.get("unreadable_pages")]
+        subject = f"{label.lower()} requirement" + (f" for tender {tender}" if tender else "")
+        orphans = [r for r in ctx.rules.values() if r["kind"] == "requirement" and r.get("criterion") == criterion
+                   and not r.get("tender_id") and not r["data"].get("candidate_tenders")]
+        if unseen_changes:
+            kind, pages = "not_retrieved", [where(r["chunk_id"], "changes the requirement") for r in unseen_changes[:3]]
+            text = (f"No answer for the {subject}: the retrieved evidence holds the requirement, but the pack also "
+                    "holds an accepted change to it that was not retrieved (pages listed). Stating the requirement "
+                    "without that change could be wrong, so no answer is given.")
+        elif orphans and not (existing and any(r["chunk_id"] in allowed for r in existing)):
+            kind, pages = "unassociated", [where(r["chunk_id"], "holds a requirement in a document with no tender")
+                                           for r in orphans[:3]]
+            text = (f"No {subject} can be given: the pages listed hold a {label.lower()} requirement, but their "
+                    "document is associated with no tender (no identifier, or every candidate was rejected in "
+                    "review). Associate the document to use it. This is not a finding that the documents lack it.")
+        elif existing and not any(r["chunk_id"] in allowed for r in existing):
+            kind, pages = "not_retrieved", [where(r["chunk_id"], "holds the requirement") for r in existing[:3]]
+            text = (f"No supporting passage was retrieved for the {subject}, but the pack holds one (see the pages "
+                    "listed). No answer is given from evidence that was not retrieved.")
+        elif mentions:
+            kind, pages = "not_interpreted", [where(c["chunk_id"], "mentions the criterion") for c in mentions[:5]]
+            text = (f"No {subject} could be read from the documents, but the pages listed mention "
+                    f"{label.lower()}. The requirement may be stated there in a form this version does not "
+                    "interpret; check those pages. This is not a finding that the documents lack it.")
+        elif unreadable:
+            kind, pages = "unreadable", []
+            text = (f"No {subject} was found in the readable text, but these pages have no text layer and were not "
+                    "searched: " + "; ".join(f"{n} pages {', '.join(map(str, p))}" for n, p in unreadable) + ".")
+        else:
+            searched = [doc["display_name"] for d, doc in ctx.docs.items() if d in relevant]
+            kind, pages = "confirmed_absence", []
+            text = (f"The documents do not contain a {subject}: no passage of the {len(searched)} document"
+                    f"{'s' if len(searched) != 1 else ''} searched mentions {label.lower()}, and every page of them "
+                    "has a text layer.")
+        out["status"] = "insufficient_evidence"
+        out["review_required"] = kind != "confirmed_absence"
+        out["absence"] = {"kind": kind, "pages": pages,
+                          "searched_documents": sorted(ctx.docs[d]["display_name"] for d in relevant)}
+        out["conclusion"] = {"text": text, "statements": []}
+        out["related_passages"] = self._related(ctx, context_ids)
+        return out
 
     def _unresolved(self, out, ctx, base, rulings, label):
         """An issuer response on this requirement cannot be read with certainty: show it, give no verdict."""

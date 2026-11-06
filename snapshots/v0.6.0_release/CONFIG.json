@@ -1,0 +1,19 @@
+{
+ "frozen_at_utc": "2026-11-06T09:44:46+00:00",
+ "purpose": "release build of the local beta (release round): absence blockers, C-DAC identity and rule repairs, browser review flow with decision provenance. Frozen before any new family is selected.",
+ "RULES_VERSION": 6,
+ "SCHEMA_VERSION": 5,
+ "CONTEXT_BUDGET": 10,
+ "OCR": {
+  "engine": "Windows.Media.Ocr",
+  "language": "en-US",
+  "identity_pages": 2,
+  "max_pages": 2,
+  "render_dpi": 200,
+  "verify_dpi": 400
+ },
+ "tests_at_freeze": "104 passed (pytest -q, 2026-11-06 local)",
+ "python": "3.12.6",
+ "sqlite": "3.45.3",
+ "windows": "10.0.26300"
+}

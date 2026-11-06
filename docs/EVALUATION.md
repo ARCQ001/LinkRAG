@@ -8,6 +8,26 @@ deterministic offline mode (no provider key). Raw per-question output: `eval/res
   checks it. Reviewer-confirmed citation support is **pending** everywhere. No human-adjudicated score exists yet.
 - These are internal baseline comparisons, not evidence of market superiority, and no such claim is made.
 
+## Release round (2026-11-06, release build v0.6.0)
+
+Details, verification and blockers: `RELEASE.md`. C-DAC is disclosed development data from this round.
+
+| Run | BM25 | BM25 + suppression | LinkRAG |
+|---|---|---|---|
+| C-DAC (12), first run → release | 0/12 → 7/12 | 0/12 → 7/12 | 0/12 → 8/12 (in scope 6/6) |
+| 890571 (12) | 5/12, unchanged | 2/12, unchanged | 9/12, unchanged |
+| 786826 (12) | 0/12, unchanged | 0/12, unchanged | 0/12, unchanged |
+| 885957 (4), against run 6 | 3/4 → 2/4 | 3/4 → 2/4 | 4/4, unchanged |
+| Synthetic dev (10) and held-out (30) | unchanged | unchanged | 10/10 and 30/30, unchanged |
+
+There are no wrong values and no unsupported definitive answers anywhere. BM25 B11 (890571) still has inadequate citations.
+
+**Scoring change.** `correct_abstention` now requires a confirmed absence. Abstentions with a blocker, and every abstention from runs made before v0.6 (which recorded no reason), count as `unconfirmed_absence`. This re-scores two first-run results: C-DAC G12 and 786826 F08.
+
+**885957 N1, BM25 variants.** The run made the same four uploads after other packs in the same database. Database-wide FTS statistics moved the amendment out of the BM25 top 10. A new guard withholds the base rule while an accepted change to it was not retrieved, so no wrong value was given. Run alone, the variants pass N1.
+
+No fresh family was run on v0.6.0.
+
 ## Identity and table round (2026-11-06, frozen as v0.5.0)
 
 Every case is now counted once, in exactly one outcome class (`scripts/outcomes.py`). Each measure states its own

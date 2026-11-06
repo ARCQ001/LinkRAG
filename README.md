@@ -14,6 +14,7 @@ Answers assess **one criterion only** (e.g. turnover), never full bid eligibilit
 `supported`, `needs_input`, `conflicting_evidence`, `insufficient_evidence`.
 
 This is a **local beta**: one process, one data folder, no login. The demo and evaluation documents are fictional.
+**Release notes, supported scope, verified checks and known blockers: [RELEASE.md](RELEASE.md).**
 
 ## Quickstart (Windows PowerShell)
 
@@ -30,7 +31,9 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m scripts.evaluate --suite heldout --compare bm25,linkrag
 ```
 
-Open **http://127.0.0.1:8000** and select the pack **Demo T-17 (fictional)**.
+Open **http://127.0.0.1:8000** and select the pack **Demo T-17 (fictional)**. For the association review flow,
+also run `.\.venv\Scripts\python.exe -m scripts.seed_review_demo --url http://127.0.0.1:8000` and select
+**Review demo (fictional)** (walkthrough in RELEASE.md).
 
 Other commands:
 
@@ -42,6 +45,7 @@ Other commands:
 | `python -m scripts.evaluate --suite heldout --url http://127.0.0.1:8000` | Same benchmark against a running server. |
 | `python -m scripts.scale_smoke --pdfs 100` | Ingest 100 distinct PDFs into one pack and time queries. |
 | `python -m scripts.browser_check --url http://127.0.0.1:8000` | Optional browser run (needs `pip install playwright` and Edge/Chrome). |
+| `python -m scripts.browser_review_check --url http://127.0.0.1:8000 [--reuse]` | Browser run of the review flow: ambiguous association, confirm, recomputed answer, citation, reject, invalidation; `--reuse` after a restart checks persistence. |
 | `python -I scripts/real_docs.py acquire eval/real/negd_885957/sources.json external/negd_885957` | Re-download the official NeGD PDFs (git-ignored) and record hashes. `inspect` writes provenance. |
 | `python -m scripts.real_diagnostic --url … --db … --spec … --gold … --out …` | Disclosed real-document diagnostic with per-stage failure classification. |
 | `python -m scripts.evaluate --manifest eval/real/blind_negd_890571/manifest.json --compare bm25,bm25_suppressed,linkrag --worksheet` | Blind real-document run plus an anonymised reviewer worksheet. Each upload sends the family's `sources.json` entry as its `source`. Add `--run-label "…"` to state what kind of run it is (e.g. a post-fix regression run). Add `--associations <decisions.json>` to apply reviewers' association decisions before asking; they are recorded in the results, so a manually confirmed run stays separate from an automatic one. |
@@ -117,7 +121,8 @@ Legacy (default pack only, unchanged response shapes): `GET /`, `GET /v1/health`
 |---|---|
 | `POST /v1/packs` · `GET /v1/packs` · `GET|PATCH /v1/packs/{id}` | Create/list packs; detected tenders, categories, lots; model-assist opt-in. |
 | `POST /v1/packs/{id}/documents` | One file per request. 202 + job, or 200 + existing membership for the same bytes. Optional form field `source`: JSON with `url`, `archive_page`, `archive_row`, `archive_ids` (where the file was published; used as issuer-archive evidence). |
-| `GET /v1/packs/{id}/associations` · `POST /v1/packs/{id}/associations` | Documents whose tender is unresolved or in conflict, with their evidence, plus suffix conflicts. POST `{document_id, tender_id, decision: confirm\|reject\|clear, reviewer, note}` stores a reviewer's decision apart from the automatic result. |
+| `GET /v1/packs/{id}/associations` · `POST /v1/packs/{id}/associations` | Documents whose tender is unresolved, unassociated or in conflict, with their evidence, plus suffix conflicts. POST `{document_id, tender_id, decision: confirm\|reject\|clear, reviewer, note, actor_kind: human\|simulation}` stores the decision apart from the automatic result, re-derives every rule of the pack and returns the rule counts before and after. Answers carry `association_basis` (automatic, human_review, simulated_review) and `pack_revision`. |
+| `GET /v1/packs/{id}/associations/log` | Append-only log of every decision: previous decision, evidence shown, reviewer, kind, rule counts. |
 | `GET /v1/packs/{id}/documents/{doc_id}/ocr` · `…/ocr/{page}/image` · `…/ocr/{page}/crop/{index}` | Identity OCR records of scanned pages: text, readings with their validation status, page image and the crop each reading was checked against. |
 | `GET /v1/packs/{id}/documents` · `GET /v1/packs/{id}/jobs[/{job_id}]` | States `queued`, `processing`, `ready`, `partial`, `failed`, `interrupted`; counts; warnings. |
 | `POST /v1/packs/{id}/jobs/{job_id}/retry` | Re-run a failed or interrupted job from the stored original. |
@@ -132,7 +137,8 @@ Legacy (default pack only, unchanged response shapes): `GET /`, `GET /v1/health`
   with `LINKRAG_DB_PATH`. The folder is currently inside OneDrive; for heavier use point `LINKRAG_DB_PATH` outside
   synced folders.
 - **Reset:** stop the server and delete the `data` folder.
-- Starter databases migrate in place (`PRAGMA user_version` 0 → 4) keeping document, chunk, fact and FTS IDs;
+- Starter databases migrate in place (`PRAGMA user_version` 0 → 5; version 5 adds the decision kind, the evidence
+  shown and the decision log) keeping document, chunk, fact and FTS IDs;
   migrated documents join the default pack and show stored text until their original is re-uploaded. Version 3 adds
   `chunks.provenance` (page, table, physical row range and columns of a rebuilt table row). Version 4 adds
   `ocr_pages` (identity OCR records), `association_decisions` (reviewers' decisions) and the upload's `source` on jobs
@@ -162,7 +168,10 @@ Legacy (default pack only, unchanged response shapes): `GET /`, `GET /v1/health`
 - When the question names no tender, the tender with the most documents in the pack is used (stated in a warning);
   ties ask the user.
 - Category matching is lexical (with aliases defined in the pack); it does not reason about category hierarchies.
-- **Real-document status (2026-11-06).** On the latest untouched family, C-DAC's AI Service Providers RFE (a
+- **Release v0.6.0 (2026-11-06):** on the C-DAC family, now disclosed development data, LinkRAG answers 8 of 12
+  correctly (all 6 in-scope answerable questions), with no wrong definitive answer in any family. No fresh family has
+  been run on this build yet, and no human review exists (RELEASE.md, "Not met").
+- **Real-document status (2026-11-06, v0.5.0 first run).** On the latest untouched family, C-DAC's AI Service Providers RFE (a
   different issuer, code frozen before selection), the system gave no definitive answer:
   - 1 of 12 questions was correct (a correct "not in the documents");
   - 4 questions waited for one reviewer decision about which tender the RFE belongs to;

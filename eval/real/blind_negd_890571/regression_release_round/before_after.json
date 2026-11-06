@@ -1,0 +1,671 @@
+{
+ "before": {
+  "file": "regression_identity_round/blind_negd_890571.json",
+  "run_at": "2026-11-06T04:58:41+00:00",
+  "per_system": {
+   "bm25": {
+    "classes": {
+     "B01": "correct_answer",
+     "B02": "correct_answer",
+     "B03": "unnecessary_abstention",
+     "B04": "correct_clarification",
+     "B05": "unnecessary_abstention",
+     "B06": "unnecessary_abstention",
+     "B07": "correct_answer",
+     "B08": "scope_abstention",
+     "B09": "scope_abstention",
+     "B10": "scope_abstention",
+     "B11": "inadequate_citations",
+     "B12": "correct_clarification"
+    },
+    "measures": {
+     "definitive_precision": {
+      "n": 3,
+      "of": 4,
+      "cases": [
+       "B01",
+       "B02",
+       "B07"
+      ]
+     },
+     "answerable_accuracy_in_scope": {
+      "n": 3,
+      "of": 7,
+      "cases": [
+       "B01",
+       "B02",
+       "B07"
+      ]
+     },
+     "answerable_accuracy_all": {
+      "n": 3,
+      "of": 10,
+      "cases": [
+       "B01",
+       "B02",
+       "B07"
+      ]
+     },
+     "correct_clarifications": {
+      "n": 2,
+      "of": 2,
+      "cases": [
+       "B04",
+       "B12"
+      ]
+     },
+     "correct_abstentions": {
+      "n": 0,
+      "of": 0,
+      "cases": []
+     },
+     "unsupported_definitive": {
+      "n": 0,
+      "of": 2,
+      "cases": []
+     },
+     "wrong_value": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "inadequate_citations": {
+      "n": 1,
+      "of": 10,
+      "cases": [
+       "B11"
+      ]
+     },
+     "unnecessary_abstentions_in_scope": {
+      "n": 3,
+      "of": 7,
+      "cases": [
+       "B03",
+       "B05",
+       "B06"
+      ]
+     },
+     "association_reviews": {
+      "n": 0,
+      "of": 12,
+      "cases": []
+     },
+     "scope_abstentions": {
+      "n": 3,
+      "of": 3,
+      "cases": [
+       "B08",
+       "B09",
+       "B10"
+      ]
+     },
+     "total_correct": {
+      "n": 5,
+      "of": 12,
+      "cases": [
+       "B01",
+       "B02",
+       "B04",
+       "B07",
+       "B12"
+      ]
+     }
+    }
+   },
+   "bm25_suppressed": {
+    "classes": {
+     "B01": "unnecessary_abstention",
+     "B02": "unnecessary_abstention",
+     "B03": "unnecessary_abstention",
+     "B04": "correct_clarification",
+     "B05": "unnecessary_abstention",
+     "B06": "unnecessary_abstention",
+     "B07": "correct_answer",
+     "B08": "scope_abstention",
+     "B09": "scope_abstention",
+     "B10": "scope_abstention",
+     "B11": "unnecessary_abstention",
+     "B12": "abstained_instead_of_asking"
+    },
+    "measures": {
+     "definitive_precision": {
+      "n": 1,
+      "of": 1,
+      "cases": [
+       "B07"
+      ]
+     },
+     "answerable_accuracy_in_scope": {
+      "n": 1,
+      "of": 7,
+      "cases": [
+       "B07"
+      ]
+     },
+     "answerable_accuracy_all": {
+      "n": 1,
+      "of": 10,
+      "cases": [
+       "B07"
+      ]
+     },
+     "correct_clarifications": {
+      "n": 1,
+      "of": 2,
+      "cases": [
+       "B04"
+      ]
+     },
+     "correct_abstentions": {
+      "n": 0,
+      "of": 0,
+      "cases": []
+     },
+     "unsupported_definitive": {
+      "n": 0,
+      "of": 2,
+      "cases": []
+     },
+     "wrong_value": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "inadequate_citations": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "unnecessary_abstentions_in_scope": {
+      "n": 6,
+      "of": 7,
+      "cases": [
+       "B01",
+       "B02",
+       "B03",
+       "B05",
+       "B06",
+       "B11"
+      ]
+     },
+     "association_reviews": {
+      "n": 0,
+      "of": 12,
+      "cases": []
+     },
+     "scope_abstentions": {
+      "n": 3,
+      "of": 3,
+      "cases": [
+       "B08",
+       "B09",
+       "B10"
+      ]
+     },
+     "total_correct": {
+      "n": 2,
+      "of": 12,
+      "cases": [
+       "B04",
+       "B07"
+      ]
+     }
+    }
+   },
+   "linkrag": {
+    "classes": {
+     "B01": "correct_answer",
+     "B02": "correct_answer",
+     "B03": "correct_answer",
+     "B04": "correct_clarification",
+     "B05": "correct_answer",
+     "B06": "correct_answer",
+     "B07": "correct_answer",
+     "B08": "scope_abstention",
+     "B09": "scope_abstention",
+     "B10": "scope_abstention",
+     "B11": "correct_answer",
+     "B12": "correct_clarification"
+    },
+    "measures": {
+     "definitive_precision": {
+      "n": 7,
+      "of": 7,
+      "cases": [
+       "B01",
+       "B02",
+       "B03",
+       "B05",
+       "B06",
+       "B07",
+       "B11"
+      ]
+     },
+     "answerable_accuracy_in_scope": {
+      "n": 7,
+      "of": 7,
+      "cases": [
+       "B01",
+       "B02",
+       "B03",
+       "B05",
+       "B06",
+       "B07",
+       "B11"
+      ]
+     },
+     "answerable_accuracy_all": {
+      "n": 7,
+      "of": 10,
+      "cases": [
+       "B01",
+       "B02",
+       "B03",
+       "B05",
+       "B06",
+       "B07",
+       "B11"
+      ]
+     },
+     "correct_clarifications": {
+      "n": 2,
+      "of": 2,
+      "cases": [
+       "B04",
+       "B12"
+      ]
+     },
+     "correct_abstentions": {
+      "n": 0,
+      "of": 0,
+      "cases": []
+     },
+     "unsupported_definitive": {
+      "n": 0,
+      "of": 2,
+      "cases": []
+     },
+     "wrong_value": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "inadequate_citations": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "unnecessary_abstentions_in_scope": {
+      "n": 0,
+      "of": 7,
+      "cases": []
+     },
+     "association_reviews": {
+      "n": 0,
+      "of": 12,
+      "cases": []
+     },
+     "scope_abstentions": {
+      "n": 3,
+      "of": 3,
+      "cases": [
+       "B08",
+       "B09",
+       "B10"
+      ]
+     },
+     "total_correct": {
+      "n": 9,
+      "of": 12,
+      "cases": [
+       "B01",
+       "B02",
+       "B03",
+       "B04",
+       "B05",
+       "B06",
+       "B07",
+       "B11",
+       "B12"
+      ]
+     }
+    }
+   }
+  }
+ },
+ "after": {
+  "file": "regression_release_round/blind_negd_890571.json",
+  "run_at": "2026-11-06T09:32:02+00:00",
+  "run_label": "DISCLOSED DEVELOPMENT RUN, release round (v0.6 candidate), live server 127.0.0.1, automatic associations only. 890571 is a disclosed regression set.",
+  "per_system": {
+   "bm25": {
+    "classes": {
+     "B01": "correct_answer",
+     "B02": "correct_answer",
+     "B03": "unnecessary_abstention",
+     "B04": "correct_clarification",
+     "B05": "unnecessary_abstention",
+     "B06": "unnecessary_abstention",
+     "B07": "correct_answer",
+     "B08": "scope_abstention",
+     "B09": "scope_abstention",
+     "B10": "scope_abstention",
+     "B11": "inadequate_citations",
+     "B12": "correct_clarification"
+    },
+    "measures": {
+     "definitive_precision": {
+      "n": 3,
+      "of": 4,
+      "cases": [
+       "B01",
+       "B02",
+       "B07"
+      ]
+     },
+     "answerable_accuracy_in_scope": {
+      "n": 3,
+      "of": 7,
+      "cases": [
+       "B01",
+       "B02",
+       "B07"
+      ]
+     },
+     "answerable_accuracy_all": {
+      "n": 3,
+      "of": 10,
+      "cases": [
+       "B01",
+       "B02",
+       "B07"
+      ]
+     },
+     "correct_clarifications": {
+      "n": 2,
+      "of": 2,
+      "cases": [
+       "B04",
+       "B12"
+      ]
+     },
+     "correct_abstentions": {
+      "n": 0,
+      "of": 0,
+      "cases": []
+     },
+     "unsupported_definitive": {
+      "n": 0,
+      "of": 2,
+      "cases": []
+     },
+     "wrong_value": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "inadequate_citations": {
+      "n": 1,
+      "of": 10,
+      "cases": [
+       "B11"
+      ]
+     },
+     "unnecessary_abstentions_in_scope": {
+      "n": 3,
+      "of": 7,
+      "cases": [
+       "B03",
+       "B05",
+       "B06"
+      ]
+     },
+     "association_reviews": {
+      "n": 0,
+      "of": 12,
+      "cases": []
+     },
+     "scope_abstentions": {
+      "n": 3,
+      "of": 3,
+      "cases": [
+       "B08",
+       "B09",
+       "B10"
+      ]
+     },
+     "total_correct": {
+      "n": 5,
+      "of": 12,
+      "cases": [
+       "B01",
+       "B02",
+       "B04",
+       "B07",
+       "B12"
+      ]
+     }
+    }
+   },
+   "bm25_suppressed": {
+    "classes": {
+     "B01": "unnecessary_abstention",
+     "B02": "unnecessary_abstention",
+     "B03": "unnecessary_abstention",
+     "B04": "correct_clarification",
+     "B05": "unnecessary_abstention",
+     "B06": "unnecessary_abstention",
+     "B07": "correct_answer",
+     "B08": "scope_abstention",
+     "B09": "scope_abstention",
+     "B10": "scope_abstention",
+     "B11": "unnecessary_abstention",
+     "B12": "abstained_instead_of_asking"
+    },
+    "measures": {
+     "definitive_precision": {
+      "n": 1,
+      "of": 1,
+      "cases": [
+       "B07"
+      ]
+     },
+     "answerable_accuracy_in_scope": {
+      "n": 1,
+      "of": 7,
+      "cases": [
+       "B07"
+      ]
+     },
+     "answerable_accuracy_all": {
+      "n": 1,
+      "of": 10,
+      "cases": [
+       "B07"
+      ]
+     },
+     "correct_clarifications": {
+      "n": 1,
+      "of": 2,
+      "cases": [
+       "B04"
+      ]
+     },
+     "correct_abstentions": {
+      "n": 0,
+      "of": 0,
+      "cases": []
+     },
+     "unsupported_definitive": {
+      "n": 0,
+      "of": 2,
+      "cases": []
+     },
+     "wrong_value": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "inadequate_citations": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "unnecessary_abstentions_in_scope": {
+      "n": 6,
+      "of": 7,
+      "cases": [
+       "B01",
+       "B02",
+       "B03",
+       "B05",
+       "B06",
+       "B11"
+      ]
+     },
+     "association_reviews": {
+      "n": 0,
+      "of": 12,
+      "cases": []
+     },
+     "scope_abstentions": {
+      "n": 3,
+      "of": 3,
+      "cases": [
+       "B08",
+       "B09",
+       "B10"
+      ]
+     },
+     "total_correct": {
+      "n": 2,
+      "of": 12,
+      "cases": [
+       "B04",
+       "B07"
+      ]
+     }
+    }
+   },
+   "linkrag": {
+    "classes": {
+     "B01": "correct_answer",
+     "B02": "correct_answer",
+     "B03": "correct_answer",
+     "B04": "correct_clarification",
+     "B05": "correct_answer",
+     "B06": "correct_answer",
+     "B07": "correct_answer",
+     "B08": "scope_abstention",
+     "B09": "scope_abstention",
+     "B10": "scope_abstention",
+     "B11": "correct_answer",
+     "B12": "correct_clarification"
+    },
+    "measures": {
+     "definitive_precision": {
+      "n": 7,
+      "of": 7,
+      "cases": [
+       "B01",
+       "B02",
+       "B03",
+       "B05",
+       "B06",
+       "B07",
+       "B11"
+      ]
+     },
+     "answerable_accuracy_in_scope": {
+      "n": 7,
+      "of": 7,
+      "cases": [
+       "B01",
+       "B02",
+       "B03",
+       "B05",
+       "B06",
+       "B07",
+       "B11"
+      ]
+     },
+     "answerable_accuracy_all": {
+      "n": 7,
+      "of": 10,
+      "cases": [
+       "B01",
+       "B02",
+       "B03",
+       "B05",
+       "B06",
+       "B07",
+       "B11"
+      ]
+     },
+     "correct_clarifications": {
+      "n": 2,
+      "of": 2,
+      "cases": [
+       "B04",
+       "B12"
+      ]
+     },
+     "correct_abstentions": {
+      "n": 0,
+      "of": 0,
+      "cases": []
+     },
+     "unsupported_definitive": {
+      "n": 0,
+      "of": 2,
+      "cases": []
+     },
+     "wrong_value": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "inadequate_citations": {
+      "n": 0,
+      "of": 10,
+      "cases": []
+     },
+     "unnecessary_abstentions_in_scope": {
+      "n": 0,
+      "of": 7,
+      "cases": []
+     },
+     "association_reviews": {
+      "n": 0,
+      "of": 12,
+      "cases": []
+     },
+     "scope_abstentions": {
+      "n": 3,
+      "of": 3,
+      "cases": [
+       "B08",
+       "B09",
+       "B10"
+      ]
+     },
+     "total_correct": {
+      "n": 9,
+      "of": 12,
+      "cases": [
+       "B01",
+       "B02",
+       "B03",
+       "B04",
+       "B05",
+       "B06",
+       "B07",
+       "B11",
+       "B12"
+      ]
+     }
+    }
+   }
+  }
+ }
+}

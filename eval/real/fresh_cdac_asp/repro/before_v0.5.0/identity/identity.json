@@ -1,0 +1,496 @@
+{
+ "manifest": "eval/real/fresh_cdac_asp/manifest.json",
+ "code": "current working tree",
+ "backend": "C:\\Users\\Dell\\OneDrive\\Desktop\\real\\backend\\api.py",
+ "documents": [
+  {
+   "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+   "state": "ready",
+   "role": "base",
+   "tender_id": null,
+   "amendment_no": null,
+   "issue_date": "2026-10-07",
+   "tender_id_source": null,
+   "association": {
+    "status": "unresolved",
+    "tender_id": null,
+    "method": null,
+    "conflicts": [
+     "2026_DIT_929273_1"
+    ],
+    "depends_on_review": false,
+    "candidates": [
+     {
+      "tender_id": "2026_DIT_929273_1",
+      "sufficient": false,
+      "evidence": [
+       {
+        "type": "issuer_archive",
+        "tender": "2026_DIT_929273_1",
+        "via": "index.aspx_id_tenders_Date_Change_Corrigendum.pdf",
+        "archive_row": "https://www.cdac.in/index.aspx?id=tenders_eoi (Expression of Interest list, entry 4 in page order: 'Request for Empanelment (RFE) of AI Service Providers (ASP) for Provisioning of AI Compute Capacity', Date: Nov 13, 2026; links: title, 'Corrigendum', 'Corrigendum 2'; listing read 2026-11-06 local)",
+        "archive_page": "https://www.cdac.in/index.aspx?id=tenders_eoi",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2026_DIT_929273_1",
+        "via": "index.aspx_id_tenders_Date-change-corrigendum_13.11.2026.pdf",
+        "archive_row": "https://www.cdac.in/index.aspx?id=tenders_eoi (Expression of Interest list, entry 4 in page order: 'Request for Empanelment (RFE) of AI Service Providers (ASP) for Provisioning of AI Compute Capacity', Date: Nov 13, 2026; links: title, 'Corrigendum', 'Corrigendum 2'; listing read 2026-11-06 local)",
+        "archive_page": "https://www.cdac.in/index.aspx?id=tenders_eoi",
+        "strength": "medium"
+       }
+      ]
+     }
+    ],
+    "ruled_out": [],
+    "unconfirmed_own_id": [],
+    "evidence": [
+     {
+      "type": "issuer_archive",
+      "tender": "2026_DIT_929273_1",
+      "via": "index.aspx_id_tenders_Date_Change_Corrigendum.pdf",
+      "archive_row": "https://www.cdac.in/index.aspx?id=tenders_eoi (Expression of Interest list, entry 4 in page order: 'Request for Empanelment (RFE) of AI Service Providers (ASP) for Provisioning of AI Compute Capacity', Date: Nov 13, 2026; links: title, 'Corrigendum', 'Corrigendum 2'; listing read 2026-11-06 local)",
+      "archive_page": "https://www.cdac.in/index.aspx?id=tenders_eoi",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2026_DIT_929273_1",
+      "via": "index.aspx_id_tenders_Date-change-corrigendum_13.11.2026.pdf",
+      "archive_row": "https://www.cdac.in/index.aspx?id=tenders_eoi (Expression of Interest list, entry 4 in page order: 'Request for Empanelment (RFE) of AI Service Providers (ASP) for Provisioning of AI Compute Capacity', Date: Nov 13, 2026; links: title, 'Corrigendum', 'Corrigendum 2'; listing read 2026-11-06 local)",
+      "archive_page": "https://www.cdac.in/index.aspx?id=tenders_eoi",
+      "strength": "medium"
+     }
+    ]
+   }
+  },
+  {
+   "file": "index.aspx_id_tenders_Date_Change_Corrigendum.pdf",
+   "state": "ready",
+   "role": "amendment",
+   "tender_id": "2026_DIT_929273_1",
+   "amendment_no": null,
+   "issue_date": "2026-10-22",
+   "tender_id_source": null,
+   "association": {
+    "status": "stated",
+    "tender_id": "2026_DIT_929273_1",
+    "method": "stated in the document",
+    "conflicts": [],
+    "depends_on_review": false,
+    "candidates": [
+     {
+      "tender_id": "2026_DIT_929273_1",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "stated_id",
+        "tender": "2026_DIT_929273_1",
+        "source": "text",
+        "page": 1,
+        "quote": "2026_DIT_929273_1",
+        "strength": "strong"
+       },
+       {
+        "type": "title_quoted",
+        "tender": "2026_DIT_929273_1",
+        "via": "index.aspx_id_tenders_Date-change-corrigendum_13.11.2026.pdf",
+        "words": 12,
+        "normalised": [
+         "centre→center",
+         "organisation→organization"
+        ],
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2026_DIT_929273_1",
+        "via": "index.aspx_id_tenders_Date-change-corrigendum_13.11.2026.pdf",
+        "archive_row": "https://www.cdac.in/index.aspx?id=tenders_eoi (Expression of Interest list, entry 4 in page order: 'Request for Empanelment (RFE) of AI Service Providers (ASP) for Provisioning of AI Compute Capacity', Date: Nov 13, 2026; links: title, 'Corrigendum', 'Corrigendum 2'; listing read 2026-11-06 local)",
+        "archive_page": "https://www.cdac.in/index.aspx?id=tenders_eoi",
+        "strength": "medium"
+       }
+      ]
+     }
+    ],
+    "ruled_out": [],
+    "unconfirmed_own_id": [],
+    "evidence": [
+     {
+      "type": "stated_id",
+      "tender": "2026_DIT_929273_1",
+      "source": "text",
+      "page": 1,
+      "quote": "2026_DIT_929273_1",
+      "strength": "strong"
+     },
+     {
+      "type": "title_quoted",
+      "tender": "2026_DIT_929273_1",
+      "via": "index.aspx_id_tenders_Date-change-corrigendum_13.11.2026.pdf",
+      "words": 12,
+      "normalised": [
+       "centre→center",
+       "organisation→organization"
+      ],
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2026_DIT_929273_1",
+      "via": "index.aspx_id_tenders_Date-change-corrigendum_13.11.2026.pdf",
+      "archive_row": "https://www.cdac.in/index.aspx?id=tenders_eoi (Expression of Interest list, entry 4 in page order: 'Request for Empanelment (RFE) of AI Service Providers (ASP) for Provisioning of AI Compute Capacity', Date: Nov 13, 2026; links: title, 'Corrigendum', 'Corrigendum 2'; listing read 2026-11-06 local)",
+      "archive_page": "https://www.cdac.in/index.aspx?id=tenders_eoi",
+      "strength": "medium"
+     }
+    ]
+   }
+  },
+  {
+   "file": "index.aspx_id_tenders_Date-change-corrigendum_13.11.2026.pdf",
+   "state": "ready",
+   "role": "amendment",
+   "tender_id": "2026_DIT_929273_1",
+   "amendment_no": null,
+   "issue_date": "2026-10-29",
+   "tender_id_source": null,
+   "association": {
+    "status": "stated",
+    "tender_id": "2026_DIT_929273_1",
+    "method": "stated in the document",
+    "conflicts": [],
+    "depends_on_review": false,
+    "candidates": [
+     {
+      "tender_id": "2026_DIT_929273_1",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "stated_id",
+        "tender": "2026_DIT_929273_1",
+        "source": "text",
+        "page": 1,
+        "quote": "2026_DIT_929273_1",
+        "strength": "strong"
+       },
+       {
+        "type": "title_quoted",
+        "tender": "2026_DIT_929273_1",
+        "via": "index.aspx_id_tenders_Date_Change_Corrigendum.pdf",
+        "words": 12,
+        "normalised": [
+         "centre→center",
+         "organisation→organization"
+        ],
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2026_DIT_929273_1",
+        "via": "index.aspx_id_tenders_Date_Change_Corrigendum.pdf",
+        "archive_row": "https://www.cdac.in/index.aspx?id=tenders_eoi (Expression of Interest list, entry 4 in page order: 'Request for Empanelment (RFE) of AI Service Providers (ASP) for Provisioning of AI Compute Capacity', Date: Nov 13, 2026; links: title, 'Corrigendum', 'Corrigendum 2'; listing read 2026-11-06 local)",
+        "archive_page": "https://www.cdac.in/index.aspx?id=tenders_eoi",
+        "strength": "medium"
+       }
+      ]
+     }
+    ],
+    "ruled_out": [],
+    "unconfirmed_own_id": [],
+    "evidence": [
+     {
+      "type": "stated_id",
+      "tender": "2026_DIT_929273_1",
+      "source": "text",
+      "page": 1,
+      "quote": "2026_DIT_929273_1",
+      "strength": "strong"
+     },
+     {
+      "type": "title_quoted",
+      "tender": "2026_DIT_929273_1",
+      "via": "index.aspx_id_tenders_Date_Change_Corrigendum.pdf",
+      "words": 12,
+      "normalised": [
+       "centre→center",
+       "organisation→organization"
+      ],
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2026_DIT_929273_1",
+      "via": "index.aspx_id_tenders_Date_Change_Corrigendum.pdf",
+      "archive_row": "https://www.cdac.in/index.aspx?id=tenders_eoi (Expression of Interest list, entry 4 in page order: 'Request for Empanelment (RFE) of AI Service Providers (ASP) for Provisioning of AI Compute Capacity', Date: Nov 13, 2026; links: title, 'Corrigendum', 'Corrigendum 2'; listing read 2026-11-06 local)",
+      "archive_page": "https://www.cdac.in/index.aspx?id=tenders_eoi",
+      "strength": "medium"
+     }
+    ]
+   }
+  }
+ ],
+ "criterion_rules": [
+  {
+   "id": 106,
+   "kind": "requirement",
+   "criterion": "turnover",
+   "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+   "page": 16,
+   "tender_id": null,
+   "value": "Rs. 120 Crore",
+   "value_inr": 1200000000.0,
+   "quote": "The minimum average annual audited financial turnover of the Bidder, during the last three years (FY 23-24,24-25 & 25-26), should be a minimum of Rs. 120 Crore."
+  },
+  {
+   "id": 107,
+   "kind": "requirement",
+   "criterion": "turnover",
+   "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+   "page": 16,
+   "tender_id": null,
+   "value": "Rs. 120 Crore",
+   "value_inr": 1200000000.0,
+   "quote": "The minimum average annual audited financial turnover of the bidder during the last three years (FY 23-24,24-25 & 25-26), should be a minimum of Rs. 120 Crore."
+  },
+  {
+   "id": 114,
+   "kind": "requirement",
+   "criterion": "turnover",
+   "file": "index.aspx_id_tenders_ASP-RFE.pdf",
+   "page": 20,
+   "tender_id": null,
+   "value": "₹120 crore",
+   "value_inr": 1200000000.0,
+   "quote": "● Average annual turnover in last three financial years (FY 23-24,24-25,25- 26) minimum ₹120 crore: 10 marks. ● 1 additional mark for every 10 Crore above 120 Cr."
+  }
+ ],
+ "associations": {
+  "documents": [
+   {
+    "document_id": "50ea7934-7919-42c5-a89b-cca95c0f4fab",
+    "display_name": "index.aspx_id_tenders_ASP-RFE.pdf",
+    "role": "base",
+    "tender_id": null,
+    "status": "unresolved",
+    "method": null,
+    "evidence": [
+     {
+      "type": "issuer_archive",
+      "tender": "2026_DIT_929273_1",
+      "via": "index.aspx_id_tenders_Date_Change_Corrigendum.pdf",
+      "archive_row": "https://www.cdac.in/index.aspx?id=tenders_eoi (Expression of Interest list, entry 4 in page order: 'Request for Empanelment (RFE) of AI Service Providers (ASP) for Provisioning of AI Compute Capacity', Date: Nov 13, 2026; links: title, 'Corrigendum', 'Corrigendum 2'; listing read 2026-11-06 local)",
+      "archive_page": "https://www.cdac.in/index.aspx?id=tenders_eoi",
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2026_DIT_929273_1",
+      "via": "index.aspx_id_tenders_Date-change-corrigendum_13.11.2026.pdf",
+      "archive_row": "https://www.cdac.in/index.aspx?id=tenders_eoi (Expression of Interest list, entry 4 in page order: 'Request for Empanelment (RFE) of AI Service Providers (ASP) for Provisioning of AI Compute Capacity', Date: Nov 13, 2026; links: title, 'Corrigendum', 'Corrigendum 2'; listing read 2026-11-06 local)",
+      "archive_page": "https://www.cdac.in/index.aspx?id=tenders_eoi",
+      "strength": "medium"
+     }
+    ],
+    "conflicts": [
+     "2026_DIT_929273_1"
+    ],
+    "candidates": [
+     {
+      "tender_id": "2026_DIT_929273_1",
+      "sufficient": false,
+      "evidence": [
+       {
+        "type": "issuer_archive",
+        "tender": "2026_DIT_929273_1",
+        "via": "index.aspx_id_tenders_Date_Change_Corrigendum.pdf",
+        "archive_row": "https://www.cdac.in/index.aspx?id=tenders_eoi (Expression of Interest list, entry 4 in page order: 'Request for Empanelment (RFE) of AI Service Providers (ASP) for Provisioning of AI Compute Capacity', Date: Nov 13, 2026; links: title, 'Corrigendum', 'Corrigendum 2'; listing read 2026-11-06 local)",
+        "archive_page": "https://www.cdac.in/index.aspx?id=tenders_eoi",
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2026_DIT_929273_1",
+        "via": "index.aspx_id_tenders_Date-change-corrigendum_13.11.2026.pdf",
+        "archive_row": "https://www.cdac.in/index.aspx?id=tenders_eoi (Expression of Interest list, entry 4 in page order: 'Request for Empanelment (RFE) of AI Service Providers (ASP) for Provisioning of AI Compute Capacity', Date: Nov 13, 2026; links: title, 'Corrigendum', 'Corrigendum 2'; listing read 2026-11-06 local)",
+        "archive_page": "https://www.cdac.in/index.aspx?id=tenders_eoi",
+        "strength": "medium"
+       }
+      ]
+     }
+    ],
+    "unresolved_readings": [],
+    "source": {
+     "url": "https://www.cdac.in/index.aspx?id=tenders_ASP-RFE",
+     "archive_page": "https://www.cdac.in/index.aspx?id=tenders_eoi",
+     "archive_row": "https://www.cdac.in/index.aspx?id=tenders_eoi (Expression of Interest list, entry 4 in page order: 'Request for Empanelment (RFE) of AI Service Providers (ASP) for Provisioning of AI Compute Capacity', Date: Nov 13, 2026; links: title, 'Corrigendum', 'Corrigendum 2'; listing read 2026-11-06 local)"
+    },
+    "decisions": []
+   },
+   {
+    "document_id": "96227cdd-584f-4d32-961a-a3484a03e7bd",
+    "display_name": "index.aspx_id_tenders_Date_Change_Corrigendum.pdf",
+    "role": "amendment",
+    "tender_id": "2026_DIT_929273_1",
+    "status": "stated",
+    "method": "stated in the document",
+    "evidence": [
+     {
+      "type": "stated_id",
+      "tender": "2026_DIT_929273_1",
+      "source": "text",
+      "page": 1,
+      "quote": "2026_DIT_929273_1",
+      "strength": "strong"
+     },
+     {
+      "type": "title_quoted",
+      "tender": "2026_DIT_929273_1",
+      "via": "index.aspx_id_tenders_Date-change-corrigendum_13.11.2026.pdf",
+      "words": 12,
+      "normalised": [
+       "centre→center",
+       "organisation→organization"
+      ],
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2026_DIT_929273_1",
+      "via": "index.aspx_id_tenders_Date-change-corrigendum_13.11.2026.pdf",
+      "archive_row": "https://www.cdac.in/index.aspx?id=tenders_eoi (Expression of Interest list, entry 4 in page order: 'Request for Empanelment (RFE) of AI Service Providers (ASP) for Provisioning of AI Compute Capacity', Date: Nov 13, 2026; links: title, 'Corrigendum', 'Corrigendum 2'; listing read 2026-11-06 local)",
+      "archive_page": "https://www.cdac.in/index.aspx?id=tenders_eoi",
+      "strength": "medium"
+     }
+    ],
+    "conflicts": [],
+    "candidates": [
+     {
+      "tender_id": "2026_DIT_929273_1",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "stated_id",
+        "tender": "2026_DIT_929273_1",
+        "source": "text",
+        "page": 1,
+        "quote": "2026_DIT_929273_1",
+        "strength": "strong"
+       },
+       {
+        "type": "title_quoted",
+        "tender": "2026_DIT_929273_1",
+        "via": "index.aspx_id_tenders_Date-change-corrigendum_13.11.2026.pdf",
+        "words": 12,
+        "normalised": [
+         "centre→center",
+         "organisation→organization"
+        ],
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2026_DIT_929273_1",
+        "via": "index.aspx_id_tenders_Date-change-corrigendum_13.11.2026.pdf",
+        "archive_row": "https://www.cdac.in/index.aspx?id=tenders_eoi (Expression of Interest list, entry 4 in page order: 'Request for Empanelment (RFE) of AI Service Providers (ASP) for Provisioning of AI Compute Capacity', Date: Nov 13, 2026; links: title, 'Corrigendum', 'Corrigendum 2'; listing read 2026-11-06 local)",
+        "archive_page": "https://www.cdac.in/index.aspx?id=tenders_eoi",
+        "strength": "medium"
+       }
+      ]
+     }
+    ],
+    "unresolved_readings": [],
+    "source": {
+     "url": "https://www.cdac.in/index.aspx?id=tenders_Date_Change_Corrigendum",
+     "archive_page": "https://www.cdac.in/index.aspx?id=tenders_eoi",
+     "archive_row": "https://www.cdac.in/index.aspx?id=tenders_eoi (Expression of Interest list, entry 4 in page order: 'Request for Empanelment (RFE) of AI Service Providers (ASP) for Provisioning of AI Compute Capacity', Date: Nov 13, 2026; links: title, 'Corrigendum', 'Corrigendum 2'; listing read 2026-11-06 local)"
+    },
+    "decisions": []
+   },
+   {
+    "document_id": "6efeb95a-489c-487d-9a2a-1080c2977e08",
+    "display_name": "index.aspx_id_tenders_Date-change-corrigendum_13.11.2026.pdf",
+    "role": "amendment",
+    "tender_id": "2026_DIT_929273_1",
+    "status": "stated",
+    "method": "stated in the document",
+    "evidence": [
+     {
+      "type": "stated_id",
+      "tender": "2026_DIT_929273_1",
+      "source": "text",
+      "page": 1,
+      "quote": "2026_DIT_929273_1",
+      "strength": "strong"
+     },
+     {
+      "type": "title_quoted",
+      "tender": "2026_DIT_929273_1",
+      "via": "index.aspx_id_tenders_Date_Change_Corrigendum.pdf",
+      "words": 12,
+      "normalised": [
+       "centre→center",
+       "organisation→organization"
+      ],
+      "strength": "medium"
+     },
+     {
+      "type": "issuer_archive",
+      "tender": "2026_DIT_929273_1",
+      "via": "index.aspx_id_tenders_Date_Change_Corrigendum.pdf",
+      "archive_row": "https://www.cdac.in/index.aspx?id=tenders_eoi (Expression of Interest list, entry 4 in page order: 'Request for Empanelment (RFE) of AI Service Providers (ASP) for Provisioning of AI Compute Capacity', Date: Nov 13, 2026; links: title, 'Corrigendum', 'Corrigendum 2'; listing read 2026-11-06 local)",
+      "archive_page": "https://www.cdac.in/index.aspx?id=tenders_eoi",
+      "strength": "medium"
+     }
+    ],
+    "conflicts": [],
+    "candidates": [
+     {
+      "tender_id": "2026_DIT_929273_1",
+      "sufficient": true,
+      "evidence": [
+       {
+        "type": "stated_id",
+        "tender": "2026_DIT_929273_1",
+        "source": "text",
+        "page": 1,
+        "quote": "2026_DIT_929273_1",
+        "strength": "strong"
+       },
+       {
+        "type": "title_quoted",
+        "tender": "2026_DIT_929273_1",
+        "via": "index.aspx_id_tenders_Date_Change_Corrigendum.pdf",
+        "words": 12,
+        "normalised": [
+         "centre→center",
+         "organisation→organization"
+        ],
+        "strength": "medium"
+       },
+       {
+        "type": "issuer_archive",
+        "tender": "2026_DIT_929273_1",
+        "via": "index.aspx_id_tenders_Date_Change_Corrigendum.pdf",
+        "archive_row": "https://www.cdac.in/index.aspx?id=tenders_eoi (Expression of Interest list, entry 4 in page order: 'Request for Empanelment (RFE) of AI Service Providers (ASP) for Provisioning of AI Compute Capacity', Date: Nov 13, 2026; links: title, 'Corrigendum', 'Corrigendum 2'; listing read 2026-11-06 local)",
+        "archive_page": "https://www.cdac.in/index.aspx?id=tenders_eoi",
+        "strength": "medium"
+       }
+      ]
+     }
+    ],
+    "unresolved_readings": [],
+    "source": {
+     "url": "https://www.cdac.in/index.aspx?id=tenders_Date-change-corrigendum_13.11.2026",
+     "archive_page": "https://www.cdac.in/index.aspx?id=tenders_eoi",
+     "archive_row": "https://www.cdac.in/index.aspx?id=tenders_eoi (Expression of Interest list, entry 4 in page order: 'Request for Empanelment (RFE) of AI Service Providers (ASP) for Provisioning of AI Compute Capacity', Date: Nov 13, 2026; links: title, 'Corrigendum', 'Corrigendum 2'; listing read 2026-11-06 local)"
+    },
+    "decisions": []
+   }
+  ],
+  "needs_review": [
+   "50ea7934-7919-42c5-a89b-cca95c0f4fab"
+  ],
+  "suffix_conflicts": []
+ }
+}

@@ -196,6 +196,8 @@ def run(args) -> dict:
                                                    "quote": s["quote"][:400]} for s in answer.get("source_chain", [])],
                                     "warnings": answer.get("warnings", []),
                                     "required_input": [r["field"] for r in answer.get("required_input", [])],
+                                    "absence_kind": (answer.get("absence") or {}).get("kind"),
+                                    "association_basis": (answer.get("association_basis") or {}).get("basis"),
                                     "citations_resolved": [ok, total]}
             cls, chk = classify(labels[item["id"]], row[system],
                                 scope[item["id"]]["product_supported"] if scope else True)
@@ -258,6 +260,8 @@ def apply_decisions(client, packs: dict[str, str], path: str) -> list[dict]:
     """A reviewer's association decisions ({"decisions": [{"pack"?, "file", "tender_id", "decision", "reviewer"}]}),
     applied through the normal API after ingestion. Runs that use them are reported separately from automatic runs."""
     spec = json.loads((ROOT / path).read_text(encoding="utf-8"))
+    # A decisions file counts as a human review only when it says so; anything else is a simulation.
+    actor_kind = spec.get("actor_kind") if spec.get("actor_kind") in ("human", "simulation") else "simulation"
     applied = []
     for item in spec["decisions"]:
         for name, pack_id in packs.items():
@@ -269,8 +273,9 @@ def apply_decisions(client, packs: dict[str, str], path: str) -> list[dict]:
                 continue
             resp = client.post(f"/v1/packs/{pack_id}/associations", json={
                 "document_id": doc["document_id"], "tender_id": item["tender_id"], "decision": item["decision"],
-                "reviewer": item.get("reviewer") or spec.get("reviewer"), "note": item.get("note")})
-            applied.append({**item, "pack": name, "status": resp.status_code})
+                "reviewer": item.get("reviewer") or spec.get("reviewer"), "note": item.get("note"),
+                "actor_kind": actor_kind})
+            applied.append({**item, "pack": name, "status": resp.status_code, "actor_kind": actor_kind})
     return applied
 
 

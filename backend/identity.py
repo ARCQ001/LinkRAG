@@ -199,6 +199,8 @@ def associate(by_doc: dict[str, list[dict]], doc_meta: dict[str, dict], inputs: 
     """Set tender_id / association / candidate_tenders in doc_meta. Returns pack-level suffix conflicts."""
     facts = {d: DocFacts(d, by_doc.get(d, []), doc_meta[d], inputs.get(d, {})) for d in doc_meta}
     confirmed = {x["document_id"]: x["tender_id"] for x in decisions if x["decision"] == "confirm"}
+    review_kind = {x["document_id"]: x.get("actor_kind") or "human" for x in decisions if x["decision"] == "confirm"}
+    simulated_anywhere = any((x.get("actor_kind") or "human") == "simulation" for x in decisions)
     rejected = defaultdict(set)
     for x in decisions:
         if x["decision"] == "reject":
@@ -238,7 +240,8 @@ def associate(by_doc: dict[str, list[dict]], doc_meta: dict[str, dict], inputs: 
     for d, f in facts.items():
         meta = doc_meta[d]
         evidence = [{"type": "stated_id", "tender": s["tender"], "source": s["source"], "page": s.get("page"),
-                     "quote": s.get("quote"), "strength": "strong"} for s in f.stated]
+                     "quote": s.get("quote"), "strength": "strong",
+                     **({"reconstructed": s["reconstructed"]} if s.get("reconstructed") else {})} for s in f.stated]
         for o, t in stating.items():
             if o != d:
                 for e in _evidence(f, facts[o], t):
@@ -255,7 +258,8 @@ def associate(by_doc: dict[str, list[dict]], doc_meta: dict[str, dict], inputs: 
         unread_id = [r for r in meta.get("ocr_unresolved") or [] if r["kind"] == "tender_id"]
         status, tender, method = "unassociated", None, None
         if d in confirmed:
-            status, tender, method = "confirmed", confirmed[d], "reviewer"
+            status, tender = "confirmed", confirmed[d]
+            method = "simulated review (not a human decision)" if review_kind[d] == "simulation" else "reviewer"
         elif effective[d] and len(effective[d]) == 1 and not (effective[d] & conflicted_ids):
             status, tender = "stated", next(iter(effective[d]))
             method = "stated in the document" + (" (OCR, confirmed against the image)"
@@ -285,9 +289,12 @@ def associate(by_doc: dict[str, list[dict]], doc_meta: dict[str, dict], inputs: 
             conflicts = sorted(set(stating.values()) - rejected[d])
         meta["tender_id"] = tender
         meta["candidate_tenders"] = conflicts if status in ("conflict", "unresolved", "unassociated") else []
+        depends = status == "confirmed" or any(e.get("via_confirmed") for e in candidates.get(tender, []))
         meta["association"] = {
             "status": status, "tender_id": tender, "method": method, "conflicts": conflicts,
-            "depends_on_review": status == "confirmed" or any(e.get("via_confirmed") for e in candidates.get(tender, [])),
+            "depends_on_review": depends,
+            "review_kind": (review_kind[d] if status == "confirmed" else
+                            ("simulation" if simulated_anywhere else "human") if depends else None),
             "candidates": [{"tender_id": t, "sufficient": _sufficient(items),
                             "evidence": sorted(items, key=lambda e: -RANK.get(e["strength"], 0))[:12]}
                            for t, items in sorted(candidates.items())],

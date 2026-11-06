@@ -10,7 +10,10 @@ from backend.tender import find_amounts
 CLASSES = {
     "correct_answer": "correct definitive answer: value or outcome, tender and every required citation",
     "correct_clarification": "asked for the input the label requires",
-    "correct_abstention": "abstained where the documents do not contain the answer",
+    "correct_abstention": "abstained where the documents do not contain the answer, and the absence was confirmed",
+    "unconfirmed_absence": ("abstained where the documents do not contain the answer, but for a blocker "
+                            "(unassociated, unreadable or uninterpreted pages, or a run made before v0.6 that did "
+                            "not establish absence): right status, absence not shown"),
     "conflict_flagged": "flagged the labelled conflict with both excerpts",
     "wrong_value": "definitive answer with a wrong value, outcome or tender",
     "inadequate_citations": "right value and outcome, but the citations miss required evidence",
@@ -99,7 +102,10 @@ def classify(label: dict, x: dict, in_product_scope: bool = True) -> tuple[str, 
         return "abstained_instead_of_asking", {}
     if expected == "insufficient_evidence":
         if status == "insufficient_evidence":
-            return "correct_abstention", {}
+            # From v0.6 an abstention says why. Only a confirmed absence is a correct "not in the documents"; runs
+            # made before v0.6 recorded no reason, so their abstentions count as unconfirmed.
+            return ("correct_abstention" if x.get("absence_kind") == "confirmed_absence"
+                    else "unconfirmed_absence"), {}
         return ("association_review" if "document_association" in fields else "wrong_clarification"), {}
     if expected == "conflicting_evidence":
         return ("conflict_flagged" if status == "conflicting_evidence" and x.get("decision_correct")

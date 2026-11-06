@@ -12,7 +12,7 @@ from pathlib import Path
 from uuid import uuid4
 
 DEFAULT_PACK = "default"
-SCHEMA_VERSION = 4
+SCHEMA_VERSION = 5
 VISIBLE_STATES = ("ready", "partial")
 ACTIVE_JOB_STATES = ("queued", "processing")
 LEGACY_REUPLOAD_WARNING = ("Indexed before original files were stored: stored text is shown, "
@@ -121,6 +121,18 @@ V4_STATEMENTS = [
         PRIMARY KEY(pack_id, document_id, tender_id))""",
 ]
 V4_COLUMNS = {"ingest_jobs": [("source", "TEXT")], "pack_documents": [("source", "TEXT")]}
+# v5: who made a decision (a human reviewer, or a simulation entered by an agent or test), the association evidence
+# the reviewer saw, and an append-only log so that a decision that is changed later stays on record.
+V5_COLUMNS = {"association_decisions": [("actor_kind", "TEXT NOT NULL DEFAULT 'human'"), ("evidence", "TEXT")]}
+V5_STATEMENTS = [
+    """CREATE TABLE IF NOT EXISTS association_decision_log (
+        id INTEGER PRIMARY KEY AUTOINCREMENT, pack_id TEXT NOT NULL REFERENCES packs(id) ON DELETE CASCADE,
+        document_id TEXT NOT NULL, tender_id TEXT NOT NULL,
+        decision TEXT NOT NULL CHECK (decision IN ('confirm', 'reject', 'clear')),
+        actor_kind TEXT NOT NULL CHECK (actor_kind IN ('human', 'simulation')), reviewer TEXT, note TEXT,
+        previous TEXT, evidence TEXT, pack_revision_before INTEGER, rules_before INTEGER, rules_after INTEGER,
+        decided_at TEXT DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ','now')))""",
+]
 
 
 def _loads(value, default):
@@ -231,6 +243,15 @@ class Store:
                     for name, decl in columns:
                         if name not in existing:
                             cx.execute(f"ALTER TABLE {table} ADD COLUMN {name} {decl}")
+                cx.execute("PRAGMA user_version=4")
+            if version < 5:
+                for table, columns in V5_COLUMNS.items():
+                    existing = {r[1] for r in cx.execute(f"PRAGMA table_info({table})")}
+                    for name, decl in columns:
+                        if name not in existing:
+                            cx.execute(f"ALTER TABLE {table} ADD COLUMN {name} {decl}")
+                for statement in V5_STATEMENTS:
+                    cx.execute(statement)
                 cx.execute(f"PRAGMA user_version={SCHEMA_VERSION}")
 
     # ---- packs ---------------------------------------------------------------------------------
@@ -525,16 +546,42 @@ class Store:
                                                ORDER BY decided_at""", (pack_id,))]
 
     def decide_association(self, pack_id: str, document_id: str, tender_id: str, decision: str | None,
-                           reviewer: str | None, note: str | None, relink) -> int:
-        """Record (or clear, with decision None) a reviewer's confirmation or rejection, then re-derive the pack."""
+                           reviewer: str | None, note: str | None, relink, actor_kind: str = "human",
+                           evidence: dict | None = None) -> dict:
+        """Record (or clear, with decision None) a confirmation or rejection, then re-derive the whole pack.
+
+        Re-deriving replaces every rule and link of the pack and bumps its revision, so rules that followed from an
+        earlier decision disappear with it and cached contexts (and the answers built from them) are invalidated.
+        Every change is appended to association_decision_log with the evidence shown at the time."""
         with self.tx() as cx:
+            prev = cx.execute("""SELECT decision, actor_kind, reviewer, decided_at FROM association_decisions
+                                 WHERE pack_id=? AND document_id=? AND tender_id=?""",
+                              (pack_id, document_id, tender_id)).fetchone()
+            revision = cx.execute("SELECT revision FROM packs WHERE id=?", (pack_id,)).fetchone()[0]
+            rules_before = cx.execute("SELECT COUNT(*) FROM tender_rules WHERE pack_id=?", (pack_id,)).fetchone()[0]
             cx.execute("DELETE FROM association_decisions WHERE pack_id=? AND document_id=? AND tender_id=?",
                        (pack_id, document_id, tender_id))
             if decision:
                 cx.execute("""INSERT INTO association_decisions(pack_id, document_id, tender_id, decision, reviewer,
-                              note) VALUES (?,?,?,?,?,?)""", (pack_id, document_id, tender_id, decision, reviewer, note))
+                              note, actor_kind, evidence) VALUES (?,?,?,?,?,?,?,?)""",
+                           (pack_id, document_id, tender_id, decision, reviewer, note, actor_kind,
+                            json.dumps(evidence) if evidence is not None else None))
             cx.execute("UPDATE packs SET links_dirty=1 WHERE id=?", (pack_id,))
-            return relink(cx, pack_id)
+            rules_after = relink(cx, pack_id)
+            cx.execute("""INSERT INTO association_decision_log(pack_id, document_id, tender_id, decision, actor_kind,
+                          reviewer, note, previous, evidence, pack_revision_before, rules_before, rules_after)
+                          VALUES (?,?,?,?,?,?,?,?,?,?,?,?)""",
+                       (pack_id, document_id, tender_id, decision or "clear", actor_kind, reviewer, note,
+                        json.dumps(dict(prev)) if prev else None,
+                        json.dumps(evidence) if evidence is not None else None, revision, rules_before, rules_after))
+            return {"previous": dict(prev) if prev else None, "rules_before": rules_before, "rules_after": rules_after,
+                    "revision_before": revision}
+
+    def association_log(self, pack_id: str) -> list[dict]:
+        with self.read() as cx:
+            rows = cx.execute("SELECT * FROM association_decision_log WHERE pack_id=? ORDER BY id", (pack_id,))
+            return [{**dict(r), "previous": _loads(r["previous"], None), "evidence": _loads(r["evidence"], None)}
+                    for r in rows]
 
     def document_ocr(self, pack_id: str, document_id: str) -> list[dict]:
         with self.read() as cx:

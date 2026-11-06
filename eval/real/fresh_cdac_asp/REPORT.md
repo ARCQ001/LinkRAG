@@ -1,5 +1,31 @@
 # Fresh family from a different issuer, first run: C-DAC RFE C-DAC/GPU/01/2026 (2026_DIT_929273_1)
 
+> **From the release round (2026-11-06) this family is disclosed development data.** Its first run below, its labels,
+> `PRE_RUN.sha256` and the v0.5.0 freeze are unchanged and preserved. The failures were reproduced on v0.5.0 through
+> the normal upload and ask endpoints (`repro/before_v0.5.0/`) and repaired:
+>
+> - the split CPPP Tender ID cell is rebuilt only from its field, in CPPP order;
+> - "RFE Ref No / Tender Reference Number" are read as reference numbers;
+> - date-change table columns are no longer issue dates;
+> - net worth is read with words between "should" and "have";
+> - a Bid Securing Declaration in lieu of an EMD is understood;
+> - scoring slabs never become eligibility rules;
+> - an abstention names its blocker.
+>
+> Release-round run (`regression_release_round/before_after.md`), first run → release:
+>
+> | System | Total correct | Answerable in scope |
+> |---|---|---|
+> | LinkRAG | 0/12 → 8/12 | 6/6 |
+> | BM25 | 0/12 → 7/12 | 6/6 |
+> | BM25 + suppression | 0/12 → 7/12 | 6/6 |
+>
+> No system gave a wrong value or an unsupported definitive answer. Every stage passes (`repro/after_release_round/`).
+>
+> G12's first-run abstention is re-scored as `unconfirmed_absence`: the RFE was unassociated, so the absence was
+> never established. It is a confirmed absence now. These are development results on a family the repairs were made
+> for, not a fresh evaluation.
+
 **Status: one run, scored against the coding agent's draft labels; consultant verdicts pending.** No human-adjudicated
 score exists. The run used automatic associations only. A manually confirmed run has not been made, because no human
 association decision exists yet. This is an internal result on one tender family. It is not evidence of a market
